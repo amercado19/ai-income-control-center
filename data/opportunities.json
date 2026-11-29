@@ -3745,6 +3745,139 @@
       "probability_low": 21.0
     }
   },
+  "opp_02d52ac93c2c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 80,
+    "budget_min": 45,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Anyone AI",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:56:32+00:00",
+    "description": "Anyone AI is recruiting skilled Full-Stack Developers (Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go) to work on a project with a leading AI Lab. Qualifications: Advanced professional written proficiency in English 3\u20137 years of professional software engineering experience Strong proficiency in Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go Backend or full\u2011stack development experience in production systems Experience with testing frameworks (e.g., pytest, Jest, JUnit, xUnit, Go testing) Proven ability to debug and navigate large, multi\u2011file codebases Experience with code reviews, refactoring, and production migrations Engagement: Part-time, project-based expert evaluation work Work Type: Remote Contributors will design and evaluate realistic software engineering tasks, including bug resolution, feature implementation, refactoring/migration, and test generation. Work includes both creating complex coding scenarios and reviewing peer submissions for quality and accuracy. This is a project-based consultant role. Consultants will be paid on a per-project basis; hourly rates are estimates based on anticipated completion time. Consultants control their own schedule, provide their own tools, and may simultaneously provide services to other vendors/employers (subject to those vendors\u2019 allowances). Responsibilities: Contributors will: Design and implement multi-file coding tasks across bug fixing, feature development, refactoring, and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 337.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-peru",
+    "id": "opp_02d52ac93c2c",
+    "is_demo": false,
+    "match_score": 52.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:56:32+00:00",
+    "profit_score": 47.7,
+    "risk_flags": [],
+    "score": 58.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.8,
+          "evidence": "Estimated net $338 on $338 (100% margin). $72 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $90 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 19.4,
+          "evidence": "Matched 2 profile skills: pytest, python. Covers 33% of the 3 skills this listing names (missing: javascript, typescript)."
+        }
+      },
+      "final_score": 58.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "full-stack-developer",
+      "software-engineer",
+      "backend-engineer",
+      "python-developer",
+      "javascript-developer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Full-Stack Developer (Peru)",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-peru?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "41%",
+          "to": "31%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
+    }
+  },
   "opp_034af0db8ddc": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -30660,6 +30793,148 @@
       ],
       "probability_high": 35.0,
       "probability_low": 13.0
+    }
+  },
+  "opp_18b52fed0236": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 52.88,
+    "budget_min": 40.87,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "SGS",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Company Description SGS is the world's leading Testing, Inspection and Certification company. We operate a network of over 2,700 laboratories and business facilities across 119 countries, supported by a team of 99,250 dedicated professionals. With over 145 years of service excellence, we combine the precision and accuracy that define Swiss companies to help organizations achieve the highest standards of quality, safety and compliance. Our brand promise,\u00c2 when you need to be sure , underscores our commitment to reliability, integrity and trust \u00e2\u0080\u0094 enabling businesses to thrive with confidence. We proudly deliver our expert services through the SGS name and trusted specialized brands, including Brightsight, Bluesign, Maine Pointe and Nutrasource. \u00c2 SGS is publicly traded on the SIX Swiss Exchange under the ticker symbol SGSN (ISIN CH0002497458, Reuters SGSN.S, Bloomberg SGSN:SW). Job Description NOTE: Candidates must reside in Texas and live within a commutable distance to major cities within Texas - Houston, Dallas, Austin, San Antonio. Candidates with analytical testing sales experience are strongly encouraged to apply. \u00c2 Join a Global Leader in Testing, Inspection & Certification At SGS, we help protect communities, safeguard natural resources, and support customers in making data\u00e2\u0080\u0091driven decisions that improve environmental health. From ensuring safe drinking water to supporting remediation of contaminated sites, our work genuinely matters\u00e2\u0080\u0094and so will yours. As part of \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 408.7,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138256",
+    "id": "opp_18b52fed0236",
+    "is_demo": false,
+    "match_score": 18.4,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-28T07:40:37+00:00",
+    "profit_score": 67.3,
+    "risk_flags": [],
+    "score": 51.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.4,
+          "evidence": "Estimated net $409 on $409 (100% margin). $86 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $136 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 6.8,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: api, rest)."
+        }
+      },
+      "final_score": 51.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "The listing names 2 hard requirement(s) with nothing in the operator profile behind them: \"we combine the precision\"; \"accuracy that define swiss companies to help organizations achieve the\".",
+          "name": "Unmet stated requirements",
+          "points": 10.3
+        }
+      ],
+      "raw_total": 51.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Account Manager \u00e2\u0080\u0093 Environmental Analytical Services",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 2 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_18ec13028016": {
@@ -80489,6 +80764,138 @@
       "probability_low": 32.0
     }
   },
+  "opp_3f16b70fab2d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 40,
+    "budget_min": 40,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Anyone AI",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:59:19+00:00",
+    "description": "Location: Remote Type: Contract / Part-time Commitment: 10-20 hours per week Compensation: Up to 40 USD / hr Project duration: 2 months , with potential extension Availability: Immediate start About the role We create high-quality STEM training data for frontier AI models that is directly used in training and evaluation workflows at leading AI labs. We are looking for experts in Chemistry to design advanced, deterministic problems with exactly one verifiable correct answer. These problems should challenge modern AI systems with deep reasoning, domain knowledge, and computational rigor. Projects may include computational chemistry, physical chemistry, analytical chemistry, chemical engineering-adjacent workflows, and chemistry tasks requiring specialized software tools. What you\u2019ll do Design difficult chemistry problems that reflect real scientific workflows Create deterministic tasks with one correct answer and full verified solutions Develop reasoning-intensive and computationally grounded problems Use Python and, where appropriate, domain-specific chemistry tools or simulation packages Ensure all tasks are reproducible, technically precise, and clearly documented Write concise and rigorous technical explanations in English What we\u2019re looking for Bachelor's, Master\u2019s or PhD in Chemistry or a related field Research or industry experience involving computational or quantitative chemistry workflows Strong Python skills; familiarity with scientific libraries Strong \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 300.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-mexico",
+    "id": "opp_3f16b70fab2d",
+    "is_demo": false,
+    "match_score": 70.8,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:59:20+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [],
+    "score": 65.2,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $300 on $300 (100% margin). $64 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $80 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.1,
+          "evidence": "Matched 2 profile skills: excel, python."
+        }
+      },
+      "final_score": 65.2,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 65.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "excel",
+      "chemistry-expert",
+      "computational-chemistry",
+      "stem-content-development",
+      "technical-writer",
+      "problem-design"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Chemistry Expert (Mexico)",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-mexico?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_3f47bd3421cb": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -87026,6 +87433,137 @@
       "probability_low": 26.0
     }
   },
+  "opp_446a8caf843d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 8,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T19:01:02+00:00",
+    "description": "Are you a fluent French-speaking medicine expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline clinical work for healthcare professionals everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for medicine specialists who live and breathe internal medicine, pharmacology, pathology, clinical diagnostics, medical ethics, human physiology, epidemiology, immunology, and evidence-based medicine. You\u2019ll challenge advanced language models on topics like differential diagnosis, drug interactions, treatment protocols, pathophysiological mechanisms, clinical trial design, public health interventions, and diagnostic imaging interpretation\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on clinical scenarios and theoretical medical questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A medical degree (MD, DO) or a master\u2019s/PhD in a health sciences field is ideal; clinical experience, peer\u2011reviewed publications, hospital-based practice, or public health project involvement signal fit. Clear, metacognitive \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 60.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/medicine-specialist-fluent-in-french-ai-trainer-887532101",
+    "id": "opp_446a8caf843d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T19:01:03+00:00",
+    "profit_score": 15.2,
+    "risk_flags": [],
+    "score": 33.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 2.8,
+          "evidence": "Estimated net $60 on $60 (100% margin). $13 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $16 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 33.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "ocr",
+      "medical-specialist",
+      "healthcare-ai-trainer",
+      "clinical-knowledge-specialist",
+      "medical-subject-matter-expert",
+      "ai-training-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Medicine Specialist (Fluent in French) \u2013 AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/medicine-specialist-fluent-in-french-ai-trainer-887532101?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_44d73d50706f": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -87664,6 +88202,145 @@
     "title": "Azure AI & .NET Developer",
     "updated_at": "2026-09-15T11:18:06+00:00",
     "url": "https://himalayas.app/companies/24x7-direct/jobs/azure-ai-net-developer-7407145222",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_452d45d94612": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 6,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:59:40+00:00",
+    "description": "Are you a Russian language expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline communication for Russian speakers everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for Russian language specialists who live and breathe phonology, morphology, syntax, semantics, pragmatics, and sociolinguistics of the Russian language. You\u2019ll challenge advanced language models on topics like verb conjugation, noun cases, aspectual pairs, sentence structure, word order, idiomatic expressions, and regional dialects\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on language scenarios, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A master\u2019s or PhD in Russian language, linguistics, or a closely related field is ideal; peer\u2011reviewed publications, teaching experience, or hands\u2011on linguistic analysis projects signal fit. Clear, metacognitive communication\u2014\u201cshowing your work\u201d\u2014is essential. Ready to turn your Russian language expertise into the knowledge base for tomorrow\u2019s AI? Apply today and start teaching the model \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 45.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/russian-language-specialist-ai-trainer",
+    "id": "opp_452d45d94612",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:59:40+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 15.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $45 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 15.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 27.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "ocr",
+      "russian-language-specialist",
+      "ai-trainer",
+      "linguist",
+      "language-specialist",
+      "ai-data-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Russian Language Specialist \u2013 AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/russian-language-specialist-ai-trainer?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -134644,6 +135321,138 @@
       "probability_low": 4.0
     }
   },
+  "opp_656a224381ce": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 6,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:57:12+00:00",
+    "description": "Are you an accounting expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of financial insight. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with industry regulations, and streamline workflows for professionals everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for accounting specialists who live and breathe financial reporting, auditing, tax compliance, cost accounting, management accounting, and financial analysis. You\u2019ll challenge advanced language models on topics like GAAP and IFRS standards, ledger reconciliation, internal controls, cash flow forecasting, tax code interpretation, and budgeting strategies\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on real-world accounting scenarios and theoretical financial questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A bachelor\u2019s or master\u2019s in accounting, finance, or a closely related field is ideal; CPA licensure, experience with financial audits, tax preparation, or ERP systems like SAP or Oracle signal fit. Clear, metacognitive communication\u2014\u201cshowing your work\u201d\u2014is essential. Ready to turn your accounting expertise into the knowledge base for \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 45.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/accounting-specialist-ai-trainer",
+    "id": "opp_656a224381ce",
+    "is_demo": false,
+    "match_score": 76.2,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:57:13+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $45 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 28.1,
+          "evidence": "Matched 2 profile skills: forecasting, reporting. Domain overlap: budgeting."
+        }
+      },
+      "final_score": 58.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "forecasting",
+      "ocr",
+      "accounting-specialist",
+      "financial-analyst",
+      "tax-specialist",
+      "audit-specialist",
+      "ai-trainer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Accounting Specialist \u2013 AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/accounting-specialist-ai-trainer?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (41-57%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+8%",
+          "factor": "Domain advantage",
+          "from": "45%",
+          "to": "53%",
+          "why": "Mentions 'budgeting', a background this operator actually has."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "53%",
+          "to": "59%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "59%",
+          "to": "49%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 57.0,
+      "probability_low": 41.0
+    }
+  },
   "opp_6577c9e4a023": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -150951,6 +151760,151 @@
       "probability_low": 4.0
     }
   },
+  "opp_6f3b995a36c9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 13.46,
+    "budget_min": 13.46,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Remote Recruitment",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "ZAR",
+    "deadline": "2027-01-28T18:54:19+00:00",
+    "description": "Recruitment Coordinator (Executive Talent Screening) Salary: R28 000 per month A UK fractional leadership firm needs a confident, articulate screener, fully remote from South Africa, to run first conversations with senior executives and keep their talent process moving. R28 000 per month. Role overview Our client places experienced C-suite leaders (CFOs, CMOs, COOs and similar) into businesses on a part-time, fractional basis. Their leaders are their product, so the first conversation matters. You will review CVs, hold short qualifying calls with senior candidates, and manage each person through a clear, mostly automated process. You will work closely with a UK operations lead and a network of regional sales managers, and you will be trusted to run your day without close supervision. Key responsibilities Review incoming executive CVs, using ChatGPT to speed up the first pass, and decide who is worth a call. Hold 20 to 30 minute qualifying calls with senior candidates, assessing communication, presence, motivation and their fit for fractional work. Follow up persistently and professionally by phone, email and WhatsApp until you reach the people worth reaching. Hand qualified candidates to the right regional sales manager with a clear, concise write-up. Manage references, onboarding paperwork and status updates through to sign-off. Help newly onboarded leaders identify potential clients and feed that back to the team. What you'll need Experience screening or interviewing \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 100.95,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/remote-recruitment/jobs/recruitment-coordinator-executive-talent-screening",
+    "id": "opp_6f3b995a36c9",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:54:19+00:00",
+    "profit_score": 16.8,
+    "risk_flags": [],
+    "score": 57.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.1,
+          "evidence": "Estimated net $101 on $101 (100% margin). $22 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $27 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 57.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 57.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "recruitment-coordinator",
+      "talent-acquisition-coordinator",
+      "recruiter",
+      "executive-search-coordinator",
+      "candidate-sourcing"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Recruitment Coordinator (Executive Talent Screening)",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/remote-recruitment/jobs/recruitment-coordinator-executive-talent-screening?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-19%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "16%",
+          "to": "6%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 19.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_6f3c8762ce17": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -151627,6 +152581,138 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_6fcea214cbbd": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 80,
+    "budget_min": 45,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Anyone AI",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:53:28+00:00",
+    "description": "Anyone AI is recruiting skilled Full-Stack Developers (Python, Javascript/TypeScript) to work on a project with a leading AI Lab. Qualifications: Advanced professional written proficiency in English 3\u20137 years of professional software engineering experience Strong proficiency in Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go Backend or full\u2011stack development experience in production systems Experience with testing frameworks (e.g., pytest, Jest, JUnit, xUnit, Go testing) Proven ability to debug and navigate large, multi\u2011file codebases Experience with code reviews, refactoring, and production migrations Engagement: Part-time, project-based expert evaluation work Work Type: Remote Contributors will design and evaluate realistic software engineering tasks, including bug resolution, feature implementation, refactoring/migration, and test generation. Work includes both creating complex coding scenarios and reviewing peer submissions for quality and accuracy. This is a project-based consultant role. Consultants will be paid on a per-project basis; hourly rates are estimates based on anticipated completion time. Consultants control their own schedule, provide their own tools, and may simultaneously provide services to other vendors/employers (subject to those vendors\u2019 allowances). Responsibilities: Contributors will: Design and implement multi-file coding tasks across bug fixing, feature development, refactoring, and testing Write clear natural-language \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 337.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-brazil",
+    "id": "opp_6fcea214cbbd",
+    "is_demo": false,
+    "match_score": 52.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:53:29+00:00",
+    "profit_score": 47.7,
+    "risk_flags": [],
+    "score": 58.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.8,
+          "evidence": "Estimated net $338 on $338 (100% margin). $72 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $90 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 19.4,
+          "evidence": "Matched 2 profile skills: pytest, python. Covers 33% of the 3 skills this listing names (missing: javascript, typescript)."
+        }
+      },
+      "final_score": 58.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "full-stack-developer",
+      "software-engineer",
+      "backend-engineer",
+      "python-developer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Full-Stack Developer (Brazil)",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-brazil?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "41%",
+          "to": "31%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
     }
   },
   "opp_6fdd3467199b": {
@@ -171218,6 +172304,140 @@
       "probability_low": 4.0
     }
   },
+  "opp_7d04915fb06f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Ping Identity",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-11-29T20:02:54+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work. We're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management. As Senior Director, GTM Solutions Management, you lead the function that translates Ping Identity\u2019s solution strategy into prioritized investment and repeatable execution across the portfolio. You set direction across solution areas, develop the team, and align Sales, Product, Marketing, relevant partner \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-gtm-solutions",
+    "id": "opp_7d04915fb06f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sun, 29 Nov 2026 18:32:49 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "analytics"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Ping Identity: Senior Director, GTM Solutions",
+    "updated_at": "2026-11-29T20:02:54+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-gtm-solutions",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_7d4075aaeea9": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -172042,6 +173262,140 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_7dcca432b96f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "pdf_extraction",
+    "client": "John Snow Labs",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-11-29T20:02:54+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote, Remote, United Kingdom Company Description John Snow Labs is looking for senior healthcare data scientists to build clinical LLM and NLP pipelines for more than 500 enterprise customers in healthcare and life sciences. This is a remote contract of at least 30 hours a week, open to individuals in most countries. You'll join a team that works across 28 countries, where 33% of members hold a PhD or MD and 75% hold at least a master's degree. Our software includes Healthcare NLP, Medical LLM, visual language models, multimodal de-identification, OMOP harmonization, and the Patient Journey Intelligence platform. John Snow Labs has won 50+ industry awards, including Frost & Sullivan's 2026 Customer Value Leadership Award for Healthcare Large Language Models, and was ranked first among 190+ companies by MarketsandMarkets for NLP in Healthcare and Life Sciences. Job Description You'll work on customer projects, where hospitals, payers and pharma companies use our software on their own data. Your work includes: Model training: fine-tune LLM and NLP models for entity extraction, assertion status and relation extraction on clinical notes, using Spark NLP for Healthcare and open-source Python libraries. Extraction pipelines: pull structured facts from clinical notes, pathology and radiology reports, scanned PDFs and DICOM images, and remove PHI from them. Data harmonization: map what you extract to the OMOP common data model, FHIR and clinical terminologies (SNOMED \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.93,
+    "estimated_cost": 0.0,
+    "estimated_hours": 3.45,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.52,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
+    "id": "opp_7dcca432b96f",
+    "is_demo": false,
+    "match_score": 58.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sun, 29 Nov 2026 13:00:58 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 16.5,
+          "evidence": "85% of estimated effort is AI-carryable (2.9h AI / 0.5h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 14.2,
+          "evidence": "Matched 3 profile skills: etl, python, statistics. Covers 33% of the 9 skills this listing names (missing: api, aws, azure, data science)."
+        }
+      },
+      "final_score": 56.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "etl",
+      "api",
+      "aws",
+      "azure",
+      "docker",
+      "data science",
+      "statistics",
+      "pdf"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "John Snow Labs: Healthcare Data Scientist (Remote, International)",
+    "updated_at": "2026-11-29T20:02:54+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_7dcf8ca1188f": {
@@ -188146,6 +189500,137 @@
       "probability_low": 26.0
     }
   },
+  "opp_8a6ae502396e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 8,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:53:52+00:00",
+    "description": "Are you a nuclear engineering expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline lab work for scientists everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for nuclear engineering specialists who live and breathe reactor physics, radiation transport, nuclear fuel cycle analysis, thermal hydraulics, reactor safety, nuclear materials, radiation shielding, and nuclear instrumentation. You\u2019ll challenge advanced language models on topics like neutron moderation, reactor core design, radiation detection methods, nuclear waste management, probabilistic risk assessment, and nuclear system modeling\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on reactor operation scenarios and theoretical nuclear engineering questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A master\u2019s or PhD in nuclear engineering or a closely related field is ideal; peer\u2011reviewed publications, hands\u2011on reactor research, nuclear facility experience, or computational modeling projects signal fit. Clear, metacognitive \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 60.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/nuclear-engineering-specialist-ai-trainer",
+    "id": "opp_8a6ae502396e",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:53:53+00:00",
+    "profit_score": 15.2,
+    "risk_flags": [],
+    "score": 33.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 2.8,
+          "evidence": "Estimated net $60 on $60 (100% margin). $13 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $16 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 33.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "react",
+      "ocr",
+      "nuclear-engineering-specialist",
+      "ai-trainer",
+      "ai-data-trainer",
+      "technical-domain-expert"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Nuclear Engineering Specialist - AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/nuclear-engineering-specialist-ai-trainer?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_8aa899777827": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -192365,6 +193850,158 @@
       ],
       "probability_high": 26.0,
       "probability_low": 2.0
+    }
+  },
+  "opp_8d2378a06d76": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 114.42,
+    "budget_min": 63.46,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "AbbVie",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at\u00c2 www.abbvie.com . Follow @abbvie on\u00c2 LinkedIn, \u00c2 Facebook ,\u00c2 Instagram ,\u00c2 X \u00c2 and\u00c2 YouTube. Job Description *This role is field-based\u00c2 and candidates should live within the territory. This territory includes Charlotte, Raleigh, NC, and the surrounding areas.* Reporting to the Senior District Manager, the Clinical Account Executive (CAE) serves as the strategic leader of their territory. They combine deep clinical expertise, strategic account planning, business acumen, and purposeful execution to improve patient outcomes, advance the organization\u00e2\u0080\u0099s mission, and support the brand objectives and business goals of the CLL and NHL Oncology Products. A CAE must be able to build trusted partnerships with customers, think like business owners, and collaborate across the oncology ecosystem to create long-term value for patients, customers, and the organization - which includes but is not limited to,\u00c2 responsible resource allocation, a commitment to operating principles and compliant, high ethical standards.\u00c2 \u00e2\u0080\u00af\u00c2 Key \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 475.95,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138255",
+    "id": "opp_8d2378a06d76",
+    "is_demo": false,
+    "match_score": 47.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-28T07:20:37+00:00",
+    "profit_score": 68.4,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 45.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.6,
+          "evidence": "Estimated net $476 on $476 (100% margin). $101 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $127 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.5,
+          "evidence": "Matched 2 profile skills: excel, reporting. Covers 25% of the 4 skills this listing names (missing: analytics, api, html)."
+        }
+      },
+      "final_score": 45.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 57.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "html",
+      "analytics",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Clinical Account Executive, Oncology - Charlotte, NC",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-19%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 2 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "16%",
+          "to": "6%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 19.0,
+      "probability_low": 0.0
     }
   },
   "opp_8d33d1d041aa": {
@@ -262125,6 +263762,144 @@
       "probability_low": 26.0
     }
   },
+  "opp_bee6e5eb3241": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 6,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:57:54+00:00",
+    "description": "Are you a Chinese language expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline communication and translation for Chinese speakers everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for Chinese language specialists who live and breathe the complexities of Chinese grammar, syntax, morphology, semantics, phonetics, and pragmatics. You\u2019ll challenge advanced language models on topics like tonal variations, Simplified vs. Traditional characters, regional dialects, Chinese idioms, sentence structure, and cultural context\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on language scenarios, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A master\u2019s or PhD in Chinese language, linguistics, or a closely related field is ideal; peer\u2011reviewed publications, translation experience, or hands-on linguistic analysis projects signal fit. Clear, metacognitive communication\u2014\u201cshowing your work\u201d\u2014is essential. Ready to turn your Chinese language expertise into the knowledge base for tomorrow\u2019s AI? Apply today and start \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 45.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/chinese-language-specialist-ai-trainer-5736772387",
+    "id": "opp_bee6e5eb3241",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:57:54+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 15.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $45 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 15.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 27.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "ocr",
+      "chinese-language-specialist",
+      "linguist",
+      "chinese-teacher",
+      "ai-training-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Chinese Language Specialist \u2013 AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/chinese-language-specialist-ai-trainer-5736772387?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_bf0ff0536cce": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -269083,6 +270858,146 @@
     "title": "Designer",
     "updated_at": "2026-11-14T13:07:25+00:00",
     "url": "https://himalayas.app/companies/publicis-groupe/jobs/designer?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
+  "opp_c3895b2c38c2": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 73.17,
+    "budget_min": 43.94,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "GE Vernova",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:53:17+00:00",
+    "description": "Job Description Summary The Lead Services Costing Specialist develops and manages service scopes and cost estimates for controls upgrade opportunities, service proposals, and reactive work. The role partners with Commercial Operations and cross-functional teams throughout the inquiry-to-order (ITO) process to develop competitive, compliant, and executable cost estimates. As the focal point for services costing, the specialist translates customer requirements, technical inputs, and site conditions into clearly defined scopes and cost estimates for installation, commissioning, and related execution activities. Working with Services, Engineering, Sourcing, contractors, and Commercial Operations, the specialist develops job cost estimates using approved configure, price, quote (CPQ) costing models, coordinates the collection of site information and contractor inputs as required, and documents execution assumptions, risks, and exclusions from initial deal-team alignment through proposal approval and execution handoff. The role operates as an individual contributor and provides services costing expertise and guidance to less-experienced colleagues. It reports administratively to the Regional Services Manager and operationally to the Pole/Regional Commercial Operations Leader for day-to-day operational direction, opportunity assignment, and work prioritization. Job Description Roles and Responsibilities Develop deal-level service scopes and cost estimates in partnership with \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 329.55,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ge-vernova/jobs/lead-services-costing-specialist",
+    "id": "opp_c3895b2c38c2",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:53:17+00:00",
+    "profit_score": 47.7,
+    "risk_flags": [],
+    "score": 57.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.8,
+          "evidence": "Estimated net $330 on $330 (100% margin). $70 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $88 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: power bi, react)."
+        }
+      },
+      "final_score": 57.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 57.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "power bi",
+      "react",
+      "cost-estimator",
+      "services-costing-specialist",
+      "commercial-operations-specialist",
+      "proposal-specialist",
+      "control-systems-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Lead Services Costing Specialist",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/ge-vernova/jobs/lead-services-costing-specialist?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -292401,6 +294316,136 @@
       "probability_low": 26.0
     }
   },
+  "opp_d63f8005b4d6": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 98.32,
+    "budget_min": 51.68,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "RTX",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:54:31+00:00",
+    "description": "Date Posted: 2026-11-12 Country: United States of America Location: US-CT-REMOTE Position Role Type: Remote U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract. Security Clearance Type: None/Not Required Security Clearance Status: Not Required At RTX , the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world\u2019s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Join us and help shape the future of aerospace and defense. The following position is to join our RTX Enterprise Services team: RTX has an opening for Manager Business Systems and Transformation. We are seeking a skilled and experienced technical person to join our digital organization to support our Raytheon Business Supply Chain Systems in Design, Build, Maintenance and Integrations of multiple Supply Chain SAP related applications for both Domestic and International Raytheon locations. Primary Applications Supported: ESDM (Enterprise Supplier Data Management) EPAD (Enterprise Procurement and Agreement Database) SRS (Supplier Rating System) SAP Fiori Applications Where\u2019s \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 387.6,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/rtx/jobs/manager-business-systems-and-transformation-erp-procurement",
+    "id": "opp_d63f8005b4d6",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:54:31+00:00",
+    "profit_score": 48.8,
+    "risk_flags": [],
+    "score": 64.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 9.0,
+          "evidence": "Estimated net $388 on $388 (100% margin). $83 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $103 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 64.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 64.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "business-transformation-manager",
+      "erp-manager",
+      "business-systems-manager",
+      "it-project-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Manager Business Systems and Transformation - ERP Procurement",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/rtx/jobs/manager-business-systems-and-transformation-erp-procurement?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_d65013243c94": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -300283,6 +302328,136 @@
       "probability_low": 15.0
     }
   },
+  "opp_dc568225d41d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:59:39+00:00",
+    "description": "Customer Support Agent About the Role Become part of a dynamic team supporting the latest AI-driven technology in the financial services industry, helping clients manage and optimize their retirement plans. Job Overview We are looking for a, customer-oriented support agent fluent in English. This role requires addressing customer inquiries via phone, email, and live chat, focused on retirement plan support, account integrations, activations/deactivations, and technical troubleshooting. While prior experience in retirement plans (401k, IRA, Profit Sharing Plans) is beneficial, it is not mandatory. Key Responsibilities Provide prompt, accurate, and support via phone, email, and live chat, ensuring a positive experience for English speaking customers. Assist with account activation, integration troubleshooting, and product-related inquiries. Deliver accurate guidance on client's retirement plan offerings (401k, IRA, Profit Sharing Plans). Troubleshoot technical issues and escalate complex cases as needed. Utilize Zendesk, Aircall, and internal CRM systems for tracking, managing, and resolving customer interactions. Collaborate with internal teams to escalate issues efficiently and improve customer service. Qualifications: High school diploma or equivalent; a degree in Business, Finance, or IT is a plus. Fluent in English, with strong verbal and written communication skills. Previous customer service experience, ideally within technical support or financial services. Familiarity \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 50.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/customer-support-agent-8017788293",
+    "id": "opp_dc568225d41d",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:59:40+00:00",
+    "profit_score": 14.7,
+    "risk_flags": [],
+    "score": 58.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 2.7,
+          "evidence": "Estimated net $50 on $50 (100% margin). $11 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $17 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 58.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "customer-support-agent",
+      "technical-support-specialist",
+      "customer-service",
+      "financial-services-support"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Customer Support Agent",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/customer-support-agent-8017788293?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_dc644a695dc2": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -302067,6 +304242,137 @@
           "from": "20%",
           "to": "26%",
           "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_de1d1b80a7aa": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 8,
+    "budget_type": "HOURLY",
+    "category": "data_pipeline",
+    "client": "Invisible Technologies",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-11-29T20:02:53+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-28T18:58:59+00:00",
+    "description": "Are you a psychology expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline clinical work for mental health professionals everywhere. That training data begins with you\u2014we need your expertise to help power the next generation of AI. We\u2019re looking for psychology specialists who live and breathe cognitive psychology, clinical psychology, behavioral neuroscience, developmental psychology, abnormal psychology, personality theory, and social psychology. You\u2019ll challenge advanced language models on topics like cognitive biases, therapeutic modalities (e.g., CBT, DBT), psychological assessment tools, psychometric theory, neurodevelopmental disorders, psychological statistics, and human motivation\u2014documenting every failure mode so we can harden model reasoning. On a typical day, you will converse with the model on diagnostic scenarios and theoretical psychology questions, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics. A bachelor\u2019s or master\u2019s degree in psychology or a closely related behavioral science field is ideal; peer\u2011reviewed publications, clinical practice, or applied research experience signal fit. Clear, metacognitive \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.5,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 80.0,
+    "estimated_non_ai_effort": 2.5,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/inv/jobs/psychology-specialist-ai-trainer",
+    "id": "opp_de1d1b80a7aa",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-11-29T18:58:59+00:00",
+    "profit_score": 16.3,
+    "risk_flags": [],
+    "score": 53.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (7.5h AI / 2.5h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.0,
+          "evidence": "Estimated net $80 on $80 (100% margin). $18 per effective hour vs $85 target (4.4 effective h = 2.5h human + 7.5h AI discounted). Leverage: $32 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: statistics. Covers 33% of the 3 skills this listing names (missing: dbt, ocr)."
+        }
+      },
+      "final_score": 53.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 53.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "dbt",
+      "statistics",
+      "ocr",
+      "psychology-specialist",
+      "ai-trainer",
+      "ai-training-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Psychology Specialist \u2013 AI Trainer",
+    "updated_at": "2026-11-29T20:02:53+00:00",
+    "url": "https://himalayas.app/companies/inv/jobs/psychology-specialist-ai-trainer?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
         }
       ],
       "probability_high": 37.0,
@@ -347480,6 +349786,135 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_fdb8e27da481": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Keeper Security",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-11-29T20:02:54+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote, Ireland Description Keeper is hiring a driven, Inside Sales Representative to join our high producing EMEA sales team. Qualified candidates must permanently reside in Ireland. This is a hybrid position for those living within a commutable distance to our Cork, Ireland office, or fully remote for those living outside a commutable distance. Keeper\u2019s cybersecurity software is trusted by millions of people and thousands of organisations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and gain valuable skills while building new client relationships in this pivotal role! About Keeper Keeper Security is a leading cybersecurity software company that protects thousands of organisations and millions of people in more than 150 countries. Keeper delivers a powerful zero-trust and zero-knowledge solution built to meet the stringent requirements of public sector IT environments. Its flagship offering, KeeperPAM\u00ae, is an AI-enabled, cloud-native platform that protects users, devices and critical infrastructure from cyber attacks. Recognised in the Gartner\u00ae Magic QuadrantTM for Privileged Access Management (PAM), Keeper combines robust compliance with unmatched visibility and control. With industry-leading certifications, Keeper provides the security assurance public sector organisations require. Learn why agencies trust Keeper to defend against today\u2019s sophisticated adversaries at \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261129T200251Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam",
+    "id": "opp_fdb8e27da481",
+    "is_demo": false,
+    "match_score": 46.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sun, 29 Nov 2026 18:32:14 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 33.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: aws, rest)."
+        }
+      },
+      "final_score": 33.8,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 45.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Keeper Security: Inside Sales Representative MM, EMEA (PAM)",
+    "updated_at": "2026-11-29T20:02:54+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_fdc7932effc0": {
