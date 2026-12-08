@@ -9844,6 +9844,158 @@
       "probability_low": 15.0
     }
   },
+  "opp_06e5c0f62dba": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 34,
+    "budget_min": 29,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Virtusa",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "EUR",
+    "deadline": "2027-02-06T01:02:37+00:00",
+    "description": "This is a remote position. We are currently recruiting an Application Support Lead on behalf of our client, a leading global provider of Enterprise IT, Cloud, and Digital Transformation services (ICT sector). The Application Support Lead manages the day-to-day operations of the application support team to ensure high availability, performance, and stability of critical business applications. This role acts as a bridge between technical support engineers, development teams, IT infrastructure, and business stakeholders. The Application Support Lead oversees incident, problem, and change management processes, enforces Service Level Agreements (SLAs), drives root cause analysis (RCA), and leads continuous improvement initiatives across application environments. Location: Romania Responsibilities: Lead, mentor, and guide a team of Level 2 (L2) and Level 3 (L3) support engineers, fostering a collaborative, customer-centric culture. Manage shift schedules, on-call rotations, and resource allocation to ensure 24/7/365 or follow-the-sun operational coverage where required. Set clear performance objectives, conduct regular 1-on-1s, and support technical upskilling and career development for team members. Manage vendor and partner relationships for third-party tools, applications, or outsourced support tiers. Serve as an escalation point for critical (Severity 1 / Severity 2) application issues and service outages. Facilitate crisis calls and bridge communications during outages, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 290.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/virtusa/jobs/application-support-lead-remote-from-romania",
+    "id": "opp_06e5c0f62dba",
+    "is_demo": false,
+    "match_score": 80.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:02:37+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [],
+    "score": 70.7,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 20 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $290 on $290 (100% margin). $61 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $97 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 29.7,
+          "evidence": "Matched 6 profile skills: automation, ci/cd, excel, github actions, python, sql. Covers 40% of the 15 skills this listing names (missing: api, aws, azure, gcp)."
+        }
+      },
+      "final_score": 70.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 70.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "postgres",
+      "postgresql",
+      "mysql",
+      "excel",
+      "api",
+      "rest",
+      "aws",
+      "gcp",
+      "azure",
+      "github actions",
+      "ci/cd",
+      "automation",
+      "grafana",
+      "application-support-lead",
+      "application-support-manager",
+      "it-support-manager",
+      "it-service-operations-manager",
+      "technical-support-lead"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Application Support Lead (Remote from Romania)",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/virtusa/jobs/application-support-lead-remote-from-romania?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_06e8cc305869": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -13647,6 +13799,132 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_087353c6ffc9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Hiring a part-time Remote Backend Engineer into buzzabout to help marketing teams bring social media data into their age",
+    "competition_score": 85.1,
+    "confidence": 10.0,
+    "created_at": "2026-12-08T01:29:04+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Hiring a part-time Remote Backend Engineer into buzzabout to help marketing teams bring social media data into their agents. Please, send your cvs to [contact removed]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "PART_TIME",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "hn_50797843",
+    "id": "opp_087353c6ffc9",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-07T17:25:52Z",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 31.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 1.5,
+          "evidence": "Thin description; 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 15.3,
+          "evidence": "Direct email to the poster; no bidding war, no reputation gate."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 31.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 31.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "remote"
+    ],
+    "source": "hackernews",
+    "status": "SKIP",
+    "title": "Hiring a part-time Remote Backend Engineer into buzzabout to help marketing teams bring social media data into their age - contract role [part-time]",
+    "updated_at": "2026-12-08T01:29:04+00:00",
+    "url": "https://news.ycombinator.com/item?id=50797843",
+    "win_estimate": {
+      "band": "High",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "High (56-76%)",
+      "factors": [
+        {
+          "effect": "85%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "85%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "85%",
+          "to": "70%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "70%",
+          "to": "76%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "76%",
+          "to": "66%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 76.0,
+      "probability_low": 56.0
     }
   },
   "opp_08754dd7a848": {
@@ -35675,6 +35953,136 @@
       "probability_low": 15.0
     }
   },
+  "opp_19be48a03f1b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Gravity Global",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "\u00f0\u009f\u008c\u008d Join Our Global Team \u00c2 \u00c2 Gravity Global is the world\u00e2\u0080\u0099s most awarded marketing consultancy specialising in brands operating in complex markets. Led by strategy, innovation, technology, data, and creativity, we create brand-and-demand marketing programmes that drive transformational growth for our clients. \u00c2 With 14 wholly owned offices across the US, Europe and APAC, and our Global Talent Hubs in emerging markets, you can build a truly global career in a rapidly scaling organisation that\u00e2\u0080\u0099s shaping the future of marketing.\u00c2 \u00c2 At Gravity Global, we believe our people are our greatest strength. We\u00e2\u0080\u0099re a collective of creative thinkers, strategic storytellers, and data-driven innovators united by one mission \u00e2\u0080\u0093 to deliver exceptional work that makes an impact. We\u00e2\u0080\u0099re growing fast \u00e2\u0080\u0093 across continents and disciplines \u00e2\u0080\u0093 and we\u00e2\u0080\u0099re looking for passionate individuals who want to make a difference: for our clients, our teams, and the world around us.\u00c2 \u00c2 About the role This Account Director role supports a portfolio of mainly B2B clients including real estate, healthcare, aviation, etc. The role carries full P&L responsibility within a pod structure, including revenue growth, scope discipline, and margin performance. The Account Director is accountable for delivery excellence, commercial health, people development, and client satisfaction\u00e2\u0080\u0094balancing day-to-day execution with longer-term account growth and strategic progression. This is a hands-on leadership role with a \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138674",
+    "id": "opp_19be48a03f1b",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-06T14:00:04+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 2 profile skills: excel, forecasting. Covers 50% of the 4 skills this listing names (missing: api, aws)."
+        }
+      },
+      "final_score": 52.8,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "aws",
+      "forecasting",
+      "programming"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Account Director",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "45%",
+          "to": "50%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "50%",
+          "to": "35%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_19c174505799": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -54041,6 +54449,126 @@
       "probability_low": 4.0
     }
   },
+  "opp_27d704c84830": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Turner & Townsend",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries.\u00c2 Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people\u00e2\u0080\u0099s lives. Working in\u00c2 partnership\u00c2 makes it possible to deliver the world\u00e2\u0080\u0099s most impactful projects and\u00c2 programmes\u00c2 as we turn challenge into opportunity and complexity into success.\u00c2 Our capabilities include\u00c2 programme, project, cost, asset and commercial management, controls and performance, procurement and supply chain, net zero and digital solutions.\u00c2 We are\u00c2 majority-owned\u00c2 by CBRE Group, Inc., the world\u00e2\u0080\u0099s largest commercial real estate services and investment firm, with our partners holding a significant minority interest. Turner & Townsend and CBRE work together to provide clients with the premier\u00c2 programme, project and cost management offering in markets around the world.\u00c2 Job Description \u00c2 Turner & Townsend is looking for a Specifications Writer , that will serve as the technical authority defining how our EV Clients physical infrastructure is built, maintained, and scaled globally. The Design Studio builds and governs the physical footprint of our global network of facilities. Sitting at the intersection of architecture, engineering, and procurement, our mission is to translate spatial concepts into high-performance material standards. As a Specifications Writer, you will \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138652",
+    "id": "opp_27d704c84830",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-06T07:00:03+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "other"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Specifications Writer - EV Construction (Anticipated Opening)",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 2 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_2841c8666b9a": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -54306,6 +54834,144 @@
       ],
       "probability_high": 87.0,
       "probability_low": 65.0
+    }
+  },
+  "opp_28962a4e6281": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 34.07,
+    "budget_min": 26.7,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "TISTA Science and Technology Corporation",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:01:33+00:00",
+    "description": "Overview Introduction: Every deliverable we owe our Federal customer has a due date, an owner, and a path to acceptance. As the Deliverables Coordinator on a large Federal IT infrastructure contract, you\u2019ll keep track of all of them, so the right version reaches the right people on time, every time. You\u2019ll work with engineers, analysts, editors, and workstream leaders to keep work moving and to give leadership a clear, current picture of where every deliverable stands. If you like keeping many moving parts organized and want your work to support an important Federal mission, we\u2019d like to talk with you. Position Summary: The Deliverables Coordinator is part of TISTA\u2019s Deliverables Desk, a small team within the Program Management Office (PMO) that reviews every deliverable TISTA sends to the customer under the contract. The PMO manages the desk, and the Deliverables Coordinator takes daily priorities from the Senior Technical Editor. The Deliverables Coordinator works with every workstream on the contract. Workstreams own the content of their deliverables and the work to meet each date. The Deliverables Coordinator owns the record of what is due, who owns it, where it stands, and what happened when it was delivered. The Deliverables Coordinator supports: The deliverables tracker and calendar for every deliverable the contract owes the customer, from scheduled reports to ad hoc requests. Intake of drafts from workstreams and routing them to the editors. Internal due dates, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 200.25,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/tista-science-and-technology-corporation/jobs/deliverables-coordinator",
+    "id": "opp_28962a4e6281",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:01:35+00:00",
+    "profit_score": 20.1,
+    "risk_flags": [],
+    "score": 59.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.7,
+          "evidence": "Estimated net $200 on $200 (100% margin). $43 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $53 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 59.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 59.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "delivery-coordinator",
+      "document-control-coordinator",
+      "project-coordinator",
+      "program-coordinator",
+      "contract-delivery-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Deliverables Coordinator",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/tista-science-and-technology-corporation/jobs/deliverables-coordinator?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_28bb5a12f01d": {
@@ -103485,6 +104151,145 @@
       "probability_low": 21.0
     }
   },
+  "opp_486b252dec3e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 33.65,
+    "budget_min": 28.85,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Esko",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:05:51+00:00",
+    "description": "Imagine yourself\u2026 Doing meaningful work that makes an everyday impact on the world around you Growing your expertise and expanding your skillset with every project. Owning your ambition and fueling your career growth. It\u2019s all possible with a role at Esko . Esko , a Veralto company, is a global provider of integrated software and hardware solutions that accelerate the go-to-market process of packaged goods. Our integrated platform and comprehensive tools empower retailers, pre-media and trade shops, manufacturers, and converters to manage best-in-class packaging design and print processes. Innovation in the is built into the DNA of our business: every day, we challenge ourselves to be better by seeking out new ways to elevate our products, our processes, and our people. We also know that innovation and ingenuity starts with prioritizing a diverse workforce and a deeply inclusive workplace. We encourage people from all backgrounds to apply to our positions. The Opportunity The Inside Sales Executive carries a quarterly software sales quota and reports to the Inside Sales Manager. You win new customers and grow existing accounts by showing how Esko 's software addresses packaging workflow needs. In an SMB assignment, you own a portfolio of accounts with less than US$50 million in annual company revenue. In a field team assignment, you partner with Strategic, Enterprise, or Mid-Market sellers to identify and close smaller transactions, typically below US$5,000. Success requires \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 216.38,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/esko/jobs/inside-sales-executive-pacific-mountain-time-zones",
+    "id": "opp_486b252dec3e",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:05:52+00:00",
+    "profit_score": 20.6,
+    "risk_flags": [],
+    "score": 57.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.8,
+          "evidence": "Estimated net $216 on $216 (100% margin). $46 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $58 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: forecasting."
+        }
+      },
+      "final_score": 57.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 57.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "forecasting",
+      "inside-sales-executive",
+      "inside-sales-representative",
+      "software-sales-representative",
+      "b2b-sales-representative",
+      "account-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Inside Sales Executive - Pacific/Mountain Time zones",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/esko/jobs/inside-sales-executive-pacific-mountain-time-zones?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "45%",
+          "to": "35%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_487fecb2f002": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -105629,6 +106434,138 @@
       ],
       "probability_high": 76.0,
       "probability_low": 56.0
+    }
+  },
+  "opp_4a31b88d8504": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "\u00c5\u008cURA",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Our mission at \u00c5\u008cURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work \u00e2\u0080\u0094 both in and out of the office.\u00c2 We are looking for a Staff Integration Engineer to serve as the senior individual contributor anchor for Oura\u00e2\u0080\u0099s new Integration & Automation Engineering team. This role sets the technical direction for Business Technology Services (BTS) \u00e2\u0080\u0094 Oura\u00e2\u0080\u0099s business technology services layer that provides reusable, API\u00e2\u0080\u0091 and event\u00e2\u0080\u0091driven services to connect enterprise applications, data platforms, and external partners at scale \u00e2\u0080\u0094 as well as the surrounding integration platform, connecting our SaaS estate, ERP, and commercial systems as we scale globally and move toward public\u00e2\u0080\u0091company readiness, including emerging AI-augmented and agentic integration patterns when they are production-ready. The Staff Integration Engineer establishes engineering standards for integration quality, reliability, and reuse, enabling \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138685",
+    "id": "opp_4a31b88d8504",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-07T01:00:12+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 55.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: automation, ci/cd, excel. Covers 50% of the 6 skills this listing names (missing: analytics, api, aws)."
+        }
+      },
+      "final_score": 55.6,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 55.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "aws",
+      "ci/cd",
+      "automation",
+      "analytics",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Staff Integration Engineer",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_4a4615e8ac2a": {
@@ -117054,6 +117991,139 @@
       ],
       "probability_high": 59.0,
       "probability_low": 43.0
+    }
+  },
+  "opp_51b62c91ecc4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust pri",
+    "competition_score": 94.8,
+    "confidence": 60.0,
+    "created_at": "2026-12-08T01:29:04+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You\u2019ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and auditability. What You\u2019ll Do - Automate workflows such as invoice processing, vendor onboarding, expense reconciliation, contract review, and reporting. - Build AI tools and integrations connecting Google Workspace with accounting, ERP, AP, and vendor management systems. - Create pipelines to extract and validate data from invoices, statements, agreements, and other documents. - Add security controls, validation, logging, and audit trails to AI-assisted workflows. - Evaluate vendors, build tools where existing products fall short, and support safe adoption by staff. What We\u2019re Looking For - 4+ years in software engineering, systems integration, or automation. - Strong Python or TypeScript skills, with experience in REST APIs, webhooks, and SQL. - Experience deploying production LLM applications, including structured outputs, tool calling, document extraction, and evaluation. - Hands-on \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "hn_50802916",
+    "id": "opp_51b62c91ecc4",
+    "is_demo": false,
+    "match_score": 86.9,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-08T00:58:08Z",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 65.8,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 13.8,
+          "evidence": "Direct email to the poster; no bidding war, no reputation gate. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 21.1,
+          "evidence": "Matched 6 profile skills: automation, excel, python, reporting, rest api, sql. Covers 50% of the 8 skills this listing names (missing: api, rest, typescript, webhook)."
+        }
+      },
+      "final_score": 65.8,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 65.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "excel",
+      "api",
+      "rest",
+      "automation",
+      "webhook",
+      "typescript"
+    ],
+    "source": "hackernews",
+    "status": "REVIEW",
+    "title": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust pri - contract role",
+    "updated_at": "2026-12-08T01:29:04+00:00",
+    "url": "https://news.ycombinator.com/item?id=50802916",
+    "win_estimate": {
+      "band": "High",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "High (80-100%)",
+      "factors": [
+        {
+          "effect": "85%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "85%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "85%",
+          "to": "75%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+12%",
+          "factor": "Strong skill alignment",
+          "from": "75%",
+          "to": "87%",
+          "why": "6 profile skills named: automation, excel, python, reporting, rest api, sql."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "87%",
+          "to": "93%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 100.0,
+      "probability_low": 80.0
     }
   },
   "opp_51b81d5cabf9": {
@@ -134790,6 +135860,125 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_5b44a48a097f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Ping Identity",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:07+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work. We're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management. The Role The Director, Sales leads a team of Healthcare Strategic Account Executives responsible for creating and closing new enterprise customer relationships at Ping Identity. This leader owns new-logo strategy, territory design, pipeline creation, forecast discipline, deal execution, partner activation, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare",
+    "id": "opp_5b44a48a097f",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Mon, 07 Dec 2026 18:33:57 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: forecasting."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "forecasting"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Ping Identity: Director, Sales - Healthcare",
+    "updated_at": "2026-12-08T01:29:07+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_5b521f3c3d02": {
@@ -211993,6 +213182,136 @@
       "probability_low": 21.0
     }
   },
+  "opp_8bc18ca32b25": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Envista",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:04:19+00:00",
+    "description": "Job Description: The primary function of this position is to grow sales of the DEXIS product line by finding self-generated leads, following up on leads from marketing campaigns, as well as working with current and perspective customers to place additional product. Successful Sales Executive\u2019s will build strong partnerships with their assigned outside Sales Manager, as well as dealer partners to identify opportunities and grow sales within their assigned territory. ESSENTIAL DUTIES AND RESPONSIBILITIES Proactively make outbound calls to uncover and close sales opportunities to existing. Aggressively follow up on marketing generated leads. Maintain necessary database entries, spreadsheets, charts, files of communications and orders. Other outbound sales related duties/projects as directed. Providing customer service to internal and external customers. Generating and qualify leads through referrals. Flexible schedule in order to accommodate 8am \u2013 5pm in all 4 US mainland time zones. (potentially until 8pm EST). Be willing to travel up to 5% of the time Other duties as assigned Job Requirements: MINIMUM REQUIREMENTS Bachelor\u2019s degree or equivalent work experience required 3 + years over the phone/Inside Sales experience 3 + years experience of self-generating leads PREFERRED REQUIREMENTS Experience selling capital equipment over the phone Experience with following up on leads Experience with SAP and Microsoft Dynamics IND123 Target Market Salary Range: Actual compensation \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/envista/jobs/sales-executive-equipment",
+    "id": "opp_8bc18ca32b25",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-08T01:04:20+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "sales-executive",
+      "inside-sales-representative",
+      "territory-sales-representative",
+      "account-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Sales Executive, Equipment",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/envista/jobs/sales-executive-equipment?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+5%",
+          "factor": "US timezone requested",
+          "from": "30%",
+          "to": "35%",
+          "why": "Being US-based is an advantage here, not a barrier."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_8bc2b8af27e9": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -255439,6 +256758,149 @@
       "probability_low": 26.0
     }
   },
+  "opp_a68c9e052e62": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Intermedia",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you won\u00e2\u0080\u0099t be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great cloud technology. What\u00e2\u0080\u0099s more, we always look to promote from within and have many employees who have been with us 10, 15, and 20+ years! Culture at Intermedia is built on teamwork and transparency. We hold each other accountable and always have each other\u00e2\u0080\u0099s back! Are you ready to make your mark? About the Role: The Implementation Engineer (Integrations) designs, builds, and supports IVR and API integrations for enterprise contact center environments. This role works directly with customers to gather requirements, design call flows, and connect internal systems with third-party services such as CRM platforms, billing systems, and payment services. The position combines hands-on integration development, solution consulting, and troubleshooting to deliver \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138670",
+    "id": "opp_a68c9e052e62",
+    "is_demo": false,
+    "match_score": 44.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-06T12:40:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.8,
+          "evidence": "Matched 5 profile skills: api integration, automation, excel, python, sql. Covers 36% of the 11 skills this listing names (missing: api, aws, azure, graphql)."
+        }
+      },
+      "final_score": 52.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "The listing names 2 hard requirement(s) with nothing in the operator profile behind them: \"! culture at intermedia is built on teamwork\"; \"transparency\".",
+          "name": "Unmet stated requirements",
+          "points": 6.8
+        }
+      ],
+      "raw_total": 52.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "excel",
+      "api",
+      "rest",
+      "graphql",
+      "aws",
+      "azure",
+      "automation",
+      "webhook",
+      "javascript",
+      "programming"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Implementation Engineer - Contract",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 2 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_a6c036ad85ea": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -261126,6 +262588,138 @@
           "from": "36%",
           "to": "26%",
           "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_aa749d1be9c9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "\u00c5\u008cURA",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Our mission at \u00c5\u008cURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work \u00e2\u0080\u0094 both in and out of the office.\u00c2 We are looking for a Senior Integration Engineer to own the design, delivery, and operational health of a key integration domain within Oura's new Integration & Automation Engineering team. You will build and run services on Business Technology Services (BTS), Oura's business technology services layer that provides reusable, API- and event-driven services to connect enterprise applications, data platforms, and external partners at scale. You will connect our SaaS estate, ERP, and commercial systems as we scale globally and move toward public-company readiness. Working under broad direction from the Director and within the technical direction set by the Staff Integration Engineer and Enterprise Architecture, you will be the engineer other teams escalate to for your domain, and you will be accountable for the \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138684",
+    "id": "opp_aa749d1be9c9",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-07T00:40:04+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 55.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: automation, ci/cd, dashboard. Covers 50% of the 6 skills this listing names (missing: analytics, api, aws)."
+        }
+      },
+      "final_score": 55.6,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 55.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "aws",
+      "ci/cd",
+      "automation",
+      "dashboard",
+      "analytics",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Integration Engineer",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
         }
       ],
       "probability_high": 37.0,
@@ -279064,6 +280658,135 @@
       "probability_low": 32.0
     }
   },
+  "opp_b636d4e79091": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 39,
+    "budget_min": 20,
+    "budget_type": "HOURLY",
+    "category": "qa_review",
+    "client": "Global App Testing",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:02:52+00:00",
+    "description": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast and accurate test results with an impact-first quality focus. What you will do Execute test cases on various applications and platforms Identify, log, and track bugs and software defects efficiently Verify fixes and report test results accurately What the role requires This freelance role operates on a remote basis, allowing you to test real apps with flexible hours as an independent contractor. Benefits Remote work Your first months at Global App Testing You will have taken on testing real applications across different platforms, logged initial software defects, and delivered accurate test reports. These first months establish your routine with flexible hours and remote execution. Originally posted on Himalayas",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 1.83,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.15,
+    "estimated_net_revenue": 43.0,
+    "estimated_non_ai_effort": 0.32,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-8048270339",
+    "id": "opp_b636d4e79091",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:02:52+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 57.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 7.8,
+          "evidence": "85% of estimated effort is AI-carryable (1.8h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $43 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: automation."
+        }
+      },
+      "final_score": 57.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 57.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "automation",
+      "qa-tester",
+      "software-tester",
+      "test-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "QA Tester: Test Real Apps, Flexible Hours",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-8048270339?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_b647c8dbebd4": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -283519,6 +285242,129 @@
       "probability_low": 4.0
     }
   },
+  "opp_b93d709470c0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Coders Collective [doc.] - Remote - Contract We match vetted senior coders with teams that need to ship: Python, TypeScr",
+    "competition_score": 85.2,
+    "confidence": 25.0,
+    "created_at": "2026-12-08T01:29:04+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "hn_50802703",
+    "id": "opp_b93d709470c0",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-08T00:32:40Z",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 5.7,
+          "evidence": "Moderate description (>=300 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 12.4,
+          "evidence": "Direct email to the poster; no bidding war, no reputation gate."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 2 profile skills: automation, python. Covers 50% of the 4 skills this listing names (missing: react, typescript)."
+        }
+      },
+      "final_score": 52.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "automation",
+      "typescript",
+      "react",
+      "remote"
+    ],
+    "source": "hackernews",
+    "status": "SKIP",
+    "title": "Coders Collective [doc.] - Remote - Contract We match vetted senior coders with teams that need to ship: Python, TypeScr - contract role",
+    "updated_at": "2026-12-08T01:29:04+00:00",
+    "url": "https://news.ycombinator.com/item?id=50802703",
+    "win_estimate": {
+      "band": "High",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "High (69-93%)",
+      "factors": [
+        {
+          "effect": "85%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "85%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "85%",
+          "to": "75%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "75%",
+          "to": "81%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 93.0,
+      "probability_low": 69.0
+    }
+  },
   "opp_b942bd908fb3": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -285527,6 +287373,154 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_ba83db8c4091": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 105.77,
+    "budget_min": 84.13,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "AECOM",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world\u00e2\u0080\u0099s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Job Description The Staff Software Engineer is a senior individual contributor who designs, builds, and evolves modern enterprise applications and shared technology capabilities. This role remains deeply hands-on while providing technical direction across applications, services, and engineering teams. The ideal candidate brings strong full-stack and cloud engineering experience, with practical experience incorporating AI capabilities into production software. This position offers the flexibility of a remote work schedule and will be \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 841.3,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138655",
+    "id": "opp_ba83db8c4091",
+    "is_demo": false,
+    "match_score": 50.4,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-06T08:00:05+00:00",
+    "profit_score": 83.0,
+    "risk_flags": [],
+    "score": 66.3,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 16 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 15.3,
+          "evidence": "Estimated net $841 on $841 (100% margin). $177 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $280 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 18.6,
+          "evidence": "Matched 3 profile skills: ci/cd, python, sql. Covers 20% of the 15 skills this listing names (missing: api, aws, azure, docker)."
+        }
+      },
+      "final_score": 66.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 66.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "postgres",
+      "postgresql",
+      "api",
+      "rest",
+      "aws",
+      "azure",
+      "docker",
+      "kubernetes",
+      "terraform",
+      "ci/cd",
+      "typescript",
+      "react",
+      "node",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "REVIEW",
+    "title": "Staff Software Engineer",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 2 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_baa8f71dc2b3": {
@@ -298758,6 +300752,144 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_c31839ff4358": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "SpartanX LLC",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:05:51+00:00",
+    "description": "About SpartanX LLC At SpartanX, our approach is straightforward: we pair top-of-the-line solar technology with unmatched value. We deliver reliable solutions for homeowners while empowering our teams to grow, lead, and make a lasting impact. To be a Spartan means to lead with purpose, embrace challenges, and create meaningful change. Our mission is driven by innovation, integrity, and a commitment to excellence in solar energy. Join our community of professionals shaping the future of clean energy, where every project reflects our promise of Solar Done Right. Bilingual Solar Project Manager Full-Time | Remote \u2013 U.S. Based | About This Role Great Project Managers don't wait for problems to find them. They anticipate challenges, take ownership, and drive results. SpartanX is seeking an experienced, customer-focused Bilingual Solar Project Manager to oversee residential solar projects from contract execution through Permission to Operate (PTO). As the primary point of contact for homeowners, you will be responsible for managing project progression, setting realistic expectations, resolving operational challenges, and delivering an exceptional customer experience throughout the entire solar journey. We're looking for someone who understands residential solar operations, communicates with confidence, and possesses the ability to navigate difficult conversations while maintaining strong customer relationships. The ideal candidate is proactive, resourceful, highly organized, and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/spartanx-llc/jobs/bilingual-solar-project-manager-3417646809",
+    "id": "opp_c31839ff4358",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:05:52+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 52.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 52.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "solar-project-manager",
+      "project-manager",
+      "solar-operations-manager",
+      "renewable-energy-project-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Bilingual Solar Project Manager",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/spartanx-llc/jobs/bilingual-solar-project-manager-3417646809?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_c318d52a7843": {
@@ -316857,6 +318989,128 @@
       "probability_low": 4.0
     }
   },
+  "opp_cfe3d8ccc85a": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Meltzer Hellrung LLC",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:06+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "About Meltzer Hellrung We strive to be the \u00e2\u0080\u009cnew generation immigration solutions\u00e2\u0080\u009d provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a service-oriented mindset, and a compassionate approach to assist high-growth corporations in scaling their immigration programs, increasing their access to talent, and expanding operations into new markets. Our values describe the essence of our firm: We Are Authentic : We express our ideas, concerns, and are accepted for who we are. We share our quirks, strengths, vulnerabilities, and our interests. We value honesty and openness to foster an environment where everyone feels valued and accepted. We Take Ownership : We embrace our roles, responsibilities, and work with a sense of accountability and integrity. We take full responsibility for actions and outcomes. Owning our work honors our colleagues and those we seek help. We Are Resilient : We bear the weight of our clients\u00e2\u0080\u0099 expectations as their advocates and persevere through setbacks. We pursue all the options to help achieve the best outcomes for our clients. We Are Growth-Minded : We approach our service, our organization, and our careers with an innovative spirit. We look for ways to improve and progress as individuals and as a team. We continually look to evolve and add value. About the Billing Specialist Role Meltzer Hellrung is a growing \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1138667",
+    "id": "opp_cfe3d8ccc85a",
+    "is_demo": false,
+    "match_score": 46.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-06T11:40:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 46.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: aws, rest)."
+        }
+      },
+      "final_score": 46.3,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 46.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws",
+      "other"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Billing Specialist",
+    "updated_at": "2026-12-08T01:29:06+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 2 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_d07642e40c55": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -328375,6 +330629,130 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_d8e5fdc8810e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Open English",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:06:36+00:00",
+    "description": "Aplicar \u00fanica y exclusivamente si eres una persona referida por un empleado de Open English . Si no fuiste referido por un empleado de Open English te invitamos a revisar nuestro vacantes abiertas en el portal de vacantes. \u00a1 Open English viene cambiando vidas! Y por ello, somos l\u00edderes en el aprendizaje de idiomas en l\u00ednea durante 15 a\u00f1os. Ahora, junto a nuestras marcas, Open Mundo y Open English Junior, estamos orgullosos de ser un referente global en tecnolog\u00eda educativa (EdTech) que ofrece aprendizaje de idiomas en l\u00ednea a adultos y ni\u00f1os a trav\u00e9s de su marca y su excelente metodolog\u00eda. Actualmente, estamos en m\u00e1s de 25 pa\u00edses en 3 continentes. Nuestro team est\u00e1 creciendo... Estamos en la b\u00fasqueda de talentos para cubrir las siguientes posiciones: 1. Sales Development Representative (SDR): Ser\u00e1s responsable de apoyar al equipo de ventas B2B en la consecuci\u00f3n de nuevos clientes. Debe tener la capacidad de reconocer una oportunidad de venta clara y saber c\u00f3mo establecer una cita efectiva de preventa para nuestros ejecutivos de ventas externas, siendo creativo para llegar a los prospectos correctos (nivel de comodidad al hablar con los gerentes de compa\u00f1\u00edas y dem\u00e1s personas involucradas en la toma de decisiones), y demostrar habilidades efectivas de comunicaci\u00f3n oral y escrita, manteniendo la perseverancia y dedicaci\u00f3n para hacer un volumen productivo de llamadas. * Experiencia de 18 meses prospectando clientes B2B e intangibles de manera digital. 2. Sales Development \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/open-english/jobs/referidos-b2b",
+    "id": "opp_d8e5fdc8810e",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-08T01:06:36+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 50.4,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "sales-development-representative",
+      "business-development-executive",
+      "partner-sales-executive",
+      "customer-success-executive",
+      "customer-service"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Referidos B2B",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/open-english/jobs/referidos-b2b?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_d8f90ed65252": {
@@ -342874,6 +345252,127 @@
       "probability_low": 32.0
     }
   },
+  "opp_e366ee031652": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Grupo Financiero Inbursa",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:07:55+00:00",
+    "description": "\u00a1S\u00e9 parte de Grupo Financiero Inbursa ! Estamos en b\u00fasqueda de un Asesor Financiero para fortalecer nuestro equipo comercial. Buscamos personas con iniciativa, pasi\u00f3n por las ventas y gusto por el trato con clientes. Lo que har\u00e1s: Detectar oportunidades y atraer nuevos clientes. Brindar asesor\u00eda personalizada en soluciones financieras y de pago. Dar seguimiento puntual a solicitudes y mantener relaciones de confianza. Reportar tus avances y resultados de manera constante. Lo que necesitamos de ti: Tener al menos 28 a\u00f1os de edad. Experiencia previa en ventas o atenci\u00f3n al cliente. Habilidades de comunicaci\u00f3n, negociaci\u00f3n y trabajo en equipo. Disponibilidad de horario y orientaci\u00f3n clara a cumplir metas. Lo que ofrecemos: Capacitaci\u00f3n continua sin costo. Plan de desarrollo profesional con oportunidades reales de crecimiento. Un ambiente de trabajo din\u00e1mico, colaborativo y retador. \ud83d\udce9 Env\u00eda tu CV y comienza tu carrera en Inbursa. Requisitos Estudios Educaci\u00f3n media superior -Bachillerato General Valorado Experiencia profesional 1 a\u00f1o Originally posted on Himalayas",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/grupo-financiero-inbursa/jobs/tu-experiencia-en-ventas-vale-oro-unete-como-asesor-a-nuestro-banco",
+    "id": "opp_e366ee031652",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-08T01:07:56+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "financial-advisor",
+      "sales-advisor",
+      "financial-sales-representative"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Tu Experiencia en Ventas Vale Oro: \u00danete como Asesor a nuestro banco",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/grupo-financiero-inbursa/jobs/tu-experiencia-en-ventas-vale-oro-unete-como-asesor-a-nuestro-banco?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_e3d3076dc0cf": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -343146,6 +345645,152 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_e402119f3587": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 125.0,
+    "budget_min": 62.5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Walmart - Internal",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-08T01:29:05+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T01:09:59+00:00",
+    "description": "Position Summary... As Senior Director, Merchandising \u2013 Furniture (D71), you will lead one of Walmart's most strategically significant and transformative commercial opportunities. Furniture is one of the most compelling growth opportunities in General Merchandise. In a category navigating significant industry headwinds, your mission is to build the strategy, the team, and the ecosystem that transforms Walmart into the undisputed destination for furniture customers. You will lead a portfolio of Director-level leaders responsible for business development, strategic partnerships, premium assortment, last mile solutions, and innovative store experience \u2013 driving a unified strategy that connects world-class store execution with digital acceleration, marketplace growth, and the kind of supplier relationships that no competitor can replicate. What you'll do... Setting strategic direction: Owning the multi-year vision transformation plan for D71 Furniture, aligned to Walmart's corporate priorities and the real opportunity the market presents. Building the partner ecosystem: Owning executive-level relationships with major strategic partners \u2013 3rd party retailers, last-mile providers, brand partners, and marketplace sellers. Leading a high-performing team: Managing, developing, and inspiring a portfolio of Director-level leaders, along with their direct reports. Driving omni-channel growth: Integrating digital acceleration (SEO, CVR, PDP quality, site experience), store experience, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261208T012903Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 468.75,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/walmart-com/jobs/senior-director-merchandising-furniture",
+    "id": "opp_e402119f3587",
+    "is_demo": false,
+    "match_score": 73.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-08T01:09:59+00:00",
+    "profit_score": 68.4,
+    "risk_flags": [],
+    "score": 70.1,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.6,
+          "evidence": "Estimated net $469 on $469 (100% margin). $100 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $125 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.9,
+          "evidence": "Matched 2 profile skills: excel, forecasting. Covers 67% of the 3 skills this listing names (missing: aws)."
+        }
+      },
+      "final_score": 70.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 70.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "aws",
+      "forecasting",
+      "director-of-merchandising",
+      "merchandising-director",
+      "category-management-director",
+      "merchandising-strategy-director"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Senior Director, Merchandising - Furniture",
+    "updated_at": "2026-12-08T01:29:05+00:00",
+    "url": "https://himalayas.app/companies/walmart-com/jobs/senior-director-merchandising-furniture?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-19%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "16%",
+          "to": "6%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 19.0,
+      "probability_low": 0.0
     }
   },
   "opp_e4191a9036da": {
