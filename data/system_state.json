@@ -93,7 +93,7 @@
       "key": "audit_log",
       "label": "Audit Log",
       "health": "HEALTHY",
-      "detail": "1,033 events recorded.",
+      "detail": "1,034 events recorded.",
       "last_success": "",
       "blocking_reason": "",
       "state": "",
@@ -113,8 +113,8 @@
       "key": "ai_worker",
       "label": "AI Worker",
       "health": "HEALTHY",
-      "detail": "Verified. A real `ClaudeWorker.execute -> claude -p` call succeeded 0h ago on a GitHub Actions runner, at commit 58b676c2 on main, authenticated by CLAUDE_CODE_OAUTH_TOKEN with no paid API key present.",
-      "last_success": "2026-12-08T00:08:51+00:00",
+      "detail": "Verified. A real `ClaudeWorker.execute -> claude -p` call succeeded 0h ago on a GitHub Actions runner, at commit bc6082d2 on main, authenticated by CLAUDE_CODE_OAUTH_TOKEN with no paid API key present.",
+      "last_success": "2026-12-08T22:09:09+00:00",
       "blocking_reason": "",
       "state": "HEALTHY",
       "light": "GREEN"
@@ -162,6 +162,6 @@
   },
   "started_at": "2026-09-12T01:07:15+00:00",
   "stopped_at": "2026-09-12T01:07:16+00:00",
-  "updated_at": "2026-12-08T17:49:31+00:00",
+  "updated_at": "2026-12-08T22:29:19+00:00",
   "has_real_revenue": false
 }
