@@ -545,6 +545,153 @@
       "probability_low": 15.0
     }
   },
+  "opp_00981faa3cda": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 76.51,
+    "budget_min": 44.42,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "SCAN",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:56:38+00:00",
+    "description": "Founded in 1977 as the Senior Care Action Network, SCAN began with a simple but radical idea: that older adults deserve to stay healthy and independent. That belief was championed by a group of community activists we still honor today as the \u201c12 Angry Seniors.\u201d Their mission continues to guide everything we do. Today, SCAN is a nonprofit health organization serving more than 500,000 people across Arizona, California, Nevada, New Mexico, Texas, and Washington, with over $8 billion in annual revenue. With nearly five decades of experience, we have built a distinctive, values-driven platform dedicated to improving care for older adults. Our work spans Medicare Advantage, fully integrated care models, primary care, care for the most medically and socially complex populations, and next-generation care delivery models. Across all of this, we are united by a shared commitment: combining compassion with discipline, innovation with stewardship, and growth with integrity. At SCAN , we believe scale should strengthen\u2014not dilute\u2014our mission. We are building the future of care for older adults, grounded in purpose, accountability, and respect for the people and communities we serve. The Job The Revenue Accounting Specialist - SCAN Temp is responsible for complex analysis involving Centers of Medicare and Medicaid Services (CMS) Medicare revenue, MMR and PPR data reconciliation, California Department of Healthcare Services (DHCS) and Premium Billing Revenue. This position will report to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 333.15,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp",
+    "id": "opp_00981faa3cda",
+    "is_demo": false,
+    "match_score": 81.9,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-17T20:56:38+00:00",
+    "profit_score": 47.7,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 54.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.8,
+          "evidence": "Estimated net $333 on $333 (100% margin). $71 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $89 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 30.2,
+          "evidence": "Matched 3 profile skills: automation, excel, sql. Covers 100% of the 3 skills this listing names."
+        }
+      },
+      "final_score": 54.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 66.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sql",
+      "excel",
+      "automation",
+      "revenue-accountant",
+      "accounting-specialist",
+      "financial-analyst",
+      "accounts-receivable-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Revenue Accounting Specialist - SCAN Temp",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_009c2ee6b292": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -12125,6 +12272,138 @@
       "probability_low": 15.0
     }
   },
+  "opp_071f20b5bdb4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 72.12,
+    "budget_min": 43.27,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Alera Group",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:50:09+00:00",
+    "description": "OVERVIEW Legal Entity & Carrier Consolidation Specialist Location: Remote About Alera Group Founded in 2017, Alera Group is one of the nation's leading independent insurance and financial services firms. We combine the strength of a national organization with the personalized service and expertise of local teams to help clients succeed across Employee Benefits, Property & Casualty Insurance, Retirement Plan Services, Wealth Services, and Human Capital Solutions. The Opportunity Do you understand insurance carrier relationships, agency appointments, broker codes, and the details that keep insurance operations running smoothly? Alera Group is seeking a Legal Entity & Carrier Consolidation Specialist to support our enterprise transformation efforts across Employee Benefits (EB) and Property & Casualty (P&C). You'll take hands-on ownership of carrier and legal entity consolidation activities\u2014from gathering information and preparing documentation to resolving exceptions and confirming completion. Your work will help protect client service, carrier access, and commission continuity as we bring offices and operations together. Why Join Alera Group ? Collaborate with purpose \u2013 Work alongside colleagues who believe the best results come from strong partnerships, shared expertise, and supporting one another. Build your career \u2013 Expand your expertise through meaningful work, continuous learning, and opportunities across a growing national organization. Make an impact \u2013 Help businesses \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 324.53,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/alera-group/jobs/legal-entity-carrier-consolidation-specialist",
+    "id": "opp_071f20b5bdb4",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-17T20:50:09+00:00",
+    "profit_score": 47.2,
+    "risk_flags": [],
+    "score": 62.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.7,
+          "evidence": "Estimated net $325 on $325 (100% margin). $69 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $87 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 62.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 62.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "legal-entity-and-carrier-consolidation-specialist",
+      "insurance-operations-specialist",
+      "carrier-contracting",
+      "licensing-specialist",
+      "insurance-compliance-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Legal Entity & Carrier Consolidation Specialist",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/alera-group/jobs/legal-entity-carrier-consolidation-specialist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_072479ec8a07": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -22494,6 +22773,139 @@
       "probability_low": 4.0
     }
   },
+  "opp_0cef1157a8f3": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "POSEIDON",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:49:19+00:00",
+    "description": "About POSEIDON POSEIDON is an independent international communications and influencer management company operating at the intersection of brands, talent, culture and sport. Across Europe and the Middle East, we work within fashion, beauty, lifestyle, hospitality, entertainment and sports, connecting ambitious brands with exceptional talent and culturally relevant commercial opportunities. Our experience includes campaigns and collaborations involving Prada Beauty, Gucci, Dior, Calvin Klein, Farfetch, PUMA, Est\u00e9e Lauder, Sony and Ritz-Carlton. We are selective by choice, ambitious by nature and international by design. Department: Managing Director\u2019s Office Working arrangement: Fully remote Weekly commitment: 40 hours - full-time required Duration: 3-6 months; six months or longer preferred Reporting to: Founder & Managing Director The role POSEIDON is looking for an exceptional individual to work directly alongside its Founder and Managing Director, supporting the strategic development, operational management and international expansion of the business. This is a high-exposure position within a growing international company, offering direct insight into entrepreneurship, business strategy, commercial development and executive decision-making. The successful candidate will work across POSEIDON \u2019s business divisions, contributing to strategic initiatives, improving internal operations and helping translate management decisions into tangible outcomes. We are looking for someone \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/poseidon-comms/jobs/founder-s-associate-intern-strategy-operations",
+    "id": "opp_0cef1157a8f3",
+    "is_demo": false,
+    "match_score": 79.2,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-17T20:49:20+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 29.2,
+          "evidence": "Matched 3 profile skills: automation, excel, reporting. Covers 67% of the 3 skills this listing names (missing: rest)."
+        }
+      },
+      "final_score": 58.2,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "automation",
+      "strategy-and-operations-mba-intern",
+      "business-strategy",
+      "business-operations",
+      "business-development",
+      "management-consulting-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Founder's Associate Intern (Strategy & Operations)",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/poseidon-comms/jobs/founder-s-associate-intern-strategy-operations?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_0cf2863531c9": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -30444,6 +30856,143 @@
       "probability_low": 15.0
     }
   },
+  "opp_13c989a75ee0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "phData",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:52:40+00:00",
+    "description": "Join phData , a remote-first AI and data consultancy company with employees across the United States, Latin America, and India. We partner with industry leaders, including Anthropic, AWS, Glean, Snowflake and dbt, to build the systems enterprises need to lead the next era of business. Why phData ? Preferred Partner in the Anthropic Claude Partner Network AWS Premier Tier Services Partner Snowflake Implementation Partner of the Year \u2014 7 consecutive years, and 2026 Snowflake AI Partner of the Year 2025 Fivetran partner of the year (4th consecutive year) 2025 dbt Labs partner of the year (3x winner) with Visionary partner status 2026 KNIME Customer Excellence Partner of the Year #1 Partner in Snowflake Advanced Certifications 600+ expert Cloud Certifications (AWS, Sigma, Azure, Dataiku and more) Recognized as an award-winning workplace in the US, India and LATAM About the Role Enterprises are spending real money on data and AI, and a large share of that spend goes to building the wrong thing well. You are the person who stops that. You sit between executives, IT, and business teams who rarely describe the same problem the same way, and you turn their disagreement into a vision, a scope, and success metrics everyone has signed up to. If you do the job poorly, a client funds a pilot that never ties to an outcome and nobody can say what it was worth. This is client-facing consulting work with real ambiguity, and you will be asked to defend your analysis to people more senior than \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/phdata/jobs/sr-business-analyst",
+    "id": "opp_13c989a75ee0",
+    "is_demo": false,
+    "match_score": 47.4,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-17T20:52:41+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 49.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.5,
+          "evidence": "Matched 2 profile skills: automation, excel. Covers 25% of the 8 skills this listing names (missing: analytics, aws, azure, dbt)."
+        }
+      },
+      "final_score": 49.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 49.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "snowflake",
+      "dbt",
+      "excel",
+      "aws",
+      "azure",
+      "automation",
+      "react",
+      "analytics",
+      "business-analyst",
+      "data-business-analyst",
+      "product-analyst",
+      "business-intelligence-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Sr. Business Analyst",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/phdata/jobs/sr-business-analyst?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_13d84f12a240": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -32921,6 +33470,126 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_150cb27536e4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Red Hat",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:12+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: London Job Summary The Red Hat Sales team is looking for a Strategic Account Executive to join us in the UK. Based in the South East, in this role you will be responsible for retaining and growing sales within the UK Public Sector vertical focused on sell-to Defence Primes. In this role you will be responsible for helping our customers and partners make business and IT transformations using Red Hat services and solutions. As a Strategic Account Executive, you will gain an understanding of our customers\u2019 processes, needs, and challenges while promoting the value of Red Hat\u2019s solutions and how they can deliver value to the customer. What you will do: Be responsible for growing and developing the assigned UK Defence Primes business in all aspects of the relationship Cultivate relationships within an organisation, including C-level executives, in order to position Red Hat as a strategic partner to their business. Engage partners, to strengthen Red Hat\u2019s customer value proposition. Translate Red Hat\u2019s sales strategy into a relevant account-level strategy for each customer. Apply knowledge of relevant use cases and Red Hat\u2019s strategic offerings in order to build value propositions that identify and deliver increased upsell, cross-sell, and renewals business opportunities Work closely with an extended team of Red Hat Solution Architects, Specialist sales, Customer Success teams and industry experts to form your Account Strategy Collaborate with the account team to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes",
+    "id": "opp_150cb27536e4",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Thu, 17 Dec 2026 13:40:08 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "kubernetes"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Red Hat: Strategic Accounts Manager - UK Defence Primes",
+    "updated_at": "2026-12-17T21:52:12+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_1529d920bf92": {
@@ -94241,6 +94910,143 @@
       "probability_low": 4.0
     }
   },
+  "opp_3b810c251568": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 40.38,
+    "budget_min": 34.33,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Monzo",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "GBP",
+    "deadline": "2027-02-15T20:58:38+00:00",
+    "description": "\ud83d\ude80 We\u2019re on a mission to make money work for everyone. We\u2019re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We\u2019re not only about selling products - we want to solve problems and change lives through Monzo . \ud83d\udccd London/Cardiff/UK Remote | \ud83d\udcb0 \u00a371,400 - \u00a384,000 + Incentive Awards tied to your performance + benefits \u2728 Our Financial Crime team \u2b50 We\u2019re looking for an Associate Lead Financial Crime Analyst to help us scale and strengthen our financial crime controls for Monzo \u2019s Business Banking customers. Business Banking brings a different set of challenges. From understanding complex business structures and assessing higher-risk businesses to spotting unusual cash usage and transaction patterns, we need controls that are effective, proportionate and designed around the risks our business customers can present. You\u2019ll join our Financial Crime Collective and work closely with teams \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 257.47,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/monzo/jobs/associate-lead-fincrime-analyst",
+    "id": "opp_3b810c251568",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-17T20:58:39+00:00",
+    "profit_score": 45.6,
+    "risk_flags": [],
+    "score": 39.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.4,
+          "evidence": "Estimated net $257 on $257 (100% margin). $55 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $69 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 39.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 39.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "financial-crime-analyst",
+      "financial-crime-risk-management",
+      "aml-analyst",
+      "compliance-analyst",
+      "fincrime-business-banking-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Associate Lead Fincrime Analyst",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/monzo/jobs/associate-lead-fincrime-analyst?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_3b91f7e53d71": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -131060,6 +131866,146 @@
       "probability_low": 65.0
     }
   },
+  "opp_5298e95c86c1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Red Hat",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:12+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead the resolution of complex, high-severity customer issues across Kubernetes, Red Hat OpenShift and OpenStack platforms, and serve as a final escalation point for our customers. Our team operates on a follow-the-sun model, ensuring 24/7 coverage and rapid response times. While this may occasionally require shifts outside typical local business hours, total work hours remain consistent with a standard work week. A rotational on-call schedule is a mandatory part of this role: on-call experts provide immediate support for urgent cases, including direct customer contact (call/Teams) and prompt engagement in designated war rooms. All interventions are performed in live environments and must strictly follow the Standard Network Touch Policy. What you will do: Manage, troubleshoot and optimize containerized applications and infrastructure deployed on Kubernetes, Red Hat OpenShift and OpenStack platforms. Serve as the Subject Matter Expert (SME) for core cloud infrastructure technologies, including advanced Linux (CentOS) system administration, Docker/containers and complex networking configurations. Lead the investigation and resolution of complex, high-severity customer issues, quickly diagnosing problems across the entire cloud stack. Identify \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139062",
+    "id": "opp_5298e95c86c1",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-16T14:40:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 36.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: automation, excel, python. Covers 50% of the 6 skills this listing names (missing: api, docker, kubernetes)."
+        }
+      },
+      "final_score": 36.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 48.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "excel",
+      "api",
+      "docker",
+      "kubernetes",
+      "automation",
+      "customer support"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Principal Technical Support Engineer",
+    "updated_at": "2026-12-17T21:52:12+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_529d24f7dddc": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -161019,6 +161965,122 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_621f8282e031": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "web_research",
+    "client": "Thomson Reuters",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-17T21:52:12+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description As a Sales Executive focusing on our comprehensive legal suite for small Canadian law firms (1-10 attorneys), you'll have the unique opportunity to help these practices overcome their most pressing challenges while significantly enhancing their operational efficiency. This role combines your passion for relationship building with the satisfaction of delivering solutions that genuinely impact how Canadian legal professionals serve their clients. By connecting ambitious law firms with our powerful legal research, practice management, and workflow tools, you'll not only drive revenue growth but also participate in the digital transformation of an entire profession across Canada's diverse legal markets. Key Responsibilities Prospecting in order to identify new firms interested in Thomson Reuters on-line products/services Creating and implementing plans for the effective coverage of assigned territory Preparing and tracking the effectiveness of account plans; Forecasting sales Generating sales growth by pursuing new prospects, following up on leads from a variety of sources Building relationships with existing customers in support of customer retention strategies Providing client/prospect data for the CRM system Reporting weekly/monthly on all sales activity, market trends, competitor information, etc. Required Qualifications A university degree (business or professional) or equivalent business experience Ability to develop new customer accounts requiring heavy \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.6,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.8,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 1.2,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139056",
+    "id": "opp_621f8282e031",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-16T13:00:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 14.6,
+          "evidence": "75% of estimated effort is AI-carryable (3.6h AI / 1.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: excel, forecasting, reporting. Covers 50% of the 4 skills this listing names (missing: aws, rest)."
+        }
+      },
+      "final_score": 56.6,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws",
+      "forecasting",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Sales Executive",
+    "updated_at": "2026-12-17T21:52:12+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (43-59%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "45%",
+          "to": "51%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 59.0,
+      "probability_low": 43.0
     }
   },
   "opp_6222589a2791": {
@@ -197643,6 +198705,136 @@
       "probability_low": 32.0
     }
   },
+  "opp_75df3d7dbbaa": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 4,
+    "budget_min": 4,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Welo Global",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:46:55+00:00",
+    "description": "OVERVIEW Are you tech-savvy? Have a passion for quality? We are looking for Data Raters to work on projects aimed at advancing AI technologies. Join us for a unique chance to kickstart your career in the AI field! This project is an excellent starting point for entry-level candidates. We offer comprehensive learning support, making it a great opportunity to gain experience in data annotation and data rating within the AI field\u2014an industry currently in high demand for skilled specialists, especially those with expertise in localization and linguistic proficiency. MAIN DUTIES Follow project-specific guidelines to conduct research on e-commerce data. Evaluate the usefulness of product filters and results based on the research. Rate the e-commerce data according to the guidelines provided. Project Details: Artemis Engagement Type: Freelance Rate: $ 4/hour By applying, you'll become part of our Freelance community, opening doors to a range of projects tailored to your skills and availability, particularly highlighting localization and linguistic expertise. Payment rates for future projects may vary, ensuring fair compensation that reflects your location, industry, and skill set. Joining us means contributing to our current project and becoming part of our dynamic network. This is a unique chance to enhance global user experiences and apply your language skills in meaningful ways. Requirements Fully Proficient in English Linguistic competency in English equal to the following: ILR \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 30.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-english-canada",
+    "id": "opp_75df3d7dbbaa",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-17T20:46:56+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 55.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $30 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 55.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 55.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "data-rater",
+      "data-annotator",
+      "search-relevance-specialist",
+      "e-commerce-search-evaluator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Artemis AI Data Rater - English (Canada)",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-english-canada?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_75e2bfb82b6f": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -207650,6 +208842,140 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_7b9cafbe55c5": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "LiveArea",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T21:02:09+00:00",
+    "description": "Hybris Solution Architect The SAP Hybris Solution Architect (SA) has one of the most critical roles for a project. As the name suggests, the SA is responsible for understanding the entire solution to be implemented for a LiveArea Client. Reporting to the Area Vice President of SAP/Hybris, the Solution Architect is responsible for Business Functionality, Application, Data, Integration, System Architectures, Build and Deploy process, and over all client management. Responsibilities include: Scope - is intimately familiar with the features/requirements as defined in the statement of work; the SA is responsible for ensuring that the architecture is done in a practical, cost effective manner utilizing PFS assets where applicable Responsible for developing/enforcing the application architecture used to develop code on the project, including context diagrams, data flows, and customizations Approving or designing the data load process - guiding the data architect or catalog lead on what needs to be loaded in the application and designing the feed schedule with the business to ensure that it meets the business requirements Ensuring best practices are followed by enforcing coding standards (SDLC guidelines), JavaDocs, Unit Tests and performing code reviews Responsible for ensuring all components are well documented Defining the project tracks and track leads (Member, Order, Catalog, Integration, etc.) Provides Proofs of Concepts to explore the best method for problem resolution The SA \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/livearea/jobs/solution-architect-hybris-remote-anywhere-in-us",
+    "id": "opp_7b9cafbe55c5",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-17T21:02:11+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: excel, reporting, sql. Covers 50% of the 4 skills this listing names (missing: mysql, rest)."
+        }
+      },
+      "final_score": 58.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 58.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "sql",
+      "mysql",
+      "excel",
+      "rest",
+      "solutions-architect",
+      "sap-hybris",
+      "ecommerce-architecture",
+      "technical-architect",
+      "enterprise-software-consulting"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Solution Architect - hybris (Remote Anywhere in US)",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/livearea/jobs/solution-architect-hybris-remote-anywhere-in-us?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_7be1240b23fd": {
@@ -409099,6 +410425,135 @@
       "probability_low": 26.0
     }
   },
+  "opp_f50911330951": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Crowdstrike",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:45:42+00:00",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u2019t changed \u2014 we\u2019re here to stop breaches, and we\u2019ve redefined modern security with the world\u2019s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u2019re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike Services is seeking a Platform Professional Services Consultant who would be responsible for the planning, deployment, implementation, and operational support of the CrowdStrike \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/crowdstrike/jobs/professional-services-sr-platform-analyst-remote-mex",
+    "id": "opp_f50911330951",
+    "is_demo": false,
+    "match_score": 64.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-17T20:45:42+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 11 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.6,
+          "evidence": "Matched 3 profile skills: automation, python, sql. Covers 43% of the 7 skills this listing names (missing: api, aws, azure, gcp)."
+        }
+      },
+      "final_score": 50.6,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "api",
+      "aws",
+      "gcp",
+      "azure",
+      "automation",
+      "platform-professional-services-consultant",
+      "cybersecurity-consultant",
+      "security-operations-consultant",
+      "incident-response-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Professional Services Sr. Platform Analyst (Remote, MEX)",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/crowdstrike/jobs/professional-services-sr-platform-analyst-remote-mex?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_f509f78c4c64": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -414615,6 +416070,138 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_f893dc5e496f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "saas.group",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-17T21:52:11+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T20:45:24+00:00",
+    "description": "This role is part of our ScraperAPI team, one of our growing brands at saas.group . ScraperAPI is an enterprise-scale web scraping solution, trusted by businesses across a wide range of industries to extract crucial data at scale. From e-commerce, travel to real estate and market research, we support companies in turning the web into actionable insights. We're currently on an exciting growth journey, scaling rapidly as demand for reliable, high-performance web scraping and data keeps rising. Profile Overview As our Junior Enterprise Account Manager, you'll own the day-to-day relationships for a portfolio of ScraperAPI's enterprise customers, from onboarding through renewal. You'll join the Success function of our Customer Experience team, working closely with our Enterprise Account Manager and partnering with Support, Billing and Product to keep our largest customers happy and growing. You won't just manage accounts. You'll also help shape how our Customer Success team works as we scale: documenting what works, spotting gaps and building the playbooks and workflows the team relies on. It's a great fit for someone early in their account management career who wants real client ownership plus the chance to build something, not just follow a process. Your immediate impact in the first 3-6 months will be: Taking ownership of your enterprise account portfolio, running onboarding, regular check-ins and renewal prep with confidence Building out at least one repeatable Customer \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261217T215210Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/saas-group/jobs/junior-enterprise-account-manager",
+    "id": "opp_f893dc5e496f",
+    "is_demo": false,
+    "match_score": 52.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-17T20:45:24+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 47.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 12.7,
+          "evidence": "Matched 2 profile skills: excel, web scraping. Covers 33% of the 3 skills this listing names (missing: api, scraping)."
+        }
+      },
+      "final_score": 47.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 47.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "scraping",
+      "account-manager",
+      "enterprise-account-manager",
+      "customer-success-manager",
+      "customer-account-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Junior Enterprise Account Manager",
+    "updated_at": "2026-12-17T21:52:11+00:00",
+    "url": "https://himalayas.app/companies/saas-group/jobs/junior-enterprise-account-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "45%",
+          "to": "50%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "50%",
+          "to": "35%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
     }
   },
   "opp_f8c748a81bed": {
