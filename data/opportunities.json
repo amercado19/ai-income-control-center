@@ -27334,6 +27334,147 @@
       "probability_low": 52.0
     }
   },
+  "opp_0f4a5ed573af": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Clera",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T02:03:26+00:00",
+    "description": "About the Role Build and lead a western U.S. enterprise sales organization at an AI company, managing Account Executives focused on technology, media, and manufacturing. Reporting to the Global VP of Revenue, you will establish the regional sales function and drive growth through consultative enterprise sales. What You'll Do Build, manage, and develop a team of Account Executives, coaching them on discovery, stakeholder engagement, and enterprise deal management. Set regional priorities and prospecting strategies across large enterprise accounts to build pipeline. Guide teams through complex sales involving C-suite, product, and innovation leaders. Partner with Marketing, Product, and Customer Success on the customer lifecycle and go-to-market alignment. Build relationships across West Coast enterprise communities and partner ecosystems. Share regional market insights to inform pricing, product positioning, and industry narratives. Represent the organization in customer meetings, executive sessions, business reviews, and industry events, with estimated travel of 30% to 40%. What We're Looking For At least 5 years of experience managing enterprise sales teams or Account Executives, including hiring and coaching. 10 or more years of enterprise software or AI/ML sales experience with consistent quota attainment. Experience selling to technology-driven, innovation-focused enterprises across multiple verticals. A record of managing complex, multi-stakeholder sales cycles and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/clera/jobs/regional-vp-sales-west-9412067950",
+    "id": "opp_0f4a5ed573af",
+    "is_demo": false,
+    "match_score": 42.9,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T02:03:26+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 45.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.4,
+          "evidence": "Matched 2 profile skills: automation, reporting."
+        }
+      },
+      "final_score": 45.4,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "The listing names 2 hard requirement(s) with nothing in the operator profile behind them: \"managing enterprise sales teams or account executives\"; \"including hiring\".",
+          "name": "Unmet stated requirements",
+          "points": 6.8
+        }
+      ],
+      "raw_total": 45.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "automation",
+      "regional-vp-sales",
+      "regional-sales-vp",
+      "regional-vice-president-sales",
+      "regional-vice-president-of-sales",
+      "regional-sales-vice-president",
+      "vice-president-of-regional-sales",
+      "vp-sales",
+      "sales-director",
+      "head-of-sales"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Regional VP Sales, West",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/clera/jobs/regional-vp-sales-west-9412067950?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_0f5779c7684b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -39468,6 +39609,145 @@
       "probability_low": 21.0
     }
   },
+  "opp_17fea6dee052": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 24.04,
+    "budget_min": 24.04,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Vestd",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "GBP",
+    "deadline": "2027-02-17T01:51:23+00:00",
+    "description": "Role: SMB Accountant Executive Job Title: Equity Consultant Reports to: Scale Team Lead Location: Remote/Hybrid working (UK-based). We are currently a remote-first organisation, but hybrid working may be an option in the future. Salary: Up to \u00a350,000 p.a plus 30% O.T.E depending on experience, plus equity and benefits Hours: Full-Time 37.5 hours per week A note about recruitment at Vestd We recognise how challenging the job market can be for candidates, and at Vestd we strive to provide a positive candidate experience. If you are interested in this opportunity, we kindly request that your application and all communication go through official application channels. Apply via our website careers page, other job site or LinkedIn, as opposed to sending the team individual emails or LinkedIn direct messages. We want each candidate to be considered fairly, and for everyone who applies to receives a consistent experience. Contacting Vestd employees via email, personal social media, or other informal routes is not appropriate. We also have a zero-tolerance approach to any form of harassment or abuse directed at our team. Candidates who do not respect these boundaries may be disqualified from the recruitment process and, in serious cases, barred from applying in future. About Vestd Vestd is a leading sharetech platform for equity management - shares schemes, fund raising, company secretarial and much more. Our regulated platform makes light work of all of the most popular and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 180.3,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/vestd/jobs/smb-accountant-executive-uk",
+    "id": "opp_17fea6dee052",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T01:51:23+00:00",
+    "profit_score": 19.5,
+    "risk_flags": [],
+    "score": 51.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.6,
+          "evidence": "Estimated net $180 on $180 (100% margin). $38 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $48 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: react, rest)."
+        }
+      },
+      "final_score": 51.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 51.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "react",
+      "equity-consultant",
+      "b2b-sales-consultant",
+      "account-executive",
+      "new-business-sales-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "SMB Accountant Executive - UK",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/vestd/jobs/smb-accountant-executive-uk?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_18055f72227d": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -47731,6 +48011,143 @@
     "title": "Senior Product Manager, AI Agents & Automation",
     "updated_at": "2026-09-12T03:37:19+00:00",
     "url": "https://himalayas.app/companies/jerry/jobs/senior-product-manager-ai-agents-automation",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
+  "opp_1d58539a9857": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 134.62,
+    "budget_min": 82.69,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Workiva",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T01:57:56+00:00",
+    "description": "The Account Executive on our Corporate Commercial Expansions Team is responsible for obtaining new business in the form of customer expansion sales opportunities from executive-level buyers and influencers at current customer accounts. Account Executives are focused on selling Workiva \u2019s core platform and collaborate with other Workiva Solution Sales teams to deliver multi-solution sales. Successful candidates will build relationships and identify Workiva products and solutions that meet customer needs to drive customer expansion within an assigned territory. Sales growth is attained through new customer subscriptions, professional services, delivery and training. What You\u2019ll Do Actively seek out sales opportunities in collaboration with peer Sales teams, Inside Sales, and Partnerships to generate qualified sales pipeline Utilize information gathered during the needs analysis phase partner with Solutions Consulting Team to deliver a compelling demonstration of the Workiva platform Skillfully address customer objections - removing obstacles - and finding solutions to various client challenges Lead the sales process naturally - guiding it to a close by effectively showcasing Workiva 's value proposition Regularly and promptly update customer relationship management tools to report customer contacts Provide consistent and accurate forward-looking information through pipeline analysis to forecast sales Develop and execute a sales strategy with purposeful action to secure the \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 620.17,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/workiva/jobs/account-executive-corporate-commercial-expansions",
+    "id": "opp_1d58539a9857",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T01:57:56+00:00",
+    "profit_score": 71.1,
+    "risk_flags": [],
+    "score": 43.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.1,
+          "evidence": "Estimated net $620 on $620 (100% margin). $132 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $165 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 43.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 43.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "account-executive",
+      "enterprise-account-executive",
+      "saas-sales-executive",
+      "commercial-account-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Account Executive - Corporate Commercial Expansions",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/workiva/jobs/account-executive-corporate-commercial-expansions?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -97042,6 +97459,135 @@
       ],
       "probability_high": 27.0,
       "probability_low": 3.0
+    }
+  },
+  "opp_3bd021248fdd": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 48.08,
+    "budget_min": 38.46,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "CROZ DACH GmbH",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "EUR",
+    "deadline": "2027-02-17T01:57:47+00:00",
+    "description": "unser jobchat Als modernes Unternehmen verzichten wir auf Stino-Stellenanzeigen und m\u00f6chten dich mit einem neuen Format f\u00fcr die CROZ DACH begeistern. Vielen Dank f\u00fcr dein Interesse an uns und viel Spa\u00df beim Lesen des folgenden JobChats! Neulich im Abstimmungstermin: Joachim : \u201eArmin, wie l\u00e4uft es eigentlich mit der Mainframe-Umgebung unseres langj\u00e4hrigen Kunden?\u201c Armin : \u201eSehr gut! Wir \u00fcbernehmen Schritt f\u00fcr Schritt den Betrieb der Kernanwendungen, um die Umgebung schnell, stabil und auf aktuellen Db2-Versionen zu halten.\u201c Joachim : \u201eDas klingt nach einem gro\u00dfen Mehrjahresprojekt. Welche konkrete Rolle wollen wir aktuell besetzen?\u201c Armin : \u201eWir suchen einen Db2 for z/OS Systems Programmer / DBA (w/m/d) .\u201c Joachim : \u201eUnd wie sieht der t\u00e4gliche Fokus f\u00fcr diese Rolle aus?\u201c Armin : \u201eDas ist eine zentrale technische Schl\u00fcsselrolle. Es werden Db2 for z/OS Subsysteme installiert, aktualisiert und gewartet, Data Sharing betreut, Backup und Recovery gemanagt und eng mit den Anwendungsteams beim Performance Tuning zusammengearbeitet. Auch der Wissenstransfer an j\u00fcngere Teammitglieder ist ein wichtiger Bestandteil.\u201c Joachim : \u201eWelchen technischen Hintergrund sollte man daf\u00fcr mitbringen?\u201c Armin : \u201eGesucht wird mehrj\u00e4hrige praktische Erfahrung in der Db2 for z/OS Systemprogrammierung oder Datenbankadministration . Solide Kenntnisse zu Db2 Utilities , Recovery und Tuning sind essenziell. Erfahrung mit IMS oder Db2-Tools von IBM, CA oder BMC ist ein toller Bonus \u2013 was noch nicht da ist, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 288.45,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/crozdach/jobs/db2-for-z-os-systems-programmer-dba-w-m-d-in-voll-oder-teilzeit",
+    "id": "opp_3bd021248fdd",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T01:57:47+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [],
+    "score": 39.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $288 on $288 (100% margin). $62 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $77 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 39.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 39.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "database-administrator",
+      "mainframe-systems-programmer",
+      "db2-database-administration",
+      "db2-systems-programmer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Db2 for z/OS Systems Programmer / DBA (w/m/d) in Voll- oder Teilzeit",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/crozdach/jobs/db2-for-z-os-systems-programmer-dba-w-m-d-in-voll-oder-teilzeit?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_3bfd0d34f69d": {
@@ -175277,6 +175823,141 @@
       "probability_low": 15.0
     }
   },
+  "opp_691758181ea7": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 35,
+    "budget_min": 35,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Revolution Learning",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T01:53:44+00:00",
+    "description": "Part-Time Sales & Marketing Associate Revolution Learning | Part-Time, Hourly | $35/hour | Remote About Us Revolution Learning is an education company that partners with schools to deliver high-quality academic programs and staffing. We provide schools with experienced teachers, specialists and support staff. We also run engaging programs in computer science, STEM, business and electives, along with tutoring and test prep. Our goal is to help schools expand what they offer students while taking the hiring and program management off their plate. The Role We're looking for a motivated, relationship-driven Sales & Marketing Associate to help grow our school partnerships. You'll connect with school leaders, share what Revolution Learning offers, and help build our presence in the education community. This is a part-time, remote role with flexible hours. Responsibilities Identify and reach out to new schools and education partners Build and maintain relationships with principals, administrators and decision-makers Present Revolution Learning 's programs and services and help turn leads into partnerships Support marketing efforts, including outreach campaigns, email marketing, social media and promotional materials Track leads, outreach and follow-ups in an organized way Work with our leadership team to plan growth and new program opportunities Requirements Experience in sales and/or marketing in the education sector (required) Strong communication and relationship-building skills \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 262.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/revolution-learning/jobs/part-time-sales-marketing-associate",
+    "id": "opp_691758181ea7",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T01:53:45+00:00",
+    "profit_score": 46.1,
+    "risk_flags": [],
+    "score": 40.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.5,
+          "evidence": "Estimated net $262 on $262 (100% margin). $56 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $70 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 40.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 40.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sales-associate",
+      "marketing-associate",
+      "marketing-sales-associate"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Part-Time Sales & Marketing Associate",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/revolution-learning/jobs/part-time-sales-marketing-associate?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_691d53762e85": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -233717,6 +234398,129 @@
       "probability_low": 26.0
     }
   },
+  "opp_897990a920de": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Xsolla",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com. ABOUT YOU We are looking for a Procurement Specialist who is analytical, organized and a confident negotiator to join our Corporate IT team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to help build a scalable procurement function and bring every software purchase into one transparent process. Strong negotiation, analytical and communication skills are essential, along with experience in software and SaaS procurement at a technology company. The ability to manage many open requests across time zones will be key to your success in this role. If you\u00e2\u0080\u0099re passionate about making buying simple, fast and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139122",
+    "id": "opp_897990a920de",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-18T01:00:16+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 17.5,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 2 profile skills: dashboard, excel. Covers 50% of the 4 skills this listing names (missing: google sheets, rest)."
+        }
+      },
+      "final_score": 58.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 58.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "google sheets",
+      "rest",
+      "dashboard",
+      "other"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "IT Procurement Specialist",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_898eb68c7700": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -244642,6 +245446,140 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_8ecb837ab0e0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 108.17,
+    "budget_min": 72.12,
+    "budget_type": "HOURLY",
+    "category": "web_research",
+    "client": "Clera",
+    "competition_score": 45.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T01:54:10+00:00",
+    "description": "About the Role This Chief of Staff role works closely with the CEO at a hardware company, supporting customer conversations and helping turn executive priorities into coordinated action. The role combines executive support, customer-facing work, research, and cross-functional follow-through. What You'll Do Prepare meeting briefs covering customer backgrounds, hardware programs, pain points, prior interactions, objectives, and likely questions. Attend customer and prospect meetings with the CEO, capture decisions and commitments, and drive follow-ups to completion. Create polished customer presentations, pricing models, proposals, and one-pagers for executive review. Draft meeting recaps, coordinate engineering and go-to-market contributions, and track open items through delivery. Research accounts, competitors, markets, and internal metrics, and present clear, actionable findings. Build strong knowledge of the company's technology, customers, economics, and organization to anticipate the CEO's needs. Travel domestically and internationally, up to 50% of the time, primarily alongside the CEO. What We're Looking For Five or more years of relevant experience, including work as a Chief of Staff, executive assistant, or in a similar executive support role. Experience creating customer-facing presentations, proposals, and pricing models, and managing commitments across engineering and go-to-market teams. Background in B2B sales, business development, or account management \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.6,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.8,
+    "estimated_net_revenue": 346.18,
+    "estimated_non_ai_effort": 1.2,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/clera/jobs/chief-of-staff-to-the-ceo",
+    "id": "opp_8ecb837ab0e0",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T01:54:11+00:00",
+    "profit_score": 65.7,
+    "risk_flags": [],
+    "score": 43.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (3.6h AI / 1.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.1,
+          "evidence": "Estimated net $346 on $346 (100% margin). $165 per effective hour vs $85 target (2.1 effective h = 1.2h human + 3.6h AI discounted). Leverage: $288 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 8.1,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 43.2,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 43.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "ceo-chief-of-staff",
+      "chief-of-staff"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Chief of Staff to the CEO",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/clera/jobs/chief-of-staff-to-the-ceo?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_8ecc96585a9c": {
@@ -278011,6 +278949,139 @@
       "probability_low": 4.0
     }
   },
+  "opp_a227cb11c42e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 93.75,
+    "budget_min": 30.0,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Prointegrate",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Role Title: Firearms and Ammunition Specialist Role Type: Contractor Location: Remote Pay Range: $80.00-$250.00/hr we are engaging Firearms and Ammunition Specialists to contribute expert knowledge to a customer-driven project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u00e2\u0080\u0094 your domain knowledge is what matters. This opportunity is ideal for US persons with practical, hands-on experience in systems who are skilled in building, testing, maintaining, and operating complex firearms and ammunition platforms. You will play a pivotal part in ensuring information accuracy, technical clarity, and effective training methodologies that support real-world firearms capability tasks. Scope of Work Evaluate technical information, documentation, and instructional content related to firearms and ammunition systems. Identify and clarify technical errors that could impact functionality or safety. Provide detailed, written and verbal feedback on systems, including assembly, maintenance, and troubleshooting procedures. Develop and review training materials that guide users in performing firearms-related capability tasks. Assess answers and explanations for practical relevance and safety, ensuring users gain actionable, field-ready knowledge. Offer expertise on a variety of firearms platforms and ammunition types, from \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 225.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139117",
+    "id": "opp_a227cb11c42e",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T00:00:46+00:00",
+    "profit_score": 21.2,
+    "risk_flags": [],
+    "score": 35.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.9,
+          "evidence": "Estimated net $225 on $225 (100% margin). $48 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $60 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 35.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "hr",
+      "education",
+      "technical",
+      "customer support",
+      "testing",
+      "assembly",
+      "content writing",
+      "ops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Firearms and Ammunition Specialist",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_a22c272cc2ef": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -309140,6 +310211,127 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_b40f1856ad6b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "nicos GmbH",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T02:04:17+00:00",
+    "description": "deine aufgaben Du gewinnst neue Kunden im Mittelstand. Du sprichst potenzielle Kunden aktiv an, qualifizierst Leads aus Marketingkampagnen, von Vertriebspartnern und aus eigenen Aktivit\u00e4ten und f\u00fchrst Erstgespr\u00e4che. Du bringst unsere Managed Services zum Kunden. Du pr\u00e4sentierst standardisierte Angebote, erstellst Angebote, fasst nach und schlie\u00dft ab. Du baust deine eigene Pipeline auf. Und pflegst sie so, dass du jederzeit wei\u00dft, wo du stehst. Du betreust dein eigenes Kundenportfolio. \u00dcberwiegend digital h\u00e4ltst du regelm\u00e4\u00dfig Kontakt, erkennst zus\u00e4tzliche Bedarfe und bereitest Vertragsverl\u00e4ngerungen vor. Du l\u00e4sst Kunden mitwachsen. Mit Zusatzleistungen und Service-Upgrades entwickelst du kleinere Kunden zu gr\u00f6\u00dferen. Du hast ein Gesp\u00fcr f\u00fcr Risiken. K\u00fcndigungs- und Umsatzrisiken erkennst du fr\u00fch und sprichst sie an. Service-Anfragen gibst du an Support und Operations weiter. Du h\u00e4ltst CRM und Forecast aktuell. Saubere Daten sind f\u00fcr dich selbstverst\u00e4ndlich. dein profil Ausbildung: kaufm\u00e4nnische oder technische Ausbildung, Studium oder vergleichbare Qualifikation. Erste Erfahrung: idealerweise im B2B-Vertrieb, im IT-Umfeld oder in einer kundenorientierten T\u00e4tigkeit. Berufseinstieg ist ausdr\u00fccklich willkommen. Technisches Grundverst\u00e4ndnis: IT-Infrastruktur, Netzwerke, Connectivity und Informationssicherheit interessieren dich. Konfigurieren musst du nichts, aber du willst verstehen, was der Kunde davon hat. Interesse an Managed Services: Wiederkehrende Gesch\u00e4ftsmodelle findest du \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/nicos-gmbh/jobs/junior-account-manager-m-w-d-managed-services-enterprise-mittelstand",
+    "id": "opp_b40f1856ad6b",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T02:04:17+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "account-manager",
+      "b2b-account-manager",
+      "sales-account-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Junior Account Manager (m/w/d) - Managed Services, Enterprise & Mittelstand",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/nicos-gmbh/jobs/junior-account-manager-m-w-d-managed-services-enterprise-mittelstand?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_b41894f42807": {
@@ -389645,6 +390837,156 @@
       "probability_low": 15.0
     }
   },
+  "opp_e64f444553b0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 125.96,
+    "budget_min": 106.73,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Kaizen",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Government technology has failed citizens, veterans, public servants, and service members for decades. Kaizen powers America\u00e2\u0080\u0099s application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presidential library. The marketplace DoW uses to procure counter-drone systems to protect lives and critical infrastructure. The system a Veteran uses to access benefits. We build systems of record, of national consequence. Our AI-native modules and harness allow us to do so in weeks, not years. This year, our revenue has grown 35x. Next year, our software will serve over 100 million Americans across dozens of federal agencies. Founded in 2022 and based in New York City and DC, Kaizen has raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital. Location This is a hybrid role based out of New York. Candidates must reside in or be able to commute to New York City to work out of our office at least four times a week (Monday - Thursday). The Role Kaizen's growth runs through its books: revenue up 35x this year, a contract base spanning civilian and defense agencies, and a first audit ahead. This role builds the accounting function that keeps all of it accurate, compliant and ready for scrutiny. It's Kaizen's first Controller, reporting to our Strategic Finance Lead and working daily with leadership, Legal, People and teams across the company. It's a hands-on seat that starts in \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 800.48,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139119",
+    "id": "opp_e64f444553b0",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T00:00:58+00:00",
+    "profit_score": 82.5,
+    "risk_flags": [],
+    "score": 69.1,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 18 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 15.2,
+          "evidence": "Estimated net $800 on $800 (100% margin). $171 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $213 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: reporting."
+        }
+      },
+      "final_score": 69.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 69.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "controller",
+      "design",
+      "sys admin",
+      "technical",
+      "customer support",
+      "dev",
+      "marketing",
+      "accounting",
+      "payroll",
+      "virtual assistant",
+      "finance",
+      "exec",
+      "ops",
+      "legal",
+      "sales",
+      "medical",
+      "digital nomad"
+    ],
+    "source": "remoteok",
+    "status": "REVIEW",
+    "title": "Controller",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_e651a2004da8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -420568,6 +421910,153 @@
       ],
       "probability_high": 32.0,
       "probability_low": 8.0
+    }
+  },
+  "opp_f7e0aedab3ef": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 67.31,
+    "budget_min": 45.67,
+    "budget_type": "HOURLY",
+    "category": "web_research",
+    "client": "EAB (Education Advisory Board)",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-19T04:17:21+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T02:04:09+00:00",
+    "description": "About EAB At EAB, our mission is to make education smarter and our communities stronger. We work with more than 2,800 institutions to drive transformative change through data-driven insights and best-in-class capabilities. From kindergarten to college to career, EAB partners with leaders and practitioners to accelerate progress and drive results across enrollment, student success, institutional strategy, data analytics, and advancement. We work with each partner differently, tailoring our portfolio of research, technology, and marketing and enrollment solutions to meet the unique needs of every leadership team, as well as the students and employees they serve. At EAB, we serve not only our partner institutions but each other\u2014that's why we are always working to make sure our employees love their jobs and are invested in their communities. See how we've been recognized for this dedication to our employees by checking out our recent awards. For more information, visit our Careers page. The Role in Brief: Senior Director, Research Advisory Services Terrain Lead (Higher Ed Advancement & Strategy) EAB is the leading global provider of research and advice to higher education and K-12 institutions. Our research programs help executives at client organizations educate stakeholders, make research-informed decisions, and speed implementation of industry best practices. EAB Research Advisory Services (RAS) is a division within our research business, providing consultative support and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T041718Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.6,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.8,
+    "estimated_net_revenue": 219.22,
+    "estimated_non_ai_effort": 1.2,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/eab-education-advisory-board/jobs/senior-director-research-advisory-services-terrain-lead-higher-ed-advancement",
+    "id": "opp_f7e0aedab3ef",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T02:04:10+00:00",
+    "profit_score": 62.9,
+    "risk_flags": [],
+    "score": 61.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (3.6h AI / 1.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 11.6,
+          "evidence": "Estimated net $219 on $219 (100% margin). $104 per effective hour vs $85 target (2.1 effective h = 1.2h human + 3.6h AI discounted). Leverage: $183 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: analytics, rest)."
+        }
+      },
+      "final_score": 61.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 61.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "analytics",
+      "director-of-research-advisory-services",
+      "higher-education-development-director",
+      "fundraising-strategy-director",
+      "institutional-strategy",
+      "management-consulting-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Director, Research Advisory Services Terrain Lead (Higher Ed Advancement",
+    "updated_at": "2026-12-19T04:17:21+00:00",
+    "url": "https://himalayas.app/companies/eab-education-advisory-board/jobs/senior-director-research-advisory-services-terrain-lead-higher-ed-advancement?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
     }
   },
   "opp_f7e9c7b5f385": {
