@@ -93221,6 +93221,151 @@
       "probability_low": 15.0
     }
   },
+  "opp_39857fdfc36d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "automation",
+    "client": "SEIDOR",
+    "competition_score": 55.1,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T07:47:17+00:00",
+    "description": "Descripci\u00f3n de la oferta SEIDOR is identifying candidates for a long-term cloud-focused ICT services opportunity supporting European agencies. The assignment is subject to contract award and service needs. The contract is expected to run for up to 48 months, with signature anticipated in March 2027. Key responsibilities Build and maintain CI/CD pipelines and automated releases; manage Git, branching and configurations; provision reproducible infrastructure; containerise and orchestrate applications; implement monitoring, logging and DevSecOps; document operational processes. Requisitos Mandatory requirements Bachelor\u2019s degree (EQF 6) or higher in Computer Science, Software Engineering, Systems Engineering or closely related technical discipline. 5 years in DevOps or infrastructure engineering. 5 years with CI/CD (GitLab CI, Jenkins, Bamboo or equivalent). 4 years with Git workflows and release management. 3 years with Docker/Kubernetes or equivalent. 3 years with infrastructure as code (Terraform, Ansible or equivalent). 3 years with AWS, Azure, GCP or equivalent. 3 years scripting automation (Bash, Python, PowerShell or equivalent). 1 year of experience in organisations operating across several countries or entities (public or private). English at C1 level (CEFR). Desirable qualifications Master\u2019s; Agile, monitoring and observability, SonarQube/Qualys, cloud-native and microservices, secure deployments; CKA/CKAD or cloud DevOps/architecture certifications. Another official \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 5.76,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.2,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 1.44,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/seidor/jobs/devops-expert",
+    "id": "opp_39857fdfc36d",
+    "is_demo": false,
+    "match_score": 8.4,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T07:47:18+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 36.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 7.4,
+          "evidence": "80% of estimated effort is AI-carryable (5.8h AI / 1.4h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 14 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 3.1,
+          "evidence": "Matched 3 profile skills: automation, ci/cd, python. Covers 33% of the 9 skills this listing names (missing: aws, azure, docker, gcp)."
+        }
+      },
+      "final_score": 36.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "The listing names 6 hard requirement(s) with nothing in the operator profile behind them: \"in devops or infrastructure engineering\"; \"bamboo or equivalent)\"; \"with git workflows\".",
+          "name": "Unmet stated requirements",
+          "points": 18.4
+        }
+      ],
+      "raw_total": 36.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "aws",
+      "gcp",
+      "azure",
+      "docker",
+      "kubernetes",
+      "terraform",
+      "ci/cd",
+      "automation",
+      "devops-engineer",
+      "cloud-engineer",
+      "site-reliability-engineer",
+      "platform-engineer",
+      "infrastructure-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "DevOps Expert",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/seidor/jobs/devops-expert?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "41%",
+          "to": "31%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
+    }
+  },
   "opp_3990ef3d6bdc": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -98697,6 +98842,141 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_3c8730e9f544": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Thomson Reuters",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description We are seeking a dynamic and motivated Associate Sales Specialist to join our Growth Team. This role will focus on prospecting and setting appointments within the Midsize Law Firms (MLF) segment. The ideal candidate will have a strong ability to identify and engage with new-to-online firms and also support our existing sales motion with existing subscribers. This position offers a great career path for individuals looking to transition into a full-time sales role with their own territory and sales quota. The Associate Sales Executive promotes and sells CoCounsel to new acquisitions through outbound telephone calls to new law firm customers within an assigned territory. You will be expected to meet/exceed sales and telephone activity target objectives as established. Additionally, the Sales Executive will be expected to meet/exceed a defined sales quota target targeting new customers. Key Responsibilities Prospect and identify potential clients within the MLF segment, with a focus on new-to-online firms Set appointments and conduct initial meetings to understand client needs and present our solutions Support the current sales motion by assisting with ongoing sales activities and initiatives Collaborate with the Senior Manager, Growth Team, and other team members to develop and execute sales strategies Maintain accurate records of all prospecting activities and client interactions in Salesforce Stay up-to-date with industry trends and market developments to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139220",
+    "id": "opp_3c8730e9f544",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T09:00:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 52.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 52.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "aws",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Associate Sales Specialist - MLF Growth Team",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_3c894e51acbc": {
@@ -114253,6 +114533,148 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_46012c7a8b2e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Red Hat",
+    "competition_score": 55.1,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "About the job: Come make an impact on the success of Red Hat's business. The Red Hat Central Enterprise team is looking for an Account Executive to join us in the Central region, preferably in the Dallas/Fort Worth area. In this role, you will be assigned specific accounts based in the area and work to gain a better understanding of the challenges they face. You will collaborate with customers and teammates to discover new opportunities, use past solutions as blueprints for future success, and build relationships to guide technical and business decision making. We'll need you to have experience selling enterprise-class business technology solutions to Fortune 500 organizations, managing long-term strategic customer relationships, and leading teams of peers in the pursuit of both. What you will do: Sell the complete Red Hat portfolio of solutions within assigned enterprise accounts while achieving sales goals Promote the Red Hat value proposition to prospective customers within a highly competitive market Manage complex sales cycles from prospecting to closing Maintain and develop new relationships within your assigned accounts Provide leadership to an extended team of product specialists, technologists and ecosystem managers Excel and over achieve quota within a fast-paced organization What you will bring: 5+ years of sales experience in the enterprise technology space Experience selling with partner models Excellent knowledge of and passion for open source technology Proven \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139221",
+    "id": "opp_46012c7a8b2e",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T09:20:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 8.3,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 56.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 56.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "kubernetes",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Enterprise Account Executive",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-19%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "16%",
+          "to": "6%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 19.0,
+      "probability_low": 0.0
     }
   },
   "opp_460d8ecd0677": {
@@ -179661,6 +180083,135 @@
       "probability_low": 4.0
     }
   },
+  "opp_6a988c888273": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Duolingo",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. But we\u00e2\u0080\u0099ve got more left to do \u00e2\u0080\u0094 and that's where you come in! Role summary The Licensing Coordinator will support the day-to-day management of Duolingo\u00e2\u0080\u0099s licensed brand portfolio, working closely with Business Development, Design, Legal, Accounting, Marketing, and external partners. Licensing is a new and growing business function at Duolingo. This is an opportunity for someone with an entrepreneurial spirit who enjoys building, shaping, and improving processes as the business evolves. This is a remote, freelance engagement (no benefits included). Three-month contract term (with extension based on performance and project needs). What you\u00e2\u0080\u0099ll do Manage the licensing pipeline, tracking milestones, deadlines, and next steps Onboard licensees by sharing brand guidelines, creative assets, and system access Route product submissions, samples, and other materials through review and approval cycles; coordinate feedback and follow ups Maintain accurate records, including deal terms and renewal calendars Coordinate with Legal and partners to track contract progress Work with Accounting and licensees to collect and follow up on sales forecasts, placement reports, invoices, royalty statements, and other reporting requirements Prepare and maintain status trackers, partner updates, and other pitch materials Identify delays, missing information, and risks; raise them with the \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139194",
+    "id": "opp_6a988c888273",
+    "is_demo": false,
+    "match_score": 52.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-18T06:20:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 54.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 12.7,
+          "evidence": "Matched 2 profile skills: excel, reporting. Covers 33% of the 3 skills this listing names (missing: api, rest)."
+        }
+      },
+      "final_score": 54.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 54.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Licensing Coordinator (Contractor)",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "45%",
+          "to": "50%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "50%",
+          "to": "35%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_6aa245f1b24d": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -182046,6 +182597,139 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_6bca8e59be9b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Mercor",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T08:27:13+00:00",
+    "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Healthcare operations Evaluator Type: Contract Compensation: $80\u2013$120/hour Location: Remote Role Responsibilities Evaluate AI-generated artifacts against domain-specific quality rubrics. Identify factual, aesthetic, and presentation errors in documents , spreadsheets , and slide decks . Provide clear, structured written feedback to enhance AI model outputs . Apply deep subject-matter expertise in Healthcare operations to grade outputs. Work independently and asynchronously to meet deadlines and improve AI model performance . Qualifications Must-Have 5+ years of relevant professional experience in Healthcare operations . Native or professional fluency in English . Highly proficient in Microsoft Office and Google Workspace , especially Slides . Preferred Advanced degree ( Master's or higher ) from a reputable institution. Application Process (Takes 20\u201330 mins to complete) Upload resume AI interview based on your resume Submit form Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity. Originally posted on \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869",
+    "id": "opp_6bca8e59be9b",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T08:27:13+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "ai-evaluator",
+      "healthcare-ai-specialist",
+      "healthcare-quality-assurance",
+      "ai-annotator",
+      "healthcare-operations-specialist",
+      "healthcare-operations-analyst",
+      "operations-specialist",
+      "ai-training"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Healthcare Operations Specialist - Fully Remote | Upto $120/hr",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_6bccda150230": {
@@ -193696,6 +194380,150 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_70faed3118f6": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "SEIDOR",
+    "competition_score": 55.1,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T08:26:26+00:00",
+    "description": "Descripci\u00f3n de la oferta SEIDOR is identifying candidates for a long-term cloud-focused ICT services opportunity supporting European agencies. The assignment is subject to contract award and service needs. The contract is expected to run for up to 48 months, with signature anticipated in March 2027. Key responsibilities Elicit and analyse business requirements; model processes, identify digital-transformation opportunities and assess risks; prepare user stories, use cases, business cases and requirements documentation; liaise with stakeholders and review ICT deliverables. Requisitos Mandatory requirements Bachelor\u2019s degree (EQF 6) or higher in IT, Computer Science, Business Administration or closely related discipline. 7 years in ICT business analysis, including elicitation, stakeholder management and process modelling. 5 years with requirements elicitation, traceability, gap/risk analysis and SWOT. 5 years with modelling languages/tools (UML, BPMN 2.0, use cases, state diagrams, ER models or equivalent). 4 years with collaboration tools (Jira, Confluence, M365, SharePoint or equivalent). 4 years with Agile (Scrum, Kanban or equivalent) and iterative delivery. English at C1 level (CEFR). Desirable qualifications Master\u2019s; Power BI/Excel, data flows and back-end integration patterns, documentation/training materials; CBAP, PMI-PBA or equivalent. Another official EU language at B2 level is an advantage. Originally posted on Himalayas",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/seidor/jobs/business-analyst",
+    "id": "opp_70faed3118f6",
+    "is_demo": false,
+    "match_score": 13.3,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T08:26:27+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 39.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 8.3,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 4.9,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 39.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "The listing names 6 hard requirement(s) with nothing in the operator profile behind them: \"in ict business analysis\"; \"including elicitation\"; \"stakeholder management\".",
+          "name": "Unmet stated requirements",
+          "points": 18.4
+        }
+      ],
+      "raw_total": 39.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "power bi",
+      "business-analyst",
+      "requirements-analyst",
+      "business-systems-analyst",
+      "process-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Business Analyst",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/seidor/jobs/business-analyst?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_71275c103d59": {
@@ -219057,6 +219885,136 @@
       "probability_low": 26.0
     }
   },
+  "opp_7feeb498c7c4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T09:20:24+00:00",
+    "description": "Role Title: At-Home Video Recorder Location: Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming. Job Summary Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money. [Link to video] Key Responsibilities: Capture household tasks using your smartphone during specified physical tasks. Record synchronized video footage. Complete a device compatibility check and an AI-enabled interview during onboarding. Required Skills and Qualifications: Must own a compatible smartphone: iPhone 12 or later, Google Pixel 6 to 9, or Samsung Galaxy S21 or later. Must be comfortable wearing a phone mount equipment shipped to you. Physical capability to perform repetitive movement tasks safely. Eligibility to work in the U.S. Compensation Structure: You will be paid per hour of recorded video that you submit that is in line with project guidelines. Start Timeline & Availability: Roles are being filled with immediate availability, with your starting time dependent on the shipping \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/at-home-video-recorder-378643264",
+    "id": "opp_7feeb498c7c4",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T09:20:24+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "PROPRIETARY_SOFTWARE_REQUIRED"
+    ],
+    "score": 12.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): PROPRIETARY_SOFTWARE_REQUIRED."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 12.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Listing requires licensed software that is not owned.",
+          "name": "PROPRIETARY_SOFTWARE_REQUIRED",
+          "points": 20.0
+        }
+      ],
+      "raw_total": 32.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "remote-video-recorder",
+      "video-recording",
+      "audio-video-recording",
+      "home-studio-recording"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "At-Home Video Recorder",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/at-home-video-recorder-378643264?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_8004c0fa9080": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -220003,6 +220961,140 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_80d46c28be89": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Thomson Reuters",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description We are hiring for an exceptional Strategic Client Manager to serve as the senior point of contact for AMLAW 200 and Mid-Market law firms. This pivotal role focuses on cultivating strategic partnerships and acting as a trusted advisor to align client objectives with Thomson Reuters' integrated solutions portfolio. The successful candidate will drive mutual growth by identifying opportunities for expansion, cross-sell, and upsell across the full TR product suite while positioning Thomson Reuters as a strategic partner to executive and firm leadership. You will be accountable for achieving sales quota (60%) and maximizing growth of the Book of Business (40%). Your responsibilities will span the complete client lifecycle, with particular emphasis on prospecting, engaging, validating, moving to close, and closing opportunities. This role is organized by regional territories. Key Responsibilities: Revenue Growth: Identify opportunities for expansion, cross-sell, and upsell across full TR portfolio, contributing to sustained revenue growth through demonstrated value on how TR's integrated suite of products, data, and services can deliver significant strategic value and ROI to clients Thought Leadership and Business Development: Position Thomson Reuters as a strategic partner by sharing relevant market insights and best practices with clients Strategic Account Planning: Develop and execute comprehensive account plans; define objectives, stakeholder maps, risks, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139219",
+    "id": "opp_80d46c28be89",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-18T08:40:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "aws",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Strategic Client Manager, GLLF",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
     }
   },
   "opp_8104ed846050": {
@@ -261050,6 +262142,125 @@
       "probability_low": 32.0
     }
   },
+  "opp_98243b9101b0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "sa.global",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "ROLE PURPOSE The ReQlogic Program Coordinator keeps ReQlogic\u00e2\u0080\u0099s customer lifecycle moving across orders, renewals, invoicing, implementation tracking and training administration. The role serves as the operational hub, validating commercial details, coordinating handoffs and ensuring customer and internal action items close on time. The role connects customers, partners and internal teams through accurate records, clear communications and consistent follow-through. It coordinates implementation milestones and training while working with the functional and technical specialists responsible for solution delivery and support. KEY ACCOUNTABILITIES Manage orders and licensing: Receive new customer orders and validate order details, pricing against agreements and partner margin; create and process license orders, resolve licensing discrepancies and communicate order completion. Coordinate renewals: Validate current user and license counts, calculate renewal amounts and identify pricing changes; prepare renewal quotes, send notifications, follow up and process completed renewals. Identify renewal risks and opportunities: Identify renewal risk, early-renewal and expansion opportunities, and coordinate renewal escalations with the appropriate teams. Coordinate billing: Create customer invoice requests, coordinate invoice generation, track outstanding invoices and resolve billing discrepancies with Finance and Operations. Maintain contract records: Maintain the contract repository \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139225",
+    "id": "opp_98243b9101b0",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-18T10:40:33+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 36.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 36.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 36.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "customer support"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "ReQlogic Program Coordinator",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_98282548d0a2": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -264474,6 +265685,151 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_9a0634398558": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 91.35,
+    "budget_min": 76.92,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Tilt",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products \u00e2\u0080\u0094 we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support and risk operations. Today an AI agent (Sierra, with our assistant Vera) answers chat, voice and email for Tilt and Petal members, and it resolves most member contacts without a person. You will own that program end to end: what the agent can do, how well it does it, what it costs and how it fails. This role sits in the middle of Customer Operations and works with nearly every function at Tilt, including Support, Risk Operations, Product, Engineering and Compliance. You will lead a small, autonomous global team, acting more as a thought partner than a day-to-day manager, and stay hands-on where it helps the team move faster. In your first six months, success will look like: You know the AI agent's journeys, handoff reasons, release process and vendor contract well enough to run them without help. One AI agent roadmap and one ranked engineering request list are published, each with owners, dates and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 576.9,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139157",
+    "id": "opp_9a0634398558",
+    "is_demo": false,
+    "match_score": 81.9,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T05:00:07+00:00",
+    "profit_score": 70.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 58.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.9,
+          "evidence": "Estimated net $577 on $577 (100% margin). $123 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $154 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 30.2,
+          "evidence": "Matched 3 profile skills: automation, excel, sql. Covers 75% of the 4 skills this listing names (missing: machine learning)."
+        }
+      },
+      "final_score": 58.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 70.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sql",
+      "excel",
+      "automation",
+      "machine learning",
+      "programming"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Manager, AI-Enabled Operations",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_9a22e170153c": {
@@ -290061,6 +291417,146 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_a807c9e6b366": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Mercor",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T08:27:14+00:00",
+    "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Registered Nurses Type: Contract Compensation: $60\u2013$100/hour Location: Remote Role Responsibilities Design questions related to the Registered Nurse occupation using your professional experience. Collaborate with one of the world\u2019s top AI companies to enhance project outcomes. Ensure high-quality content by leveraging domain expertise in nursing . Work independently and asynchronously to meet project deadlines. Utilize a desktop or laptop computer for project tasks. Qualifications Must-Have 4+ years full-time work experience as a Registered Nurse. Be based in the US, UK, or Canada . Compensation & Legal Hourly contractor with competitive rates based on background and location. Application Process (Takes 20\u201330 mins to complete) Upload resume AI interview based on your resume Submit form Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity. Originally posted on Himalayas",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mercor/jobs/clinical-nurse-fully-remote-upto-100-hr-5521180262",
+    "id": "opp_a807c9e6b366",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T08:27:14+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 29.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 29.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rn-healthcare",
+      "registered-nurse",
+      "clinical-nurse",
+      "nurse-consultant",
+      "healthcare-consultant",
+      "nurse",
+      "healthcare-nurse",
+      "clinical-nursing"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Clinical Nurse - Fully Remote | Upto $100/hr",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/mercor/jobs/clinical-nurse-fully-remote-upto-100-hr-5521180262?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_a80b6260fcbb": {
@@ -348676,6 +350172,136 @@
       "probability_low": 15.0
     }
   },
+  "opp_cabc9fd25c04": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 19.23,
+    "budget_min": 19.23,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Hugo Schenk UG (haftungsbeschr\u00e4nkt)",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "EUR",
+    "deadline": "2027-02-17T08:16:30+00:00",
+    "description": "About the client My client is a specialized recruitment agency based in Hamburg that connects companies with highly qualified international freelance talent. The company supports its clients in accessing international talent through nearshoring, building long-term partnerships with both clients and freelancers across the EMEA region. Its approach is built on trust, transparency, collaboration and a strong commitment to delivering high-quality recruitment solutions. Your role To strengthen its international recruitment team, my client is looking for a Recruiter (m/f/d) with a focus on nearshoring who enjoys identifying exceptional talent, building international freelancer networks and managing recruitment processes in a dynamic and collaborative environment. This is a PERMANENT, full-time position directly with my client and can be performed from anywhere within the European Union. Tasks Identify and engage highly qualified international freelancers through LinkedIn, freelancer platforms and other sourcing channels. Build and maintain your own international freelancer network across the EMEA region. Identify, assess and select suitable freelancers based on specific client and project requirements. Coordinate interviews and manage the entire recruitment process from initial contact through to successful placement. Build and maintain long-term relationships with freelancers. Work closely with the sales team to understand client requirements and ensure a high quality of \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 144.22,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/hugo-schenk-ug-haftungsbeschrankt/jobs/recruiter-m-f-d-nearshore-contracting-100-remote-within-the-eu",
+    "id": "opp_cabc9fd25c04",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T08:16:31+00:00",
+    "profit_score": 18.4,
+    "risk_flags": [],
+    "score": 58.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.4,
+          "evidence": "Estimated net $144 on $144 (100% margin). $31 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $38 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 58.8,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "recruiter",
+      "talent-acquisition-specialist",
+      "sourcing-specialist",
+      "recruitment-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Recruiter (m/f/d) - Nearshore & Contracting - 100% Remote within the EU",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/hugo-schenk-ug-haftungsbeschrankt/jobs/recruiter-m-f-d-nearshore-contracting-100-remote-within-the-eu?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_caef7303dcdf": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -349088,6 +350714,136 @@
       ],
       "probability_high": 76.0,
       "probability_low": 56.0
+    }
+  },
+  "opp_cb06e84d2e7c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Involves",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T07:50:47+00:00",
+    "description": "Conhe\u00e7a a nossa banda! Inovadora. Com garra e vontade de dominar o mundo quando o assunto \u00e9 trade marketing. Empresa de tecnologia de Floripa que valoriza o comprometimento com as entregas e resultados, prezando por rela\u00e7\u00f5es colaborativas e humanas. Aqui respeitamos a diversidade e valorizamos a autenticidade de cada pessoa. Para subir no palco com a gente, \u00e9 indispens\u00e1vel respeitar as diferen\u00e7as. A \u00e1rea de Customer Success da Involves \u00e9 respons\u00e1vel por garantir que tudo esteja em perfeita harmonia com nossos clientes. S\u00e3o as pessoas que est\u00e3o aqui para o que der e vier, prontas para oferecer uma experi\u00eancia que ultrapasse todas as expectativas. Qual ser\u00e1 seu papel? Voc\u00ea ser\u00e1 respons\u00e1vel pela gest\u00e3o estrat\u00e9gica de algumas das maiores e mais complexas contas da Involves , atuando como parceiro de neg\u00f3cio dos nossos clientes e protagonista na condu\u00e7\u00e3o de projetos de alto impacto. Mais do que gerenciar o relacionamento, seu papel ser\u00e1 compreender profundamente os desafios e objetivos de neg\u00f3cio dos clientes, atuar como seu porta-voz dentro da Involves e conectar diferentes \u00e1reas para garantir a evolu\u00e7\u00e3o dos projetos e a gera\u00e7\u00e3o cont\u00ednua de valor. Buscamos uma pessoa com perfil consultivo, vis\u00e3o estrat\u00e9gica e anal\u00edtica, autonomia, capacidade de influ\u00eancia e habilidade para transformar desafios complexos em oportunidades de inova\u00e7\u00e3o, reten\u00e7\u00e3o e crescimento. Como ser\u00e1 seu dia a dia: Gerenciar estrategicamente uma carteira de clientes Key Accounts, garantindo a satisfa\u00e7\u00e3o, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/involves/jobs/customer-success-specialist-key-accounts",
+    "id": "opp_cb06e84d2e7c",
+    "is_demo": false,
+    "match_score": 79.1,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T07:50:48+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 62.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 17.5,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 19.2,
+          "evidence": "Matched 4 profile skills: cron, dashboard, excel, sql. Covers 57% of the 7 skills this listing names (missing: api, google sheets, snowflake)."
+        }
+      },
+      "final_score": 62.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 62.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "sql",
+      "snowflake",
+      "excel",
+      "google sheets",
+      "api",
+      "cron",
+      "dashboard",
+      "customer-success-specialist",
+      "customer-success-manager",
+      "strategic-account-manager",
+      "key-account-manager",
+      "customer-success-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Customer Success Specialist \u2013 Key Accounts",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/involves/jobs/customer-success-specialist-key-accounts?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_cb0f7a23ece1": {
@@ -384143,6 +385899,141 @@
       "probability_low": 0.0
     }
   },
+  "opp_e13d14fc6345": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 55.0,
+    "budget_min": 50.0,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Intermedia",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Project Manager - ALSO Intermedia Remote, United States\u00c2 Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER ? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you won\u00e2\u0080\u0099t be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great cloud technology. What\u00e2\u0080\u0099s more, we always look to promote from within and have many employees who have been with us 10, 15, and 20+ years! Culture at Intermedia is built on teamwork and transparency. We hold each other accountable and always have each other\u00e2\u0080\u0099s back! Are you ready to make your mark? We\u00e2\u0080\u0099re looking for a Project Manager to lead internal business strategy projects from planning through implementation and measurement. You\u00e2\u0080\u0099ll translate business priorities into delivery plans and coordinate initiatives such as process improvements, Software as a Service (SaaS) implementations, Microsoft \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 375.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139208",
+    "id": "opp_e13d14fc6345",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-18T07:00:09+00:00",
+    "profit_score": 48.3,
+    "risk_flags": [],
+    "score": 39.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.9,
+          "evidence": "Estimated net $375 on $375 (100% margin). $80 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $100 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 39.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 39.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "aws",
+      "azure",
+      "exec"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Project Manager - Business Strategy (CONTRACT)",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_e13e4e148bfe": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -396416,6 +398307,128 @@
       "probability_low": 15.0
     }
   },
+  "opp_e9023873aa23": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "LRQA",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T07:43:41+00:00",
+    "description": "Job ID:42769 Location: Remote inside UK Required experience in the following: PED ( Pressure Equipment Directive) Nice to have experience in: ASME and ISO 3834 & EN 1090 ISO 19443 The successful candidate will be assigned to execute Training and Advisory Services delivery on behalf of LRQA UK Courses to be delivered can be defined as off-the-shelf training courses (Public and In-house ), or courses that require special design based on client's needs both Face-2-Face and Virtual Special Advisory projects can be assigned as well - this includes the execution of advisory jobs - different in nature - based on client's needs and subject to qualification match - 2nd party audits, coaching sessions gap analysis etc. When applicable - The successful candidate is expected to: Innovate and create training solutions to develop and deliver programmes of work, courses and events that will fulfil client requirements. Design training programmes and materials for public and in-company courses and other events as required, ensuring that all materials are consistent with our business assurance philosophy, brand and methodology- based on certain arrangements Deliver courses and events as scheduled, adjusting and applying training techniques flexibly in response to the needs and learning styles of groups and individual delegates. Take every opportunity to promote additional or higher-value services. Pass client feedback and insights to appropriate internal recipients. Basic Qualification: \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/lrqa/jobs/trainer-and-consultant-birmingham-gb",
+    "id": "opp_e9023873aa23",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T07:43:42+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "training-consultant",
+      "trainer",
+      "technical-consultant",
+      "compliance-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Trainer and Consultant (Birmingham, GB)",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/lrqa/jobs/trainer-and-consultant-birmingham-gb?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_e907f150cbba": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -400157,6 +402170,143 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_eaea3b67927f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 120,
+    "budget_min": 80,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mercor",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-17T08:27:14+00:00",
+    "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Investor materials / fundraising / pitchbook Evaluator Type: Contract Compensation: $80\u2013$120/hour Location: Remote Role Responsibilities Evaluate AI-generated artifacts against domain-specific quality rubrics. Identify factual, aesthetic, and presentation errors in documents, spreadsheets, and slide decks. Provide clear, structured written feedback to improve AI model outputs. Apply deep subject-matter expertise to grade outputs for accuracy and rigor. Work independently and asynchronously to meet deadlines and enhance model performance. Qualifications Must-Have 5+ years of relevant professional experience in Investor materials / fundraising / pitchbook. Native or professional fluency in English . Highly proficient in Microsoft Office and Google Workspace , especially Slides (Google Slides / PowerPoint). Preferred Advanced degree ( Master's or higher) from a reputable institution. Application Process (Takes 20\u201330 mins to complete) Upload resume AI interview based on your resume Submit form Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 600.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mercor/jobs/fundraising-specialist-fully-remote-upto-120-hr-1661791416",
+    "id": "opp_eaea3b67927f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-19T08:27:14+00:00",
+    "profit_score": 70.5,
+    "risk_flags": [],
+    "score": 43.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.0,
+          "evidence": "Estimated net $600 on $600 (100% margin). $128 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $160 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 43.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 43.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "fundraising-specialist",
+      "pitchbook-analyst",
+      "senior-investor-relations-specialist",
+      "document-review-specialist",
+      "financial-evaluator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Fundraising Specialist - Fully Remote | Upto $120/hr",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://himalayas.app/companies/mercor/jobs/fundraising-specialist-fully-remote-upto-120-hr-1661791416?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_eaf6a0a144e4": {
@@ -435184,6 +437334,136 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_fe8a02790f4f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "AppGate Cybersecurity, Inc.",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-19T11:37:13+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.\u00c2 About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGate\u00e2\u0080\u0099s enterprise framework for the governance, engineering, validation, and operational management of AI-generated and AI-assisted software solutions. This position will establish the organizational capabilities, technical standards, engineering practices and governance processes necessary to transform employee-generated software innovations into secure, reliable, scalable and maintainable solutions This position will drive internal business transformation through operational efficiency, employee productivity, automation and cost effectiveness This position will give the company a standard secure manner to take employee initiatives from AI advancements and put those into production Key Responsibilities Strategy and Organizational Leadership: Establish the strategic vision, operating model, departmental charter and technology roadmap for AI Operations. AI Software Governance and Application Portfolio Management: Establish enterprise intake, registration, evaluation and prioritization processes for \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261219T113711Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139215",
+    "id": "opp_fe8a02790f4f",
+    "is_demo": false,
+    "match_score": 82.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-18T07:40:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 54.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 19.9,
+          "evidence": "Matched 3 profile skills: automation, ci/cd, excel. Covers 75% of the 4 skills this listing names (missing: api)."
+        }
+      },
+      "final_score": 54.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 54.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "ci/cd",
+      "automation",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Director of AI Operations",
+    "updated_at": "2026-12-19T11:37:13+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "45%",
+          "to": "50%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "50%",
+          "to": "35%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
     }
   },
   "opp_fe95eead999d": {
