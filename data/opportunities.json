@@ -29127,6 +29127,132 @@
       "probability_low": 0.0
     }
   },
+  "opp_10d37fe6d59a": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "STAFFVIRTUAL",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:55:13+00:00",
+    "description": "Job Title: Business Analyst II About the Client: Delivers managed IT and business technology solutions, specializing in printers, copiers, and print management for organizations nationwide. Overview: The Business Analyst II serves as a critical bridge between business stakeholders and technical development teams across the company's internal platform ecosystem. This is a technically oriented Business Analyst role requiring a demonstrated understanding of API integrations, system architecture concepts, and software delivery pipelines\u2014not just requirements documentation. This role supports multiple internal platforms and works closely with application administrators, the QA team, and internal development teams to ensure features are well-defined, technically feasible, and delivered with quality. Responsibilities : Requirements & Analysis Elicit, document, and manage business and technical requirements through stakeholder interviews, workshops, and process analysis Translate business needs into clear, concise user stories with acceptance criteria using behavior-driven formats (e.g., Given/When/Then) Analyze current-state systems and workflows; identify gaps and propose future-state solutions Document data flows, integration points, and system dependencies including API request/response behavior Maintain traceability between business requirements, user stories, and test cases Technical Collaboration Engage directly with development teams to clarify technical requirements and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/staffvirtual/jobs/business-analyst-ii-project-based",
+    "id": "opp_10d37fe6d59a",
+    "is_demo": false,
+    "match_score": 47.4,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:55:14+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.5,
+          "evidence": "Matched 2 profile skills: api integration, excel. Covers 25% of the 4 skills this listing names (missing: api, azure, rest)."
+        }
+      },
+      "final_score": 52.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "azure",
+      "business-analyst",
+      "technical-business-analyst",
+      "systems-analyst",
+      "software-business-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Business Analyst II (Project-based)",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/staffvirtual/jobs/business-analyst-ii-project-based?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_10eab25c1459": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -29388,6 +29514,147 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_111ca5db6a82": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 133.08,
+    "budget_min": 107.69,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Algolia",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:56:54+00:00",
+    "description": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. The Performance Marketing team is the engine behind Algolia \u2019s demand generation success. Responsible for driving efficient, scalable pipeline growth across segments and geographies, the team leverages digital channels, lifecycle marketing, campaign strategy, ABM, and outbound motion in tight alignment with Sales and Product Marketing. As the Vice President of Performance Marketing , you will lead and scale our global performance marketing function. You\u2019ll define the growth marketing strategy, oversee pipeline creation across PLG and sales-led funnels, and manage a cross-functional team covering demand generation, field marketing, ABM, and SDR enablement. Your Role Will Consist Of: Owning the global performance marketing strategy, including paid acquisition, integrated campaigns, digital conversion, ABM, and regional field execution. Managing a team of directors and senior managers across field marketing, partner marketing, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 1076.9,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/algolia/jobs/vp-performance-marketing",
+    "id": "opp_111ca5db6a82",
+    "is_demo": false,
+    "match_score": 41.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T14:56:55+00:00",
+    "profit_score": 86.3,
+    "risk_flags": [],
+    "score": 63.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 15.9,
+          "evidence": "Estimated net $1,077 on $1,077 (100% margin). $227 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $359 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 15.3,
+          "evidence": "Matched 1 profile skills: automation. Covers 25% of the 4 skills this listing names (missing: analytics, api, rest)."
+        }
+      },
+      "final_score": 63.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 63.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "automation",
+      "analytics",
+      "vp-of-performance-marketing",
+      "performance-marketing-director",
+      "growth-marketing-director",
+      "demand-generation-director",
+      "marketing-operations-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "VP, Performance Marketing",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/algolia/jobs/vp-performance-marketing?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_11a9bb6b38a1": {
@@ -79343,6 +79610,138 @@
       "probability_low": 4.0
     }
   },
+  "opp_2fe660362f82": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 130,
+    "budget_min": 80,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Prointegrate",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:54:38+00:00",
+    "description": "English & Literature Education Specialist Job Type: Independent Contractor Location: Remote (US candidates preferred) Openings: 10 Compensation: $80\u2013$130 per hour Job Overview We are seeking experienced English and Literature Education Specialists to evaluate and improve educational content related to grammar, writing, reading comprehension, and literary analysis. The ideal candidates will have a strong academic background in English or Literature, along with hands-on teaching, curriculum development, or educational assessment experience. In this role, you will review educational explanations, writing feedback, reading exercises, and literary interpretations to ensure accuracy, depth, clarity, and educational effectiveness. Prior experience working with AI is not required. Key Responsibilities Evaluate literary analysis and reading comprehension materials. Review grammar explanations and language instruction content. Assess writing feedback, essays, and composition exercises. Evaluate creative writing assignments and instructional materials. Review curriculum, lesson plans, and educational resources. Develop and assess writing rubrics and evaluation guidelines. Provide clear, constructive, and actionable feedback. Ensure educational content promotes critical thinking and effective communication. Required Qualifications Master\u2019s degree or higher in English, Literature, Composition, Rhetoric, Creative Writing, English Education, or a related field. Bachelor\u2019s degree with \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 600.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/prointegrate/jobs/english-literature-education-specialist",
+    "id": "opp_2fe660362f82",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T14:54:38+00:00",
+    "profit_score": 70.5,
+    "risk_flags": [],
+    "score": 66.9,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.0,
+          "evidence": "Estimated net $600 on $600 (100% margin). $128 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $160 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 66.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 66.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "education-and-english-instruction-specialist",
+      "english-teacher",
+      "literature-teacher",
+      "writing-instructor",
+      "curriculum-developer"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "English & Literature Education Specialist",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/prointegrate/jobs/english-literature-education-specialist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_2ff15e2c747f": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -102199,6 +102598,153 @@
       "probability_low": 15.0
     }
   },
+  "opp_3d7831e8fb4e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 750.0,
+    "budget_min": 250.0,
+    "budget_type": "FIXED",
+    "category": "api_integration",
+    "client": "Freelancer.com client (22 bids so far)",
+    "competition_score": 30.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "PEAKY\u00ae is a consulting company specializing in Artificial Intelligence, business automation, digital solutions and software development. We are building a network of talented and reliable freelancers to support our projects and help deliver digital solutions to businesses. What We Need We are looking for independent professionals and specialists in one or more of the following areas: 1. AI & Automation AI agent development and AI-powered applications. OpenAI, Claude and other LLM integrations. Workflow automation using n8n, Make or Zapier. AI chatbots and business assistants. Python development and API integrations. 2. Web & Software Development Frontend and backend development. Full-stack development. Website and web application development. SaaS and custom software development. Database design and API development. 3. Design & Creative UI/UX design. Website and landing page design. Branding and graphic design. Motion design and video editing. 4. Digital Marketing SEO and SEA. Google Ads and Meta Ads. Marketing automation. Analytics, tracking and conversion optimization. How We Expect You to Work We expect freelancers to take ownership of their assigned tasks, work independently and deliver professional results. Depending on the project, responsibilities may include: Understanding project requirements. Proposing appropriate technical or creative solutions. Executing assigned tasks from start to finish. Communicating progress and meeting deadlines. Testing and refining \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.36,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.51,
+    "estimated_net_revenue": 450.0,
+    "estimated_non_ai_effort": 3.15,
+    "estimated_platform_fee": 50.0,
+    "external_id": "40876551",
+    "id": "opp_3d7831e8fb4e",
+    "is_demo": false,
+    "match_score": 58.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T16:57:10+00:00",
+    "profit_score": 67.8,
+    "risk_flags": [],
+    "score": 63.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.4h AI / 3.1h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 15 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.5,
+          "evidence": "Estimated net $450 on $500 (90% margin). $90 per effective hour vs $85 target (5.0 effective h = 3.1h human + 7.4h AI discounted). Leverage: $143 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 5.4,
+          "evidence": "Bidding marketplace with heavy competition - 200+ bids observed on popular projects and an hourly long tail at $2-8. Listings are pre-filtered to under 25 existing bids, but a new account with no platform history still starts behind. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 21.6,
+          "evidence": "Matched 3 profile skills: api integration, automation, python. Covers 33% of the 6 skills this listing names (missing: analytics, api, rest, zapier)."
+        }
+      },
+      "final_score": 63.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 63.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "api",
+      "rest",
+      "automation",
+      "zapier",
+      "analytics",
+      "graphic design",
+      "software architecture",
+      "software development",
+      "artificial intelligence",
+      "full stack development",
+      "api integration",
+      "ai chatbot",
+      "ai integration",
+      "ai automation"
+    ],
+    "source": "freelancer_com",
+    "status": "SKIP",
+    "title": "Building a Long-Term Network of Freelance Digital, AI & Software Specialists",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://www.freelancer.com/projects/python/Building-Long-Term-Network-Freelance-40876551",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-21%)",
+      "factors": [
+        {
+          "effect": "20%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "20%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-8%",
+          "factor": "22 existing bids",
+          "from": "20%",
+          "to": "12%",
+          "why": "Late to a contested project."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "12%",
+          "to": "18%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "0%",
+          "factor": "Applying costs credits",
+          "from": "18%",
+          "to": "18%",
+          "why": "Does not change the odds, but it does change whether the odds are worth paying for."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "18%",
+          "to": "8%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 21.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_3d82c8c762cd": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -116448,6 +116994,145 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_466ad2b24394": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Dragonfli Group",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:56:37+00:00",
+    "description": "Description Dragonfli Group is a cybersecurity and IT consulting firm providing services to federal agencies and Fortune 100 enterprises. Headquartered in Washington, DC, Dragonfli supports clients in securing mission-critical systems across on-site, hybrid, and fully remote environments. A large federal agency relies on the CrowdStrike Falcon platform for identity threat detection and cloud security, and it needs an experienced engineer to lead that work. You will decide how the capabilities are configured, tune the policies behind them to the agency's environment, and become the person agency leadership turns to when questions about identity and cloud risk come up. The role suits someone with at least 7 years of cybersecurity experience, including at least 2 years of hands-on administration of the platform, who works well independently and can explain risk clearly to people outside security. This position is fully remote. Candidates with previous federal contracting experience are preferred. U.S. Citizenship or Permanent Residency is required. If hired, all work related to this role must be performed within the continental U.S. Responsibilities: The agency's identity and cloud protections need policies that are designed, tuned and maintained for its own environment. You will own that configuration work from design through day-to-day operation. Identity-based threats and cloud misconfigurations surface as findings that someone has to judge and prioritize. You will decide \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/dragonfli-group/jobs/senior-identity-and-cloud-security-engineer",
+    "id": "opp_466ad2b24394",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:56:37+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "Matched 1 profile skills: automation. Covers 33% of the 3 skills this listing names (missing: azure, rest)."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "The listing names 4 hard requirement(s) with nothing in the operator profile behind them: \"cybersecurity experience\"; \"including at least 2 years of hands-on administration of the platform\"; \"who works well independently\".",
+          "name": "Unmet stated requirements",
+          "points": 12.1
+        }
+      ],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "azure",
+      "automation",
+      "identity-security-engineer",
+      "cloud-security-engineer",
+      "cybersecurity-engineer",
+      "iam-engineer",
+      "security-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Identity and Cloud Security Engineer",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/dragonfli-group/jobs/senior-identity-and-cloud-security-engineer?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_4674be755921": {
@@ -132630,6 +133315,133 @@
       "probability_low": 56.0
     }
   },
+  "opp_4f81d5ae7790": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Paralucent",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:52:53+00:00",
+    "description": "Our client, a leading organization in the banking and financial services industry, is seeking an experienced Senior QA Automation Engineer specializing in RPA and enterprise application testing. The successful candidate will be responsible for developing and executing comprehensive testing strategies to ensure the quality, reliability and performance of enterprise automation solutions and business applications. Working closely with software developers, business analysts and technical stakeholders, the QA Automation Engineer will play a key role in validating automated workflows, identifying defects and ensuring solutions meet business and technical requirements before deployment. This is an excellent opportunity to contribute to enterprise-level automation initiatives within a complex banking environment. Key Responsibilities Develop and execute comprehensive testing strategies for RPA solutions and enterprise applications. Perform functional, integration, regression, system and end-to-end testing. Test and validate RPA solutions developed using UiPath, including automated workflows, bot execution, exception handling and process reliability. Develop detailed test plans, test cases, test scripts and test execution documentation. Validate integrations between RPA solutions, APIs, databases and enterprise applications. Perform data validation and backend testing using SQL queries. Identify, document, track and manage defects through resolution. Collaborate with development \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149",
+    "id": "opp_4f81d5ae7790",
+    "is_demo": false,
+    "match_score": 82.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:52:54+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 61.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 19.9,
+          "evidence": "Matched 3 profile skills: automation, excel, sql. Covers 75% of the 4 skills this listing names (missing: api)."
+        }
+      },
+      "final_score": 61.3,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 61.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "sql",
+      "excel",
+      "api",
+      "automation",
+      "qa-automation-engineer",
+      "automation-testing",
+      "rpa-test-engineer",
+      "software-quality-assurance-engineer",
+      "rpa-automation-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior QA Automation Engineer \u2013 RPA & Application Testing (PL9149)",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_4f8fdbf7b0c8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -148405,6 +149217,135 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_58c7beb89d83": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 108.17,
+    "budget_min": 36.06,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Choate Agency",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:54:08+00:00",
+    "description": "PART-TIME HOURS. FULL-TIME KILLER INSTINCT REQUIRED. Choate Agency | Symmetry Financial Group | Remote | U.S. Residents Only Most part-time roles are built for people who want less. This one is built for people who want more \u2014 but on their own terms. More income. More control. More proof that what they're capable of isn't being measured where they are right now. If you're already good at sales and you're sitting on 10\u201320 hours a week that could be earning real money, keep reading. \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 WHO WE ARE \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 The Choate Agency , part of Symmetry Financial Group, provides life insurance solutions to individuals, families, and business owners. SFG was ranked #9 on Forbes' list of 25 companies hiring the most high-paying jobs and named Insurtech of the Year in 2024. We're adding part-time Remote Sales Executives who want to produce at a high level without a full-time commitment. \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 WHAT YOU'LL ACTUALLY DO \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 \u2022 Work warm leads from our proprietary platform \u2014 families and business owners who requested information. You are not prospecting cold. \u2022 Run consultative conversations to understand what people actually need \u2022 Present tailored solutions using our proven sales process \u2022 Close business and build a book that pays you again every year \u2022 Track your pipeline and performance in our AI-powered CRM \u2022 (Optional) Build a team and earn override income on their production That's the job. No territory \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 270.45,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863",
+    "id": "opp_58c7beb89d83",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T14:54:08+00:00",
+    "profit_score": 46.1,
+    "risk_flags": [],
+    "score": 39.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.5,
+          "evidence": "Estimated net $270 on $270 (100% margin). $58 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $72 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 39.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 39.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sales-executive",
+      "sales",
+      "insurance-sales-agent",
+      "account-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Part-Time Sales Executive \u2014 Remote | Warm Leads| Weekly Pay | U.S. Only",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_58cfe9a93596": {
@@ -187066,6 +188007,130 @@
       "probability_low": 4.0
     }
   },
+  "opp_6cd03c42a49c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "XSOLIS, Inc.",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T15:03:24+00:00",
+    "description": "Redefining Healthcare with AI Xsolis is an AI-driven technology company reducing administrative waste in healthcare by enabling smarter collaboration between providers and payers. Since 2013, our vision has been to create a frictionless healthcare system. We are proudly headquartered in Franklin, TN - one of the nation's fastest-growing hubs for healthcare innovation - we are at the heart of a thriving ecosystem of health systems, payers, and technology leaders. Our flagship product, Dragonfly\u00ae, is the first and only AI-driven platform to continuously assign real-time predictive scores for medical necessity. Dragonfly has delivered proven results across 600+ hospital, health system, and health plan clients and earned repeated industry recognition. With recognition on the Inc. 5000 and Deloitte Technology Fast 500 lists, Xsolis is also one of the fastest-growing privately-held companies in the country and across North America, and we're looking for talented people to grow with us. Position Summary Details The Client Relationship Executive embodies all of Xsolis\u2019 core values in serving our valued existing customers. This highly experienced professional is responsible for revenue retention and growth, customer satisfaction, opportunity generation, and proactive relationship management across the entire breadth of a customer\u2019s engagement with Xsolis. Essential Duties & Responsibilities The essential functions include, but are not limited to the following: Create, and drive to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/xsolis-inc/jobs/client-relationship-executive",
+    "id": "opp_6cd03c42a49c",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T15:03:25+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "account-executive",
+      "client-relationship-executive",
+      "client-relationship-manager",
+      "account-manager",
+      "healthcare-account-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Client Relationship Executive",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/xsolis-inc/jobs/client-relationship-executive?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_6cdd5f4fcd2d": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -190540,6 +191605,143 @@
           "from": "20%",
           "to": "26%",
           "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_6e94c66397ff": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 35,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-16T22:20:42+00:00",
+    "description": "Job title: Cleared Recruiter Job Type: Full-time Location: Remote The Role Join our team as a specialized Cleared Recruiter, where you\u2019ll play a vital role in building robust pipelines of security-cleared talent for U.S. government\u2013focused projects. This is your opportunity to leverage your expertise in the cleared talent ecosystem, supporting mission-critical hiring across federal, military, and veteran communities. If you excel at navigating the nuances of security clearances and thrive in high-stakes recruiting environments, we want to hear from you. What You'll Do Own searches for security-cleared roles from first outreach through offer acceptance. Work with hiring leads to clarify what the role requires, where candidates need to be based, and what a realistic search looks like. Build relationships with cleared professionals across federal civilian and military communities, including veterans and service members preparing to transition. Use specialized recruiting networks, military transition programs, and referrals to reach people who may never see a job posting. Build local pipelines for roles that require candidates to work near government or military sites. Help hiring teams understand how military experience carries over to civilian roles. Ask candidates what they owned, how they worked, and what they want to do next. Use candidate-reported clearance information for initial screening, then coordinate formal verification with the Facility Security Officer or the \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 262.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/cleared-recruiter",
+    "id": "opp_6e94c66397ff",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T15:00:03+00:00",
+    "profit_score": 46.1,
+    "risk_flags": [],
+    "score": 63.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.5,
+          "evidence": "Estimated net $262 on $262 (100% margin). $56 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $70 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 63.8,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 63.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "react",
+      "cleared-recruiting",
+      "security-cleared-recruiting",
+      "recruiter",
+      "defense-recruiter",
+      "security-recruiter",
+      "security-clearance-staffing",
+      "federal-recruiter",
+      "government-contracting-recruiter",
+      "technical-recruiter",
+      "recruitment-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Cleared Recruiter",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/cleared-recruiter?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
         }
       ],
       "probability_high": 37.0,
@@ -228109,6 +229311,130 @@
       "probability_low": 15.0
     }
   },
+  "opp_83d90c0d7e1d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Climate First Bank",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:54:37+00:00",
+    "description": "We are changing FINANCE to finance CHANGE! At Climate First Bank , we\u2019re redefining what banking can be. As a Florida Benefit Corporation and FDIC-insured commercial bank, we offer a full suite of personal and business services\u2014including solar, residential, commercial, ESOP Banking, Structured Finance and SBA loans\u2014all designed to power a better future. We\u2019re proud to be a Certified B Corporation, a member of 1% for the Planet, and part of the Global Alliance for Banking on Values (GABV), reflecting our deep commitment to sustainability, transparency, and ethical banking. With branches in St. Petersburg, Winter Park, Mount Dora , Downtown Orlando and a growing digital presence , we\u2019re proving that banking can be a force for good. We don\u2019t just support environmental and social causes\u2014we\u2019re built on them. Under our Holding Company, Climate First Bancorp , we are also powered by OneEthos. OneEthos operates at the intersection of fintech and traditional banking to expand access to inclusive, values-driven financial services. Regulated by the Federal Reserve Bank, it equips Community Banks, Credit Unions, CDFIs, and Green Banks with ethical lending tools\u2014especially in climate finance and solar lending. Join the Movement We\u2019re seeking driven, mission-aligned individuals ready to make an impact. If you\u2019re passionate about sustainability, thrive in a fast-paced, results driven environment, and want to be part of something bigger, you will feel right at home. Our team is one of \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/climate-first-bank/jobs/loan-officer-assistant",
+    "id": "opp_83d90c0d7e1d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:54:37+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "residential-lending-assistant",
+      "loan-assistant",
+      "mortgage-loan-assistant",
+      "loan-processing-assistant",
+      "loan-officer-assistant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Loan Officer Assistant",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/climate-first-bank/jobs/loan-officer-assistant?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_83ec32be8c45": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -231732,6 +233058,130 @@
     "title": "Account Executive",
     "updated_at": "2026-10-10T21:17:18+00:00",
     "url": "https://himalayas.app/companies/equifax/jobs/account-executive",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
+  "opp_85b59a718d57": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Productive Playhouse",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T15:02:40+00:00",
+    "description": "\ud83d\udde3\ufe0f Get Paid to Put Your Irish (Gaeilge) Skills to Work You have a sharp eye for clean grammar and punctuation, plus the cultural instinct to know when phrasing sounds genuinely natural\u2014and when it doesn\u2019t. Now get paid to put your Irish (Gaeilge) fluency to work creating, refining, and validating language data across transcription, translation, AI training, and other language-focused projects. We're seeking independent Irish (Gaeilge) Language Project Contributors to collaborate with our remote project teams. You'll work directly on language deliverables\u2014following project specifications, capturing authentic phrasing, and aligning with quality reviewers to keep data accurate. If you have advanced proficiency in Irish (Gaeilge) and can communicate conversationally in English, this is your kind of gig. \ud83d\udcb0 The Details Pay: Competitive, project-based rates (hourly or per-task, confirmed before each assignment) Type: Remote contract (Project-Based) Schedule: Flexible \u2014 work on your own time Location: Open to freelancers based outside the U.S. \ud83c\udfaf What You'll Do Complete language-focused deliverables\u2014including transcription, translation, text annotation, and AI training prompts/evaluations\u2014in Irish (Gaeilge) Apply project style guides and linguistic standards to ensure accurate grammar, spelling, and cultural nuance Flag unclear instructions, edge cases, or potential quality questions to the designated project contact Incorporate quality review feedback to maintain consistent accuracy \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/productive-playhouse/jobs/irish-gaeilge-language-project-contributor",
+    "id": "opp_85b59a718d57",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T15:02:41+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "web research",
+      "translator",
+      "transcriber",
+      "linguist",
+      "language-specialist",
+      "language-project-contributor"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Irish (Gaeilge) Language Project Contributor",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/productive-playhouse/jobs/irish-gaeilge-language-project-contributor?utm_source=api",
     "win_estimate": {
       "band": "Medium",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -245639,6 +247089,153 @@
         }
       ],
       "probability_high": 19.0,
+      "probability_low": 0.0
+    }
+  },
+  "opp_8d2c2acf2906": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 750.0,
+    "budget_min": 250.0,
+    "budget_type": "FIXED",
+    "category": "generic",
+    "client": "Freelancer.com client (9 bids so far)",
+    "competition_score": 30.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "YouTube Content Creators Required for Multiple Promotional Projects Project Overview We are a growing digital promotion company looking for 2\u20133 dedicated YouTube creators to join our promotional network for ongoing projects. Our company works with different types of promotional campaigns, including music, movie trailers, entertainment clips, brands, and other digital content. We assign specific promotional projects to creators based on their YouTube channel's niche, audience, content style, and performance. This is not limited to music promotion. Every creator may receive different types of promotional assignments depending on their channel. Types of Promotional Projects Our projects may include: - Music Promotion - Movie Trailer Promotion - Entertainment Video Promotion - Brand & Product Promotion - Promotional Clips - Other Digital Marketing Campaigns For example: - One creator may receive a music promotion project. - Another creator may receive a movie trailer promotion project. - Another creator may receive a brand or entertainment promotion project. We will decide which project is suitable for each creator. Basic Requirements To participate in this project, you must meet the following requirements: 1. You must own an active YouTube channel. 2. Your channel must have at least 50 subscribers. 3. Your videos should be capable of generating approximately 2,000+ genuine views. 4. You must be able to follow our promotional instructions. 5. You must agree to our channel \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 4.63,
+    "estimated_cost": 0.0,
+    "estimated_hours": 9.26,
+    "estimated_net_revenue": 450.0,
+    "estimated_non_ai_effort": 4.63,
+    "estimated_platform_fee": 50.0,
+    "external_id": "40876341",
+    "id": "opp_8d2c2acf2906",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T13:48:53+00:00",
+    "profit_score": 49.9,
+    "risk_flags": [
+      "PROPRIETARY_SOFTWARE_REQUIRED"
+    ],
+    "score": 13.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (4.6h AI / 4.6h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 9.2,
+          "evidence": "Estimated net $450 on $500 (90% margin). $78 per effective hour vs $85 target (5.8 effective h = 4.6h human + 4.6h AI discounted). Leverage: $97 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 5.4,
+          "evidence": "Bidding marketplace with heavy competition - 200+ bids observed on popular projects and an hourly long tail at $2-8. Listings are pre-filtered to under 25 existing bids, but a new account with no platform history still starts behind. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): PROPRIETARY_SOFTWARE_REQUIRED."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 13.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Listing requires licensed software that is not owned.",
+          "name": "PROPRIETARY_SOFTWARE_REQUIRED",
+          "points": 20.0
+        }
+      ],
+      "raw_total": 33.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "analytics",
+      "youtube",
+      "video upload",
+      "post-production",
+      "video editing",
+      "youtube video editing"
+    ],
+    "source": "freelancer_com",
+    "status": "SKIP",
+    "title": "YouTube Creators for Promotional Campaigns",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://www.freelancer.com/projects/youtube/YouTube-Creators-for-Promotional",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-16%)",
+      "factors": [
+        {
+          "effect": "20%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "20%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "20%",
+          "to": "5%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "5%",
+          "to": "11%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "0%",
+          "factor": "Applying costs credits",
+          "from": "11%",
+          "to": "11%",
+          "why": "Does not change the odds, but it does change whether the odds are worth paying for."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "11%",
+          "to": "2%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 16.0,
       "probability_low": 0.0
     }
   },
@@ -288481,6 +290078,130 @@
       "probability_low": 26.0
     }
   },
+  "opp_a3cb6b335689": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Productive Playhouse",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:55:32+00:00",
+    "description": "\ud83d\udde3\ufe0f Get Paid to Be an Expert in Umbundu You\u2019re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off\u2014and you know the exact grammar rules and cultural nuance to make both right. Now get paid to put that deep linguistic instinct to work across diverse language projects\u2014ensuring quality, answering team questions, and keeping workflows on track. We're seeking independent Bilingual Project Contributors (Umbundu / English) to collaborate with our remote project teams. You'll be the person the team comes to when something doesn't look right \u2014 reviewing quality, answering language questions, and keeping work on track. If you're fluent in Umbundu and sharp in English, this is your kind of gig. \ud83d\udcb0 The Details Pay: Competitive, project-based rates (hourly or per-task, confirmed before each assignment) Type: Remote contract (Project-Based) Schedule: Flexible \u2014 work on your time Location: Open to freelancers based outside the U.S. \ud83c\udfaf What You'll Do Review language content (including transcriptions, translations, and AI training data) for quality, grammar, spelling, and cultural accuracy Coordinate deliverable allocation and track milestone completion across project workflows Serve as the primary linguistic point of contact to answer language-specific questions and resolve quality inquiries using project quality standards Flag unresolved quality questions to the designated project contact Communicate clearly and promptly in English \u2705 What We're \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-umbundu-english",
+    "id": "opp_a3cb6b335689",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:55:33+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "web research",
+      "translator",
+      "localization-specialist",
+      "linguist",
+      "transcriptionist",
+      "language-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Bilingual Project Contributor (Umbundu / English)",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-umbundu-english?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_a432ad56912c": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -298910,6 +300631,133 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_a9f5b5275f99": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Thomson Reuters",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:58+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description We're seeking a dynamic Pre-Sales Legal Engineer to drive the adoption of our cutting-edge AI solutions in the legal technology space. In this pivotal role, you'll bridge the gap between innovative AI products and client success, working alongside senior sales executives to deliver transformative solutions to law firms and legal departments. As a trusted advisor and strategic partner, you'll combine deep market expertise with hands-on project management to guide customers through their AI journey\u00e2\u0080\u0094from initial discovery to successful implementation. This is an exceptional opportunity for a relationship-driven professional who thrives at the intersection of sales, technology, and legal innovation, and who is passionate about positioning our company at the forefront of the AI revolution in legal services. Key Responsibilities Join customer meetings with a Senior Sales Executive and clients to deliver vision discussions, discovery/demo Serve as an executive level project manager for evaluations and trials of CoCounsel Legal, providing an exceptional, white-gloved experience with a customer obsessed mindset Inform and execute AI commercial strategies, including the GTM plan for all AI TR solutions including; CoCounsel Legal, Westlaw Advantage and Practical Law Dynamic; provide insights on market trends, customer needs, and competitors Coordinate AI commercial activity across strategic accounts, using stakeholder management skills to build relationships and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139284",
+    "id": "opp_a9f5b5275f99",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T12:40:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "aws",
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Pre-Sales Legal Engineer - GLLF",
+    "updated_at": "2026-12-20T16:57:58+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_a9f6e0bd3995": {
@@ -346077,6 +347925,129 @@
       "probability_low": 15.0
     }
   },
+  "opp_c52ef43eacc1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Productive Playhouse",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:58:12+00:00",
+    "description": "\ud83d\udde3\ufe0f Get Paid to Put Your Burmese Skills to Work You have a sharp eye for clean grammar and punctuation, plus the cultural instinct to know when phrasing sounds genuinely natural\u2014and when it doesn\u2019t. Now get paid to put your Burmese fluency to work creating, refining, and validating language data across transcription, translation, AI training, and other language-focused projects. We're seeking independent Burmese Language Project Contributors to collaborate with our remote project teams. You'll work directly on language deliverables\u2014following project specifications, capturing authentic phrasing, and aligning with quality reviewers to keep data accurate. If you have advanced proficiency in Burmese and can communicate conversationally in English, this is your kind of gig. \ud83d\udcb0 The Details Pay: Competitive, project-based rates (hourly or per-task, confirmed before each assignment) Type: Remote contract (Project-Based) Schedule: Flexible \u2014 work on your own time Location: Open to freelancers based outside the U.S. \ud83c\udfaf What You'll Do Complete language-focused deliverables\u2014including transcription, translation, text annotation, and AI training prompts/evaluations\u2014in Burmese Apply project style guides and linguistic standards to ensure accurate grammar, spelling, and cultural nuance Flag unclear instructions, edge cases, or potential quality questions to the designated project contact Incorporate quality review feedback to maintain consistent accuracy across project milestones Communicate \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/productive-playhouse/jobs/burmese-language-project-contributor",
+    "id": "opp_c52ef43eacc1",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:58:13+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "web research",
+      "translator",
+      "transcriptionist",
+      "language-specialist",
+      "linguist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Burmese Language Project Contributor",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/productive-playhouse/jobs/burmese-language-project-contributor?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_c54cc8bf7893": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -362409,6 +364380,148 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_cef1255a529d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 87.07,
+    "budget_min": 57.26,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "CivicPlus",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T14:53:41+00:00",
+    "description": "About CivicPlus At CivicPlus , we strive to bring our company vision to life through innovation and collaboration. Supported by approachable leadership and transparent communication, we're empowered to make an impact on local government and the residents they serve. Grow your career alongside great people, where authenticity is welcome, successes are celebrated, and potential is nurtured. Your Impact The Partner Manager activates and grows CivicPlus 's signed partners, serving as their day to day point of contact and turning those relationships into revenue. This role sits within Corporate Development and works across Sales, Product, Marketing, Finance, Legal, and Partner Operations to keep partners and CivicPlus accountable to their commitments. What You'll Do As a Partner Manager, you will: Guide newly signed partners through onboarding and enablement to their first closed deal Serve as the day to day business point of contact for assigned partners and build working and executive level relationships with their stakeholders Build and maintain joint business plans that grow engagement, sourced pipeline, and revenue Lead partner pipeline reviews and coordinate deal work between partners and CivicPlus sellers, including partner level forecasts Run partner business reviews and QBRs, assess performance, and tier partners up or down or exit under performing partners Manage the QA and delivery of revenue share, including month end reconciliation and partner payouts, with \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 429.45,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/civicplus/jobs/partner-manager",
+    "id": "opp_cef1255a529d",
+    "is_demo": false,
+    "match_score": 87.9,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T14:53:41+00:00",
+    "profit_score": 67.8,
+    "risk_flags": [],
+    "score": 75.4,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.5,
+          "evidence": "Estimated net $429 on $429 (100% margin). $92 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $115 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 32.4,
+          "evidence": "Matched 4 profile skills: automation, dashboard, excel, forecasting. Covers 80% of the 5 skills this listing names (missing: rest)."
+        }
+      },
+      "final_score": 75.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 75.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "automation",
+      "dashboard",
+      "forecasting",
+      "partner-manager",
+      "channel-manager",
+      "partnerships-manager",
+      "alliances-manager",
+      "business-development-manager"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Partner Manager",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/civicplus/jobs/partner-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_cefeb28d8daa": {
@@ -384742,6 +386855,130 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_dda4d67e43af": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Productive Playhouse",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-20T16:57:57+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-18T15:01:52+00:00",
+    "description": "\ud83d\udde3\ufe0f Get Paid to Be an Expert in Azerbaijani You\u2019re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off\u2014and you know the exact grammar rules and cultural nuance to make both right. Now get paid to put that deep linguistic instinct to work across diverse language projects\u2014ensuring quality, answering team questions, and keeping workflows on track. We're seeking independent Bilingual Project Contributors (Azerbaijani / English) to collaborate with our remote project teams. You'll be the person the team comes to when something doesn't look right \u2014 reviewing quality, answering language questions, and keeping work on track. If you're fluent in Azerbaijani and sharp in English, this is your kind of gig. \ud83d\udcb0 The Details Pay: Competitive, project-based rates (hourly or per-task, confirmed before each assignment) Type: Remote contract (Project-Based) Schedule: Flexible \u2014 work on your time Location: Open to freelancers based outside the U.S. \ud83c\udfaf What You'll Do Review language content (including transcriptions, translations, and AI training data) for quality, grammar, spelling, and cultural accuracy Coordinate deliverable allocation and track milestone completion across project workflows Serve as the primary linguistic point of contact to answer language-specific questions and resolve quality inquiries using project quality standards Flag unresolved quality questions to the designated project contact Communicate clearly and promptly in English \u2705 What \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-azerbaijani-english",
+    "id": "opp_dda4d67e43af",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T15:01:52+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "web research",
+      "translator",
+      "localization-specialist",
+      "linguist",
+      "language-specialist",
+      "transcriptionist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Bilingual Project Contributor (Azerbaijani / English)",
+    "updated_at": "2026-12-20T16:57:57+00:00",
+    "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-azerbaijani-english?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_dde93c5435a5": {
@@ -417918,6 +420155,135 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_f013a527ec75": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Unisys",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-20T16:57:58+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "What success looks like in this role: Unisys is a global technology solutions company that powers breakthroughs for the world\u00e2\u0080\u0099s leading organizations. We specialize in delivering secure, cutting-edge digital platforms, cloud and infrastructure services, enterprise computing, and business process solutions. With a legacy of innovation and a forward-thinking mindset, Unisys helps clients across industries\u00e2\u0080\u0094from government to financial services\u00e2\u0080\u0094transform their operations and achieve mission-critical outcomes. Join us and be part of a team that\u00e2\u0080\u0099s redefining what\u00e2\u0080\u0099s possible through technology. This role leads the learning function inside Culture & Capability, which also covers culture, leadership development and design.\u00c2 The team supports business units and functions that are mainly US-based, while most of the team sits in India. The POD Lead is the link between the two: shaping the strategy, owning the relationship with senior stakeholders, and making sure the India team delivers well.\u00c2 The incoming leader will have the opportunity to shape the team's structure, priorities and ways of working with the Head of Culture & Capability.\u00c2 Key responsibilities\u00c2 The role splits roughly into strategy, hands-on delivery, business partnering and leading the team.\u00c2 Strategy \u00c2 Define the learning and development strategy and roadmap, aligned to business priorities and the Culture & Capability plan.\u00c2 Set the approach for AI and digital skills, career development and the learning \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261220T165756Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139283",
+    "id": "opp_f013a527ec75",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-19T12:20:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 38.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 38.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 38.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "pdf",
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "People & Organisation Development (POD) Lead",
+    "updated_at": "2026-12-20T16:57:58+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_f02c92b65651": {
