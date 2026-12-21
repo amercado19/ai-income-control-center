@@ -428,6 +428,40 @@
     "turnaround": "I can start within a week and commit consistent hours; happy to begin with a small scoped piece so you can see how I work before committing to more",
     "updated_at": "2026-09-17T11:11:08+00:00"
   },
+  "prop_2ceda874ef00": {
+    "ai_disclosure_included": true,
+    "approved_at": "",
+    "approved_by": "",
+    "body": "Re: Oddball: Data Engineer\n\nYou said: \"We\u2019re looking for a Data Engineer to join our CMS team, building the pipelines that move Medicare claims data between legacy systems and a modern platform\"\n\nHere is how I would approach it.\n\nI would build this as a scheduled job with the failure modes handled explicitly: retry on transient errors, and an alert when a source is unavailable rather than a silently empty report. Credentials stay in secrets, never in the code. You get the pipeline, tests, and the schedule configured and demonstrably running.\n\nWhat you would get:\n  - The completed work product in the format you specified\n  - The script or process used, so you can re-run it yourself\n  - A short note on method and any data-quality issues found\n\nTimeline: 3-4 weeks, delivered in milestones so you see progress early.\n\nRelevant work I have actually built and run:\n- Two scheduled production pipelines ingesting multiple third-party data sources on a schedule.\n- A tiered cron scheduler with a phase gate that skips no-op slots to conserve Actions minutes.\n- Several third-party REST providers, each with credential-state degradation.\n\nThese are my own production systems, not client references, and I am happy to walk you through the code and the deployment.\n\nOne question before I start: When one upstream source is unavailable, should the job still produce a report with that section marked missing, or hold and alert instead?\n\nFor transparency: I use AI tooling as part of my workflow, under my own review. Every deliverable is checked against your acceptance criteria before it reaches you. If you would prefer this work done without AI assistance, tell me and I will price it that way.\n\nAndres Mercado",
+    "claims_made": [
+      "automated python data pipelines",
+      "scheduled github actions",
+      "api integrations"
+    ],
+    "claims_verified": true,
+    "clarifying_question": "When one upstream source is unavailable, should the job still produce a report with that section marked missing, or hold and alert instead?",
+    "created_at": "2026-12-21T14:30:22+00:00",
+    "deliverables": [
+      "The completed work product in the format you specified",
+      "The script or process used, so you can re-run it yourself",
+      "A short note on method and any data-quality issues found"
+    ],
+    "id": "prop_2ceda874ef00",
+    "is_demo": false,
+    "opportunity_id": "opp_6e0a637ab2d2",
+    "problem_statement": "We\u2019re looking for a Data Engineer to join our CMS team, building the pipelines that move Medicare claims data between legacy systems and a modern platform",
+    "proposed_solution": "I would build this as a scheduled job with the failure modes handled explicitly: retry on transient errors, and an alert when a source is unavailable rather than a silently empty report. Credentials stay in secrets, never in the code. You get the pipeline, tests, and the schedule configured and demonstrably running.",
+    "quoted_price": 100000.0,
+    "relevant_experience": "Relevant work I have actually built and run:\n- Two scheduled production pipelines ingesting multiple third-party data sources on a schedule.\n- A tiered cron scheduler with a phase gate that skips no-op slots to conserve Actions minutes.\n- Several third-party REST providers, each with credential-state degradation.\n\nThese are my own production systems, not client references, and I am happy to walk you through the code and the deployment.",
+    "source": "weworkremotely",
+    "status": "AWAITING_APPROVAL",
+    "submit_cost_cash": 0.0,
+    "submit_cost_currency": "",
+    "submit_cost_units": 0,
+    "submitted_at": "",
+    "turnaround": "3-4 weeks, delivered in milestones so you see progress early",
+    "updated_at": "2026-12-21T14:30:22+00:00"
+  },
   "prop_366ca53ac1df": {
     "ai_disclosure_included": true,
     "approved_at": "",

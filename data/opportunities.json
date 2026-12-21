@@ -5362,6 +5362,146 @@
       "probability_low": 65.0
     }
   },
+  "opp_02f0a3f2b1bb": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 150,
+    "budget_min": 40,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-30T02:20:53+00:00",
+    "description": "Role Title: Oncologist Role Type: Contractor with flexible hours Location: Remote micro1 is engaging Oncologists to take part in a project for a healthcare technology customer. In this role, you'll use your clinical judgment to help train next-generation AI systems. You'll review AI responses to real-world oncology requests from clinicians and the public, and give expert feedback on whether the model read the request correctly. Scope of Work Review AI-generated consultations for clinicians, covering staging, interpretation of pathology and imaging, and treatment planning across solid tumors and hematologic malignancies. Evaluate AI responses to patients and caregivers on diagnosis, prognosis, treatment options and side effects, including whether the model communicates with appropriate clarity and sensitivity. Assess whether the AI correctly understood what the user was asking, and whether it weighed the user's account against the clinical data appropriately when the two conflict. Judge how well the AI handles uncertainty, especially around prognosis and emerging evidence, and flag responses that are too cautious to be useful or too confident to be safe. Review AI-generated clinical documentation, such as tumor board summaries, visit notes, treatment summaries and referral letters, for accuracy and completeness. Evaluate AI summaries of clinical trials, NCCN/ESMO guidelines and research material for correctness and fair representation of the evidence. Write clear, structured \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 300.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/oncologist",
+    "id": "opp_02f0a3f2b1bb",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:00:07+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [],
+    "score": 64.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 15 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $300 on $300 (100% margin). $64 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $80 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 64.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 64.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "oncologist",
+      "oncology-physician",
+      "oncology-specialist",
+      "medical-oncologist",
+      "oncology-consultant",
+      "consultor-de-oncologia",
+      "oncology",
+      "gynecological-oncologist",
+      "surgical-oncologist",
+      "attending-physician-oncology",
+      "physician",
+      "telemedicine-physician",
+      "medical-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Oncologist",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/oncologist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_02f2afdb2185": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -57274,6 +57414,152 @@
       "probability_low": 21.0
     }
   },
+  "opp_21a50dc35d50": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 41.61,
+    "budget_min": 32.88,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Monzo",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "GBP",
+    "deadline": "2027-02-19T12:47:05+00:00",
+    "description": "\ud83d\ude80 We\u2019re on a mission to make money work for everyone. We\u2019re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We\u2019re not about selling products - we want to solve problems and change lives through Monzo \u2764\ufe0f \ud83d\udccdLondon/Cardiff/UK Remote | \ud83d\udcb0\u00a368,400-86,550 + equity + Incentive Awards tied to your performance + Benefits \u2728 Our FinCrime, Fraud & Disputes teams\u2b50 We are recruiting a Senior Manager to join our FinCrime, Fraud and Disputes team, whilst supporting our Supplier Performance function. Outsourcing is key to enabling Monzo to meet its mission of making money work for everyone, as well as driving a cost efficient operation and delivering excellent customer service. We are changing how we manage our relationships with our outsourcing partners by driving more responsibility and accountability through our Monzo domain leaders. We need a brilliant Seniors Managers to join this new \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 246.6,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/monzo/jobs/senior-manager-supplier-performance-fincrime-fraud-disputes",
+    "id": "opp_21a50dc35d50",
+    "is_demo": false,
+    "match_score": 31.2,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T12:47:05+00:00",
+    "profit_score": 45.6,
+    "risk_flags": [],
+    "score": 50.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.4,
+          "evidence": "Estimated net $247 on $247 (100% margin). $53 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $66 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 11.5,
+          "evidence": "Matched 2 profile skills: excel, forecasting. Covers 67% of the 3 skills this listing names (missing: rest)."
+        }
+      },
+      "final_score": 50.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "The listing names 3 hard requirement(s) with nothing in the operator profile behind them: \"a free kids account\"; \"credit cards in the uk\"; \"with more exciting things to come beyond\".",
+          "name": "Unmet stated requirements",
+          "points": 15.5
+        }
+      ],
+      "raw_total": 50.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "forecasting",
+      "supplier-performance-manager",
+      "vendor-management-manager",
+      "outsourcing-manager",
+      "supplier-operations",
+      "fraud-operations-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Manager, Supplier Performance, FinCrime, Fraud & Disputes",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/monzo/jobs/senior-manager-supplier-performance-fincrime-fraud-disputes?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_21a6918d249a": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -93455,6 +93741,129 @@
       "probability_low": 1.0
     }
   },
+  "opp_36990c3b062d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Thomson Reuters",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focused\u00c2 Assistant General Counsel \u00c2 to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' global privacy strategy, leading a geographically distributed team of privacy lawyers, and ensuring robust data protection and cybersecurity legal compliance across our worldwide operations. This is a unique opportunity for a privacy leader who thrives at the intersection of law, technology, and global regulatory complexity \u00e2\u0080\u0094 someone who can inspire and develop a high-performing team while shaping strategy and delivering practical, business-enabling legal guidance at scale. As Thomson Reuters accelerates its investment in AI-powered products and services built to the highest standards of trust and responsibility, this role will be at the forefront of defining how fiduciary-grade AI technology is developed, governed, and deployed in compliance with evolving global data protection and cybersecurity frameworks. Key Responsibilities Leadership & Team Development Lead, mentor, and develop a geographically distributed team of privacy lawyers, fostering a culture of collaboration, excellence, and continuous growth. Set clear goals and priorities for the team, including workload allocation across jurisdictions and business lines. Serve as a role model for inclusive leadership, building \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139308",
+    "id": "opp_36990c3b062d",
+    "is_demo": false,
+    "match_score": 47.4,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T04:40:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 46.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.5,
+          "evidence": "Matched 2 profile skills: excel, reporting. Covers 25% of the 4 skills this listing names (missing: api, aws, machine learning)."
+        }
+      },
+      "final_score": 46.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 46.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "aws",
+      "machine learning",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Assistant General Counsel",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_36ba5b3afe6b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -115468,6 +115877,142 @@
       "probability_low": 56.0
     }
   },
+  "opp_4428c4eb2dce": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Cartrack",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T12:51:11+00:00",
+    "description": "About Us: We are a world-leading smart mobility SaaS company with over 2,000,000 subscribers across 23 countries and we are looking for a Sales Team Lead to join our team. Our teams are collaborative, vibrant and fast-growing and all team members are empowered with the freedom to influence our business with ideas that drive innovation and efficiency. Responsibilities: Motivate the team to achieve sales targets Meet and exceed sales targets Successfully create business from new and existing customer accounts Manage complex negotiations Build rapport and establish long term relationships with customers Identify prospects, create opportunities, and close deals Ensure execution of client requests and requirements, and respond to their service issues and inquiries Coordinate with internal departments to meet customer service requirements Qualifications: Bachelor\u2019s Degree in any related field 5+ years of experience in B2B Sales Strong passion for Sales, proactive attitude, and a willingness to learn Good communication and presentation skills, with a solid understanding of Software Proficient in computer skills especially MS Office Own car and valid driving license Experience in team management Good command of English Work Location: Remote Working Office Location: 66 Tower, Bangna (BTS Udomsuk, exit 2) Apply via JobsDB or Send your profile to For more information [phone removed] (Jing HR) Originally posted on Himalayas",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/karooooo/jobs/sales-team-leader-wfh-northern-region",
+    "id": "opp_4428c4eb2dce",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T12:51:12+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sales-team-leader",
+      "sales-manager",
+      "regional-sales-manager",
+      "territory-sales-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Sales Team Leader (WFH - Northern Region)",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/karooooo/jobs/sales-team-leader-wfh-northern-region?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_4445fd406195": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -119512,6 +120057,129 @@
       ],
       "probability_high": 32.0,
       "probability_low": 10.0
+    }
+  },
+  "opp_46bfd4ee892a": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-19T23:20:39+00:00",
+    "description": "Location: Mexico (Remote) Employment Type: Freelance / Contract Compensation: $110 USD/hour (Fixed Rate) About the Role micro1 is looking for licensed physicians based in Mexico to participate in an exciting project supporting the development and improvement of AI models. We are seeking medical professionals with strong clinical backgrounds, excellent English communication skills, and experience practicing medicine in Mexico. No previous AI experience is required. Responsibilities Apply medical knowledge and clinical expertise to AI-related tasks. Review and evaluate medical content for accuracy and quality. Provide professional insights based on real-world clinical experience. Support the development and improvement of AI models. Requirements Licensed Medical Doctor (MD or Mexican equivalent). Currently based in Mexico . Current or recent clinical practice in Mexico. Completed medical residency (physicians in their final year may also be considered). English proficiency: B2 or higher , with strong written and verbal communication skills. Preferred Medical Specialties We are particularly interested in physicians specializing in: Internal Medicine Family Medicine / Family Practice Emergency Medicine General Surgery Pediatrics Obstetrics & Gynecology Physicians from other medical specialties and subspecialties are also welcome to apply. What We Offer $110 USD per hour (fixed, non-negotiable). Fully remote work. Opportunity to contribute to innovative AI development projects. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/medical-doctor-physician-mexico-only",
+    "id": "opp_46bfd4ee892a",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-21T13:00:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 52.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "physician",
+      "m\u00e9dico-de-medicina-familiar",
+      "telemedicine-physician"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Medical Doctor / Physician (Mexico Only)",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/medical-doctor-physician-mexico-only?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_46bffedef43a": {
@@ -125668,6 +126336,136 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_4a47e313b7f3": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-10T13:46:23+00:00",
+    "description": "Role type: Contractor, part-time, project-based Location: Remote, worldwide About the role micro1 is looking for Family Medicine Physicians to contribute their medical expertise to a client's AI training project. In this role, you will apply your clinical knowledge and professional judgment to help improve how AI systems understand and reason through medical information. Your experience in primary care and patient management will be valuable in evaluating medical content and supporting the development of more accurate AI systems. What you'll do Review and evaluate medical information related to family medicine and primary care. Apply clinical reasoning to assess medical scenarios and AI-generated responses. Identify inaccuracies, inconsistencies, or gaps in medical content. Provide clear, medically sound explanations and feedback. Contribute your expertise to AI training and evaluation tasks. Qualifications Medical degree (MD, MBBS, or equivalent). Relevant professional experience in family medicine or primary care. Strong understanding of clinical assessment, diagnosis, and patient management. Ability to evaluate medical information accurately and communicate clinical reasoning clearly. Strong attention to detail and analytical skills. Engagement details Remote opportunity open to qualified physicians worldwide. Part-time, project-based contractor engagement. Compensation details will be shared when available. Application process Candidates complete a short AI interview to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician",
+    "id": "opp_4a47e313b7f3",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:00:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 29.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 29.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "family-medicine-physician",
+      "family-medicine-provider",
+      "family-medicine",
+      "primary-care-physician",
+      "telemedicine-family-medicine-physician"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Family Medicine Physician",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_4a6a1693625d": {
@@ -134211,6 +135009,136 @@
       "probability_low": 15.0
     }
   },
+  "opp_4f0690681b33": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "automation",
+    "client": "Unisys",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "What success looks like in this role: \u00e2\u0080\u00a2 Overall accountability of a success of delivering experience as a service. Monitor automation progress, identify issues and risks, and create mitigation plans with clear actions and ownership. Implement and drive XLAs towards the outcomes and experiences that end users expect from the XMO service. Managing Proactive and Automation Engineers to implement cases to achieve required outcomes efficiently.\u00c2 Creating and taking forward experience use cases and automations that demonstrate positive outcomes to the customers. Building relationship with customers and cross-functional teams internally and externally. \u00c2 Collaboration will be a key to increment value of the XMO across all service towers. Take ownership of preparing and delivering Experience Level reports to highlight achievements and cases in progress. Understand customer strategy and roadmap to align XMO initiatives to obtain the maximum value. Initial point of contact for customers throughout contract lifecycle. Bring deep, hands-on Nexthink technical expertise, serving as both the XMO Delivery Lead and the Nexthink Subject Matter Expert (SME) / Technical Lead for the engagement. Identify opportunities and drive continuous improvements across the Nexthink environment. Develop and implement Nexthink use cases that deliver measurable value to the client. Provide both tactical and strategic technical direction to the team and the client. Balance technical leadership with service \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 5.76,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.2,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 1.44,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139326",
+    "id": "opp_4f0690681b33",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T10:40:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 15.5,
+          "evidence": "80% of estimated effort is AI-carryable (5.8h AI / 1.4h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 2 profile skills: automation, excel. Covers 50% of the 4 skills this listing names (missing: pdf, rest)."
+        }
+      },
+      "final_score": 56.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "automation",
+      "pdf",
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Nexthink Experience Delivery Lead",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_4f1282413583": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -137758,6 +138686,146 @@
       ],
       "probability_high": 59.0,
       "probability_low": 43.0
+    }
+  },
+  "opp_51a56ade3b18": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Guidewire",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industry\u00e2\u0080\u0099s most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. You\u00e2\u0080\u0099ll bring deep expertise in designing, architecting, building, and maintaining geospatial APIs and their surrounding ecosystem, and you\u00e2\u0080\u0099ll be recognized across the organization as a subject matter expert in this space. You\u00e2\u0080\u0099ll work at the intersection of engineering, product, GIS, data science, and the business, bringing departments together and keeping work organized from planning through delivery. With project management, you\u00e2\u0080\u0099ll influence and align diverse stakeholders on priorities, coordinate cross-team dependencies, and communicate progress clearly. As a senior engineer on a team of talented front-end, back-end, and security engineers, you\u00e2\u0080\u0099ll provide thought leadership, mentor engineers, direct the work of others on projects as needed, and drive strategic API, middle-tier, and database architecture decisions. Job Description Responsibilities Define engineering standards and principles for HazardHub, and contribute to company and Data and Analytics technical objectives and principles Resolve complex, ambiguous problems, exercising independent judgment on approach, techniques, and success criteria, and own outcomes that affect the broader Data and Analytics function Build working relationships across product, GIS, data science, and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139336",
+    "id": "opp_51a56ade3b18",
+    "is_demo": false,
+    "match_score": 61.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:00:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 53.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 15 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.0,
+          "evidence": "Matched 4 profile skills: ci/cd, github actions, python, sql. Covers 29% of the 14 skills this listing names (missing: analytics, api, aws, data science)."
+        }
+      },
+      "final_score": 53.8,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 53.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "postgres",
+      "postgresql",
+      "api",
+      "rest",
+      "graphql",
+      "aws",
+      "kubernetes",
+      "terraform",
+      "github actions",
+      "ci/cd",
+      "data science",
+      "analytics",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Staff Engineer / Tech Lead- HazardHub",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_51b0e8552cb3": {
@@ -145689,6 +146757,135 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_551f0dedce3f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T13:04:23+00:00",
+    "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record. Pay: $5 per accepted hour of video Location: Fully remote, subject to regional availability Schedule: Flexible, with no daily recording limit Languages: English or Spanish Experience: No previous filming experience required About the project Mindrift connects people around the world with opportunities to help train AI. Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go. Choose from available activity categories, record at your own pace and submit your videos directly through the Mindrift app. What can you record? Cooking, baking and cleaning Home repairs and DIY projects Sewing, knitting and other crafts Gardening, drawing and photography Technology and computing Personal care Specialized and professional activities Each video should feature a different task or item. Available categories may change as recording targets are reached. What you need Fluent English or Spanish and the ability to describe your actions in full sentences. All accents are welcome. A smartphone that supports Full HD (1080p or higher) recording at 30 fps or higher. A hands-free phone mount: a head strap, cap mount, neck holder or chest mount designed for first-person recording and angled toward your hands. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-2177368007",
+    "id": "opp_551f0dedce3f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:04:24+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "video-content-creator",
+      "ugc-content-creator",
+      "ai-data-annotator",
+      "ai-data-collector"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Record First-Person Videos of Everyday Tasks",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-2177368007?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_552808b821e4": {
@@ -167359,6 +168556,258 @@
       "probability_low": 4.0
     }
   },
+  "opp_60b31cc97a8c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "BrowserStack",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Who are we and what do we do? BrowserStack is the world\u00e2\u0080\u0099s leading cloud-based software testing platform, empowering over 50,000 customers\u00e2\u0080\u0094including Amazon, Microsoft, Meta, and Google\u00e2\u0080\u0094to deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of products spans manual and automated testing, visual regression, accessibility, and test management\u00e2\u0080\u0094all designed to simplify the testing process for modern development teams. Behind the scenes, BrowserStack continues to push the boundaries with AI capabilities like smart test case generation and design, flakiness detection, auto-healing and more \u00e2\u0080\u0094helping teams reduce maintenance overhead, debug faster, and catch issues earlier in the development lifecycle. Recognized for its innovation and growth, BrowserStack has been named to the Forbes Cloud 100 list for four consecutive years. With backing from investors like Accel, Bond, and Insight Partners, the company continues to expand its product offerings and global footprint. Joining BrowserStack means being part of a mission-driven team dedicated to shaping the future of software testing. Location: This is a fully remote position, open to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139337",
+    "id": "opp_60b31cc97a8c",
+    "is_demo": false,
+    "match_score": 72.9,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T14:20:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 17.7,
+          "evidence": "Matched 2 profile skills: automation, ci/cd. Covers 67% of the 3 skills this listing names (missing: api)."
+        }
+      },
+      "final_score": 52.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "ci/cd",
+      "automation",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Customer Engineering Manager",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
+  "opp_60b4fafb7b88": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 160.0,
+    "budget_min": 160.0,
+    "budget_type": "HOURLY",
+    "category": "dashboard",
+    "client": "General Dynamics Information Technology",
+    "competition_score": 45.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Virginia, United States URL: https://www.gdit.com Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: SSBI (T5) Job Family: Software Engineering Job Qualifications: Skills: Cloud Deployment, End User Support, IT Service Management (ITSM), ServiceNow Administration, Troubleshooting Certifications: None Experience: 2 + years of related experience US Citizenship Required: No Job Description: GDIT has been supporting the IHS mission for 20+ years; working with the agency to provide integral services to raise health access and availability to 2.6 million American Indians and Alaska Natives. You'll be part of modernizing the EHR platform to enable better data access, patient experience, and quality of care for 567 tribes, 37 states and over 600 medical facilities. Our work depends on a ServiceNow Developer joining our team to support the Indian Health Service (IHS) Electronic Health Records Modernization (EHRM) program. As a ServiceNow Developer supporting the IHS EHRM program, you will be responsible for setting up and maintaining the ServiceNow instance for the program. This position is fully remote! HOW A SERVICENOW DEVELOPER WILL MAKE AN IMPACT: Develops and maintains cloud solutions, supporting cloud systems, plans and strategy Develop, configure, and maintain custom reports, dashboards (using PA/Reporting), and KPIs for ITSM (Incident, Problem, Change, Request) to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 9.1,
+    "estimated_cost": 0.0,
+    "estimated_hours": 13.0,
+    "estimated_net_revenue": 2080.0,
+    "estimated_non_ai_effort": 3.9,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer",
+    "id": "opp_60b4fafb7b88",
+    "is_demo": false,
+    "match_score": 62.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "Sun, 22 Nov 2026 17:00:44 +0000",
+    "profit_score": 96.6,
+    "risk_flags": [],
+    "score": 71.5,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (9.1h AI / 3.9h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 17.8,
+          "evidence": "Estimated net $2,080 on $2,080 (100% margin). $337 per effective hour vs $85 target (6.2 effective h = 3.9h human + 9.1h AI discounted). Leverage: $533 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 8.1,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%). Budget >= $2,000 attracts stronger competition (-10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.1,
+          "evidence": "Matched 3 profile skills: dashboard, excel, reporting. Covers 40% of the 5 skills this listing names (missing: analytics, api, rest)."
+        }
+      },
+      "final_score": 71.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 71.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "dashboard",
+      "analytics"
+    ],
+    "source": "weworkremotely",
+    "status": "REVIEW",
+    "title": "General Dynamics Information Technology: ServiceNow Developer",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-23%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "35%",
+          "to": "20%",
+          "why": "About 29 days old; likely filled or abandoned."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "20%",
+          "to": "10%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 23.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_60b81c0525cf": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -172958,6 +174407,136 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_64259e8145a9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Buildertrend",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Compensation: $180,000-$210,000 per year Location: United States \u00e2\u0080\u0093 Remote or Omaha, NE - Hybrid \u00c2 The job:\u00c2 As Senior Manager, Product Design, AI at Buildertrend, you'll lead design for how builders work with AI agents. Agents will take on more of the work of running a construction business (drafting, capturing, reconciling and moving jobs forward), and your job is to make that work trustworthy, legible and easy to steer. This is a player-coach role: you'll lead a team of designers across our AI agent experiences and personally own design for core job workflows, where crews capture what happened and office teams see what's next. You'll partner with Product, Engineering and our AI platform team to define the patterns builders use to delegate to, review and correct the agents that work for them. What you will do:\u00c2 Lead design for our AI agent experiences, setting the direction and quality bar for how agents take action, show their work and hand decisions back to people. Own design for core job workflows hands-on, from discovery through delivery, as a working designer on that team. Define the human-agent interaction patterns the rest of the org builds on, including when AI acts in place on a record, when it drafts for review, and how confidence, uncertainty, error recovery, undo and human-in-the-loop approval work. Coach and grow a team of product designers through critique, reviews and hands-on guidance, knowing when to step in and when to step back, while building a culture \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139332",
+    "id": "opp_64259e8145a9",
+    "is_demo": false,
+    "match_score": 41.2,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T12:40:09+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.0,
+          "evidence": "Matched 1 profile skills: statistics. Covers 25% of the 4 skills this listing names (missing: api, aws, rest)."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "aws",
+      "statistics",
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Manager, Product Design - AI",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_644ca451a10c": {
@@ -183750,6 +185329,131 @@
       "probability_low": 15.0
     }
   },
+  "opp_6a04f4456de5": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Fusion Consulting",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T12:44:09+00:00",
+    "description": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization. This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation. Key Responsibilities Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams. Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations. Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience. Manage project scope, timelines, budget, risks, issues, dependencies, and governance. Partner with business stakeholders across Commercial, Customer Service, Digital, Supply Chain, and IT functions. Ensure successful execution across global teams, vendors, and system integrators. Support organizational change management and business adoption activities. Provide clear executive-level reporting and stakeholder communications. Required Experience 8+ years of IT Project Management experience delivering complex enterprise projects. Strong experience with ERP and Order-to-Cash (O2C) business processes. Proven delivery experience in digital commerce, eCommerce, or customer-facing platform implementations. Exposure to SAP \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212",
+    "id": "opp_6a04f4456de5",
+    "is_demo": false,
+    "match_score": 68.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-21T12:44:10+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 54.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.7,
+          "evidence": "Matched 3 profile skills: automation, excel, reporting. Covers 50% of the 4 skills this listing names (missing: analytics, azure)."
+        }
+      },
+      "final_score": 54.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 54.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "azure",
+      "automation",
+      "analytics",
+      "it-project-manager",
+      "erp-project-manager",
+      "project-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_6a13d0c24974": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -192340,6 +194044,120 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_6e0a637ab2d2": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 100000.0,
+    "budget_min": 100000.0,
+    "budget_type": "FIXED",
+    "category": "data_pipeline",
+    "client": "Oddball",
+    "competition_score": 45.2,
+    "confidence": 100.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space. This position is contingent upon contract award. We\u2019re looking for a Data Engineer to join our CMS team, building the pipelines that move Medicare claims data between legacy systems and a modern platform. What you'll be doing: Build and maintain pipelines that move and transform claims and beneficiary data Map data between legacy sources and the new platform Reconcile source and target data to confirm accuracy and completeness Build data quality checks into pipelines Troubleshoot pipeline issues and data mismatches Work with integration, QA, and security teams What you\u2019ll bring: Hands-on experience building production data pipelines in cloud environments Strong SQL and Python skills Experience with AWS data services is a plus General healthcare or Medicare claims data experience is a plus Experience with legacy or mainframe data sources is a plus Thrives in a remote, collaborative Agile environment and genuinely enjoys working closely with data and integration teams Communicates clearly and openly, whether documenting a pipeline or tracking down a data issue Perform other related duties \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 555.22,
+    "estimated_cost": 0.0,
+    "estimated_hours": 740.29,
+    "estimated_net_revenue": 100000.0,
+    "estimated_non_ai_effort": 185.07,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/oddball-data-engineer",
+    "id": "opp_6e0a637ab2d2",
+    "is_demo": false,
+    "match_score": 79.1,
+    "opportunity_class": "HIGH_VALUE",
+    "posted_time": "Sun, 22 Nov 2026 17:00:41 +0000",
+    "profit_score": 100.0,
+    "risk_flags": [],
+    "score": 78.2,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 14.2,
+          "awarded": 10.6,
+          "evidence": "75% of estimated effort is AI-carryable (555.2h AI / 185.1h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 8.0,
+          "awarded": 6.4,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 17.7,
+          "awarded": 17.7,
+          "evidence": "Estimated net $100,000 on $100,000 (100% margin). $309 per effective hour vs $85 target (323.9 effective h = 185.1h human + 555.2h AI discounted). Leverage: $540 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.6,
+          "awarded": 8.4,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%). Budget >= $2,000 attracts stronger competition (-10%)."
+        },
+        "Risk": {
+          "available": 10.6,
+          "awarded": 10.6,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 31.0,
+          "awarded": 24.5,
+          "evidence": "Matched 3 profile skills: data pipeline, python, sql. Covers 67% of the 3 skills this listing names (missing: aws)."
+        }
+      },
+      "final_score": 78.2,
+      "opportunity_class": "C - High-value build ($500+)",
+      "penalties": [],
+      "raw_total": 78.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 14.16,
+        "clarity_of_requirements": 7.96,
+        "expected_profitability": 17.7,
+        "likelihood_of_winning": 18.58,
+        "risk": 10.62,
+        "skill_fit": 30.97
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "aws"
+    ],
+    "source": "weworkremotely",
+    "status": "PROPOSAL_DRAFTED",
+    "title": "Oddball: Data Engineer",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/oddball-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (20-40%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "45%",
+          "to": "30%",
+          "why": "About 29 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 40.0,
+      "probability_low": 20.0
     }
   },
   "opp_6e1915a43469": {
@@ -208014,6 +209832,134 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_75adce22d655": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-10T16:13:17+00:00",
+    "description": "Role type: Contractor, part-time, project-based Location: Remote, worldwide About the role micro1 is looking for Emergency Medicine Physicians to contribute their clinical expertise to a client's AI training project. In this role, you will use your experience in emergency care, medical assessment, and clinical decision-making to help improve how AI systems interpret and reason through medical information. Your practical knowledge of acute care and emergency medicine will be valuable in evaluating medical content and supporting AI training. What you'll do Review and evaluate medical information related to emergency medicine. Assess clinical scenarios and AI-generated medical responses. Apply medical reasoning to identify inaccuracies or gaps in clinical information. Provide clear explanations of clinical decisions and medical concepts. Contribute expert feedback to AI training and evaluation tasks. Qualifications Medical degree (MD, MBBS, or equivalent). Relevant professional experience in emergency medicine. Strong understanding of acute care, emergency assessment, and clinical decision-making. Ability to evaluate complex medical information and communicate findings clearly. Strong analytical skills, accuracy, and attention to detail. Engagement details Remote opportunity open to qualified physicians worldwide. Part-time, project-based contractor engagement. Compensation details will be shared when available. Application process Candidates complete a short AI interview to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/emergency-medicine-physician",
+    "id": "opp_75adce22d655",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:00:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 29.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 29.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "emergency-medicine-physician",
+      "emergency-physician",
+      "emergency-medicine"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Emergency Medicine Physician",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/emergency-medicine-physician?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_75c7fc68f4b1": {
@@ -240489,6 +242435,123 @@
       "probability_low": 15.0
     }
   },
+  "opp_89065be9374e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Orca-AI",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T12:17:45+00:00",
+    "description": "Description We are looking for a growth-oriented Enterprise Account Executive in Singapore to join our mission of transforming the maritime industry. Trusted by industry giants like MSC, Seaspan, and NYK, Orca AI is seeking a hands-on, high-performing individual contributor to expand our reach in the critical APAC market. Reporting to the global VP of Sales, you will embody our core values of Impact, Innovation, and Global Collaboration while driving strategic deals and scaling our footprint in one of the world's most vital shipping hubs. About Orca AI: Shipping accounts for over 90% of global trade, yet the industry remains decades behind in digitization and automation. Operating safely and efficiently in congested ports and high-traffic sea lanes is becoming increasingly challenging. Orca AI is transforming maritime operations through real-time AI and computer vision, delivering next-generation situational awareness and decision-making. Our platform connects onboard crews with shoreside teams, improving navigational safety, reducing human error, and supporting decarbonization through performance optimization. Founded in 2018, Orca AI is a fast-growing scale-up in an incredibly strong position. We recently raised $73M in a Series B round (May 2025) and have over 1,100 systems deployed to industry giants like MSC, Seaspan, and NYK. What sets us apart is our data - over 100 million nautical miles of proprietary data , making it the largest maritime AI dataset in the world. As \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/orca-ai/jobs/enterprise-account-executive-8334454759",
+    "id": "opp_89065be9374e",
+    "is_demo": false,
+    "match_score": 70.9,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-21T12:17:45+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 17.2,
+          "evidence": "Matched 2 profile skills: automation, reporting."
+        }
+      },
+      "final_score": 52.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "automation",
+      "enterprise-account-executive",
+      "account-executive",
+      "sales-executive",
+      "b2b-sales-executive"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Enterprise Account Executive",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/orca-ai/jobs/enterprise-account-executive-8334454759?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (43-59%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "45%",
+          "to": "51%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 59.0,
+      "probability_low": 43.0
+    }
+  },
   "opp_891542e49861": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -250913,6 +252976,135 @@
       "probability_low": 26.0
     }
   },
+  "opp_8dffbf572b0f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Thomson Reuters",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Senior Specialist Legal Editor, Corp & M&A (Private Equity) Role Summary: We are seeking an experienced Private Equity lawyer to join the Practical Law Corporate and M&A team in the United States. About Practical Law: Practical Law is a leading online know-how service providing expert-created, practical maintained content to help legal professionals work smarter and advise with confidence. Practical Law is part of Thomson Reuters, one of the world\u00e2\u0080\u0099s most trusted providers of answers across law, tax, compliance, government and media. Practical Law editors are experienced legal professionals who sit at the intersection of law, technology and the development of AI-driven legal solutions, such as CoCounsel. About the Role: As a Senior Specialist Legal Editor in Practical Law, you will use your specialist legal knowledge of, and experience in Private Equity law and practice to create and maintain a wide range of content and to support the development of Thomson Reuters AI-powered legal solutions. Working in a supportive team of highly experienced colleagues, you will deal with a breadth of interesting work. \u00c2 Major responsibilities/accountabilities Research, write and maintain clear, current, and practical legal content aligned with market practice and customer needs, and business objectives. Review and edit content written by others, whether by colleagues or external expert contributors. Keep up to date with legal, practice and market developments to ensure content remains \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139309",
+    "id": "opp_8dffbf572b0f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T05:00:09+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "aws",
+      "pdf",
+      "other"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_8e0add896aac": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -261182,6 +263374,137 @@
           "from": "36%",
           "to": "26%",
           "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_93c16c4053e9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Thomson Reuters",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Senior Specialist Legal Editor, \u00c2 Capital Markets & Corporate Governance (Startups) Role Summary: We are seeking an experienced capital markets lawyer with significant experience advising startups to join Practical Law\u00e2\u0080\u0099s Capital Markets & Corporate Governance team in the US. Practical Law is a leading online know-how service providing expert-created, practical maintained content to help legal professionals work smarter and advise with confidence. Practical Law is part of Thomson Reuters, one of the world\u00e2\u0080\u0099s most trusted providers of answers across law, tax, compliance, government and media. Practical Law editors are experienced legal professionals who sit at the intersection of law, technology and the development of AI-driven legal solutions, such as CoCounsel. About The Role As a Senior Specialist Legal Editor in Practical Law, you will use your specialist legal knowledge of, and experience in, law and practice addressing issues unique to startups to create and maintain a wide range of content and to support the development of Thomson Reuters AI-powered legal solutions. Working in a supportive team of highly experienced colleagues, you will deal with a breadth of interesting work. Responsibilities include: Researching, drafting, and maintaining clear, current, and practical legal know-how content addressing the needs of startup companies for Practical Law and other Thomson Reuters products and initiatives in alignment with market practice, customer needs, and business \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139310",
+    "id": "opp_93c16c4053e9",
+    "is_demo": false,
+    "match_score": 38.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-20T05:20:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 9.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 20% of the 5 skills this listing names (missing: api, aws, pdf, rest)."
+        }
+      },
+      "final_score": 48.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "aws",
+      "pdf",
+      "other"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Specialist Legal Editor, \u00c2 Capital Markets & Corporate Governance (Startups)",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
         }
       ],
       "probability_high": 37.0,
@@ -314461,6 +316784,141 @@
       "probability_low": 15.0
     }
   },
+  "opp_b04d4c0237be": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-10T13:46:34+00:00",
+    "description": "Role type: Contractor, part-time, project-based Location: Remote, worldwide About the role micro1 is seeking experienced Radiologists to contribute their medical expertise to a client's AI training project. In this role, you will apply your knowledge of diagnostic imaging and clinical interpretation to help improve how AI systems understand and evaluate medical information. Your expertise in radiology will support the development of AI systems capable of more accurate medical reasoning. What you'll do Review and evaluate medical content related to radiology and diagnostic imaging. Apply clinical expertise to assess radiology-related scenarios and AI-generated responses. Identify medical inaccuracies, inconsistencies, and reasoning errors. Provide clear explanations based on established radiological principles. Contribute specialist knowledge to AI training and evaluation tasks. Qualifications Medical degree (MD, MBBS, or equivalent). Relevant professional experience in radiology. Strong understanding of diagnostic imaging, image interpretation, and clinical decision-making. Ability to assess medical information critically and explain complex concepts clearly. Strong analytical skills and attention to detail. Engagement details Remote opportunity open to qualified radiologists worldwide. Part-time, project-based contractor engagement. Compensation details will be shared when available. Application process Candidates complete a short AI interview to assess their medical \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/radiologist",
+    "id": "opp_b04d4c0237be",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:00:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 29.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 29.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "radiologist",
+      "radiology-physician",
+      "radiology-expert",
+      "radiology",
+      "general-radiologist",
+      "diagnostic-radiologist",
+      "mri-radiologist",
+      "consultant-radiologist",
+      "neuroradiologist",
+      "clinical-radiologist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Radiologist",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/radiologist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_b065cacd67eb": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -316446,6 +318904,132 @@
     "title": "Scrum Master - Remote - 3 Months - Octopus by RTG",
     "updated_at": "2026-11-10T22:56:05+00:00",
     "url": "https://himalayas.app/companies/robusta/jobs/scrum-master-remote-3-months-octopus-by-rtg?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_b161f28fd07b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "CrowdStrike",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: United Kingdom - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u2019t changed \u2014 we\u2019re here to stop breaches, and we\u2019ve redefined modern security with the world\u2019s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u2019re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: The Senior Threat Emulation & Exposure Consultant will operate service capabilities that continuously and agentically evaluate risk and exposures utilizing \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-threat-emulation-exposure-consultant-remote-gbr",
+    "id": "opp_b161f28fd07b",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Mon, 21 Dec 2026 11:00:09 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: automation."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "automation"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "CrowdStrike: Sr. Threat Emulation & Exposure Consultant (Remote, GBR)",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-threat-emulation-exposure-consultant-remote-gbr?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -337892,6 +340476,134 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_be9426ce8b97": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T12:19:13+00:00",
+    "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record. Pay: $5 per accepted hour of video Location: Fully remote, subject to regional availability Schedule: Flexible, with no daily recording limit Languages: English or Spanish Experience: No previous filming experience required About the project Mindrift connects people around the world with opportunities to help train AI. Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go. Choose from available activity categories, record at your own pace and submit your videos directly through the Mindrift app. What can you record? Cooking, baking and cleaning Home repairs and DIY projects Sewing, knitting and other crafts Gardening, drawing and photography Technology and computing Personal care Specialized and professional activities Each video should feature a different task or item. Available categories may change as recording targets are reached. What you need Fluent English or Spanish and the ability to describe your actions in full sentences. All accents are welcome. A smartphone that supports Full HD (1080p or higher) recording at 30 fps or higher. A hands-free phone mount: a head strap, cap mount, neck holder or chest mount designed for first-person recording and angled toward your hands. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4335757195",
+    "id": "opp_be9426ce8b97",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T12:19:13+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "video-content-creator",
+      "ai-data-annotator",
+      "freelance-video-creator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Record First-Person Videos of Everyday Tasks",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4335757195?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_be9a8e4003e2": {
@@ -367898,6 +370610,143 @@
     "title": "Real-Time Data Engineer",
     "updated_at": "2026-10-22T21:17:36+00:00",
     "url": "https://himalayas.app/companies/bright-vision-technologies/jobs/real-time-data-engineer-234991059?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
+  "opp_cf4850fe6b88": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 122.64,
+    "budget_min": 73.61,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "SullivanCotter",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-19T12:49:46+00:00",
+    "description": "JOB SUMMARY Provide end-to-end ownership of a market opportunity, from problem definition through go-to-market and ongoing management, packaging SullivanCotter consulting services with technology deliverables into client-ready solutions, to ensure each solution meets client needs and delivers measurable adoption, revenue, retention and client satisfaction. Work closely with the Transformation Office, Technology, Marketing, Finance and market-facing consulting teams. PRIMARY ACCOUNTABILITIES Own the end-to-end strategy, vision, roadmap and execution for solutions that integrate advisory services and technology, including the market problem definition, the solution experience design and the ongoing management of each solution Lead go-to-market within the consulting practices, including packaging, pricing, positioning and sales enablement, shaping go to market strategy using what clients and the market tell the team Own financial outcomes, including adoption, revenue, retention, customer satisfaction and solution cost structure Establish measurable objectives and performance indicators to evaluate solution success, monitor progress and guide continuous improvement Influence, as the voice of the customer, the scope and definition of the application or tool behind the solution Collaborate with market facing teams and clients to understand needs, inform priorities and support client conversations Partner with tech product management and transformation leaders to support iterative \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 552.08,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/sullivancotter/jobs/solution-director",
+    "id": "opp_cf4850fe6b88",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T12:49:47+00:00",
+    "profit_score": 70.0,
+    "risk_flags": [],
+    "score": 44.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.9,
+          "evidence": "Estimated net $552 on $552 (100% margin). $118 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $147 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 44.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 44.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "solutions-director",
+      "director-of-product",
+      "director-of-product-management",
+      "product-management-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Solution Director",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/sullivancotter/jobs/solution-director?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -398291,6 +401140,143 @@
           "from": "20%",
           "to": "26%",
           "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_e2413226e6b9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 120,
+    "budget_min": 80,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-21T14:30:07+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-29T21:20:56+00:00",
+    "description": "Role Type: Contractor with flexible hours Location: Remote Compensation: $80\u2013120/hr micro1 is engaging Obstetrics and Gynecology (OB/GYN) Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback, ensuring outputs reflect clinical accuracy, sound diagnostic reasoning, and current best practices across obstetrics, gynecology, and reproductive health. Scope of work Review AI-generated clinical cases, diagnoses, and treatment plans in obstetrics and gynecology and assess their clinical validity. Evaluate how AI systems interpret pregnancy-related conditions, gynecological disorders, reproductive health concerns, and associated differential diagnoses. Provide detailed feedback on diagnostic accuracy, treatment selection, medication safety, dosing, and alignment with current clinical guidelines. Identify gaps, inconsistencies, or unsafe recommendations in AI outputs, particularly in high-risk pregnancies and obstetric or gynecological emergencies. Suggest improvements that make AI-generated outputs more clinically accurate, safer for patients, and consistent with evidence-based practice. Document findings and recommendations in a clear, structured format for technical and non-technical audiences. Work asynchronously with project stakeholders and participate in occasional written or virtual discussions to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 600.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/obstetrics-and-gynecology-ob-gyn-physician",
+    "id": "opp_e2413226e6b9",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-21T13:00:07+00:00",
+    "profit_score": 70.5,
+    "risk_flags": [],
+    "score": 45.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.0,
+          "evidence": "Estimated net $600 on $600 (100% margin). $128 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $160 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 45.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 45.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "ocr",
+      "obstetrics-and-gynecology-physician",
+      "ob-gyn",
+      "obstetrics-and-gynecology",
+      "obstetrician",
+      "women's-health-physician",
+      "ob-gyn-medicine",
+      "gynecologist",
+      "obstetrics-and-gynaecology-specialist",
+      "gynecology-specialist",
+      "physician"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Obstetrics and Gynecology (OB/GYN) Physician",
+    "updated_at": "2026-12-21T14:30:07+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/obstetrics-and-gynecology-ob-gyn-physician?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
         }
       ],
       "probability_high": 37.0,
@@ -434282,6 +437268,139 @@
       "probability_low": 15.0
     }
   },
+  "opp_f62a844d9ad0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "CDW",
+    "competition_score": 45.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "A Senior Manager, Transformation will strengthen CDW\u00e2\u0080\u0099s ability to execute and sustain enterprise-wide transformation by driving cross-functional accountability, preserving institutional knowledge, and building industry-leading capabilities within the organization. This role will establish scalable governance, operational rigor, and change management practices that accelerate value realization and improve organizational agility. In addition to delivering measurable business impact, the position creates meaningful opportunities for learning, professional growth, and leadership development, helping CDW continuously evolve while advancing strategic priorities, AI first agenda and long-term company performance. What you will do: Lead enterprise transformation initiatives by translating strategic priorities into roadmaps and governance frameworks, while identifying opportunities to shape the next horizon of growth and operational impact Champion change management and serve as the transformation program\u00e2\u0080\u0099s focal point, driving adoption, alignment, and sustainable outcomes Partner with and influence senior leaders to align priorities, challenge assumptions, and enable organizational rigor for strategic transformations Drive change assessments including impact of initiatives across stakeholder groups and build tailored readiness by partnering closely with enablement teams Cultivate a culture of excitement, recognition, continuous coaching, and learning that accelerates capability \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139319",
+    "id": "opp_f62a844d9ad0",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-20T08:20:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 27.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 8.1,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 27.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 27.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Sr. Manager, Transformation",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_f62f1efcece4": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -434420,6 +437539,125 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_f6a0aee3199e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Red Hat",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Raleigh *Telecommuting role to be performed anywhere in the U.S. Be part of a team rotation that responds to network incidents and alerts. Help design new software features and solutions with peers. What You Will Do: Assist with the upgrading of infrastructure software and the deployment of new software, including building, deploying, and supporting software created. Write and execute tests for software and systems that the team develops, including unit tests and end-to-end tests. Make code fixes and adjust the software that is owned and operated by the team, generally in response to bugs, errors, and live incidents. What You Will Bring: Bachelor's degree (U.S. or foreign equivalent) in Computer Science, Software Engineering or related field and three (3) years of experience in the job offered or related role. Must have three (3) years of software engineering experience using object-oriented languages. Must have three (3) years of experience with: managing Linux-based systems in a public cloud; and enterprise systems monitoring. Must have one (1) year of experience with: delivering hosted cloud services; Kubernetes; and containers on Linux. #LI-DNI The salary range for this position is $ 115,770 - $185,070 /year. Actual offer will be based on your qualifications. Pay Transparency Red Hat determines compensation based on several factors including but not limited to job location, experience, applicable skills and training, external market value, and internal pay \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
+    "id": "opp_f6a0aee3199e",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Mon, 21 Dec 2026 12:07:41 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "kubernetes"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Red Hat: Site Reliability Engineer",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_f6aaa779dfe9": {
@@ -441166,6 +444404,125 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_f9f143693c43": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Ritual",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-21T14:30:08+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role We are looking for an experienced smart contract engineer to join our team to help build and maintain our open-source smart contract libraries and frameworks. Working closely with product, engineering, and research, you will play a critical role in architecting and implementing the core protocol, useful libraries and tooling, and adjacent prototypes. We are a lean and agile organization. The ideal candidate thrives in autonomous environments, has a mastery of smart-contract engineering, and enjoys building new products from scratch. Building and maintaining core smart contract frameworks and libraries Managing smart-contract release lifecycles; from architecting to audit to post-release Spearheading research into novel smart contract functionality beyond the EVM Collaborating with a cross-functional team of engineers, designers, researchers, product managers, and operations teammates to create \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261221T143001Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer",
+    "id": "opp_f9f143693c43",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sun, 22 Nov 2026 18:32:04 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "node"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Ritual: Smart Contract Engineer",
+    "updated_at": "2026-12-21T14:30:08+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (3-27%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "30%",
+          "to": "15%",
+          "why": "About 29 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 27.0,
+      "probability_low": 3.0
     }
   },
   "opp_fa0e08283636": {
