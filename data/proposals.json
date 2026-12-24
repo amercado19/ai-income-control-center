@@ -957,6 +957,40 @@
     "turnaround": "I can start within a week and commit consistent hours; happy to begin with a small scoped piece so you can see how I work before committing to more",
     "updated_at": "2026-12-17T12:33:48+00:00"
   },
+  "prop_7625fc165751": {
+    "ai_disclosure_included": true,
+    "approved_at": "",
+    "approved_by": "",
+    "body": "Re: Oddball: QA/Test Engineer\n\nYou said: \"We\u2019re looking for a QA / Test Engineer to join our CMS team, making sure a modern claims platform and its integrations give the same trusted results as the legacy systems\"\n\nHere is how I would approach it.\n\nI would build the integration with the failure cases handled first - retries, rate limits, and a clear alert when an upstream source is down rather than silent bad data. Credentials stay in environment secrets. Tests cover the parsing so a provider format change is caught.\n\nWhat you would get:\n  - The completed work product in the format you specified\n  - The script or process used, so you can re-run it yourself\n  - A short note on method and any data-quality issues found\n\nTimeline: 3-4 weeks, delivered in milestones so you see progress early.\n\nRelevant work I have actually built and run:\n- Two scheduled production pipelines ingesting multiple third-party data sources on a schedule.\n- A tiered cron scheduler with a phase gate that skips no-op slots to conserve Actions minutes.\n- Several third-party REST providers, each with credential-state degradation.\n\nThese are my own production systems, not client references, and I am happy to walk you through the code and the deployment.\n\nOne question before I start: What should happen when the upstream API rate-limits us mid-run - back off and resume, or fail the run loudly?\n\nFor transparency: I use AI tooling as part of my workflow, under my own review. Every deliverable is checked against your acceptance criteria before it reaches you. If you would prefer this work done without AI assistance, tell me and I will price it that way.\n\nAndres Mercado",
+    "claims_made": [
+      "automated python data pipelines",
+      "scheduled github actions",
+      "api integrations"
+    ],
+    "claims_verified": true,
+    "clarifying_question": "What should happen when the upstream API rate-limits us mid-run - back off and resume, or fail the run loudly?",
+    "created_at": "2026-12-24T13:26:24+00:00",
+    "deliverables": [
+      "The completed work product in the format you specified",
+      "The script or process used, so you can re-run it yourself",
+      "A short note on method and any data-quality issues found"
+    ],
+    "id": "prop_7625fc165751",
+    "is_demo": false,
+    "opportunity_id": "opp_e29227b5e263",
+    "problem_statement": "We\u2019re looking for a QA / Test Engineer to join our CMS team, making sure a modern claims platform and its integrations give the same trusted results as the legacy systems",
+    "proposed_solution": "I would build the integration with the failure cases handled first - retries, rate limits, and a clear alert when an upstream source is down rather than silent bad data. Credentials stay in environment secrets. Tests cover the parsing so a provider format change is caught.",
+    "quoted_price": 90000.0,
+    "relevant_experience": "Relevant work I have actually built and run:\n- Two scheduled production pipelines ingesting multiple third-party data sources on a schedule.\n- A tiered cron scheduler with a phase gate that skips no-op slots to conserve Actions minutes.\n- Several third-party REST providers, each with credential-state degradation.\n\nThese are my own production systems, not client references, and I am happy to walk you through the code and the deployment.",
+    "source": "weworkremotely",
+    "status": "AWAITING_APPROVAL",
+    "submit_cost_cash": 0.0,
+    "submit_cost_currency": "",
+    "submit_cost_units": 0,
+    "submitted_at": "",
+    "turnaround": "3-4 weeks, delivered in milestones so you see progress early",
+    "updated_at": "2026-12-24T13:26:24+00:00"
+  },
   "prop_765246696624": {
     "ai_disclosure_included": true,
     "approved_at": "",
