@@ -48783,6 +48783,145 @@
       "probability_low": 4.0
     }
   },
+  "opp_1aa0a196683c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 46.63,
+    "budget_min": 40.47,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "RMI",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:57:41+00:00",
+    "description": "Job Description: RMI is seeking a Senior Associate with technical expertise in cement and concrete standards and specifications to join our Cement & Embodied Carbon team and accelerate the adoption of lower-carbon construction materials. This is a specialized role at the intersection of cement and concrete technology, engineering practice, and market transformation. The Senior Associate will help modernize standards, specifications, testing and qualification practices to enable innovative materials to be specified, approved, procured, and used at scale without compromising safety, durability, or performance. The ideal candidate brings practical experience applying, interpreting, developing, or implementing cement and concrete standards and specifications, and is motivated to address the institutional and technical barriers that limit adoption of lower-carbon materials. They can engage credibly with technical experts and translate complex engineering questions into actionable industry and policy solutions. The role combines technical analysis, standards development and implementation, stakeholder engagement, and contributes to strategy development. The Senior Associate will independently lead discrete workstreams in collaboration with colleagues and external partners. While there is a preference for this person to be based in the state of Texas, it is not a requirement. Program Overview Construction materials are a major and growing source of global greenhouse gas emissions. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 303.52,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/rmi/jobs/senior-associate-cement-and-concrete-standards-and-specifications-industry-pr",
+    "id": "opp_1aa0a196683c",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T12:57:42+00:00",
+    "profit_score": 47.2,
+    "risk_flags": [],
+    "score": 64.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.7,
+          "evidence": "Estimated net $304 on $304 (100% margin). $65 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $81 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 64.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 64.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "senior-associate",
+      "materials-engineer",
+      "civil-engineer",
+      "construction-materials-specialist",
+      "technical-standards-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Associate, Cement and Concrete Standards and Specifications - Industry Pr",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/rmi/jobs/senior-associate-cement-and-concrete-standards-and-specifications-industry-pr?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_1ab5a6155fab": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -68898,6 +69037,129 @@
       "probability_low": 60.0
     }
   },
+  "opp_2753fdb15d1b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Prointegrate",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:54:08+00:00",
+    "description": "Job Description Client is engaging Autodesk Fusion Experts to contribute their advanced technical expertise to a customer\u2019s AI training project focused on manufacturing and digital fabrication. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. This unique project centers on evaluating manufacturing processes and workflows, particularly with respect to CAM, CNC, and Fusion 360 environments. Your insights will directly support the development of evaluation rubrics designed to enhance human productivity, not replace it. Teaching experience is highly preferred Scope of Work Provide expert feedback on manufacturing processes and techniques, emphasizing CAM, CNC, or Fusion 360 applications. Review, assess, and refine AI-generated content and recommendations relevant to manufacturing workflows. Develop and validate detailed rubrics for evaluating manufacturing process accuracy and efficiency. Preferred Qualifications Proven expertise in CAM, CNC machining, and digital manufacturing workflows. Advanced proficiency with Autodesk Fusion 360 and related manufacturing software platforms. Strong written and verbal communication skills with an emphasis on clarity and detail. Experience in developing or utilizing process evaluation rubrics is highly valued. Process: Apply to the \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/prointegrate/jobs/autodesk-fusion-cam-expert",
+    "id": "opp_2753fdb15d1b",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T12:54:10+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "fusion-360-specialist",
+      "cad-cam",
+      "cnc-machinist",
+      "manufacturing-engineer",
+      "manufacturing-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Autodesk Fusion CAM Expert",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/prointegrate/jobs/autodesk-fusion-cam-expert?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_2765bfd909d9": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -75633,6 +75895,139 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_2b63d45b40bc": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "watchTowr",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:48:07+00:00",
+    "description": "Hello, let us introduce ourselves! watchTowr is the Preemptive Exposure Management capability trusted by Fortune 500 companies and critical infrastructure providers. By combining proactive threat intelligence, real attacker telemetry, and automated red teaming, watchTowr continuously identifies and validates real exposure - so security teams can outrun real-world threats. When exploitation happens in hours, watchTowr delivers what no one else can: time to respond. We are a global team of operators, researchers, and engineers who have spent years thinking like attackers - and we are now building the technology to stop them. Our work is recognised across the industry, with original vulnerability research from watchTowr Labs and innovations like Instinct and Attacker Eye shaping the future of cybersecurity. Backed by $29M in funding, recognised by Gartner, and scaling fast across the globe, we are in a high-growth phase of our journey. We are a young, high-energy, and research-driven team, obsessed with building world-class technology - and we want exceptional people to join us. But what\u2019s the role? We are looking for a Technical Account Manager to help some of the world's most security-mature organisations get real, measurable value from the watchTowr Platform. You will sit at the heart of our Customer Success team, leading the technical relationship while our Customer Success Managers lead the overall one. One day you could be digging into a finding with an engineer, the next \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/watchtowr/jobs/technical-account-manager",
+    "id": "opp_2b63d45b40bc",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T12:48:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "aws",
+      "gcp",
+      "azure",
+      "technical-account-manager",
+      "solutions-engineer",
+      "security-consultant",
+      "customer-success-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Technical Account Manager",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/watchtowr/jobs/technical-account-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_2b66f801df09": {
@@ -97956,6 +98351,155 @@
     "title": "Senior Principal Consultant - HCM Change Management & Training",
     "updated_at": "2026-09-13T15:46:23+00:00",
     "url": "https://himalayas.app/companies/caci-international-inc/jobs/senior-principal-consultant-hcm-change-management-training",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
+  "opp_3607af756d2e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 47.86,
+    "budget_min": 39.88,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Revenova",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T13:03:14+00:00",
+    "description": "Senior QA Engineer Location: Remote (US) or Chicago, IL \u00b7 Reports to: Manager, QA and Documentation About Revenova At Revenova , we\u2019re on a mission to deliver superior, affordable technology to the logistics industry. Our cloud-based transportation management system, built on Salesforce and powered by our native AI, Artimus, helps freight brokers, 3PLs, carriers, and shippers replace outdated, manual processes with technology that grows with their business, so they can focus on what matters most: winning more freight and building relationships. Headquartered in Chicago with team members across the U.S., we combine decades of industry expertise with fresh thinking. Join a team guided by respect, integrity, collaboration, and adaptability, where your ideas help shape the future of logistics technology. The role As a Senior QA Engineer, you will test features of our transportation management system (TMS) from requirements review through defect resolution, working daily with developers, product managers, automation engineers, and an offshore testing partner. This is a hands-on manual testing role today. About 90% of the work starts as manual test design and execution, and about 10% goes to using AI to generate and audit test cases. As you show you\u2019re ready, the role grows into test automation. In this role you will Review requirements and raise gaps with Product and Development before testing. Find what a feature touches, and agree on scope with the team before writing. Write \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 398.8,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/revenova/jobs/senior-quality-assurance-engineer",
+    "id": "opp_3607af756d2e",
+    "is_demo": false,
+    "match_score": 38.2,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T13:03:14+00:00",
+    "profit_score": 48.8,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 42.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 9.0,
+          "evidence": "Estimated net $399 on $399 (100% margin). $84 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $133 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 14.1,
+          "evidence": "Matched 1 profile skills: automation. Covers 20% of the 5 skills this listing names (missing: api, playwright, rest, selenium)."
+        }
+      },
+      "final_score": 42.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 54.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "selenium",
+      "playwright",
+      "automation",
+      "quality-assurance-engineer",
+      "qa-engineer",
+      "software-test-engineer",
+      "api-testing-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Quality Assurance Engineer",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/revenova/jobs/senior-quality-assurance-engineer?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -128740,6 +129284,143 @@
       ],
       "probability_high": 65.0,
       "probability_low": 47.0
+    }
+  },
+  "opp_47cbad25ea04": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 93.8,
+    "budget_min": 56.25,
+    "budget_type": "HOURLY",
+    "category": "data_pipeline",
+    "client": "ManTech",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:49:27+00:00",
+    "description": "Elevate your career with MANTECH International Corporation! Join a dynamic team dedicated to national security through cutting-edge technology. Since 1968, MANTECH has led in delivering advanced solutions to government intelligence, the Department of Defense, and Federal Civilian sectors. Dive into innovation in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development. Your journey to impactful work and rapid growth starts now\u2014be extraordinary at MANTECH! MANTECH seeks a motivated, career and customer-oriented Senior Data Platform Engineer to join our team. This is a remote position. The Senior Data Platform Engineer will leverage their strong technical background and data engineering expertise to support customer mission objectives, including developing and deploying extract/transform/load (ETL) data pipelines, automating platform operations, and maintaining database schemas and technical documentation. Responsibilities include but are not limited to: Eliciting and documenting pipeline requirements, analyzing source and target data for potential ETL challenges, and designing source-to-target mappings and required transformations Developing, testing, and deploying extract/transform/load (ETL) data pipelines using Informatica PowerCenter or Informatica Developer based on pipeline objectives Creating and executing comprehensive pipeline test plans, documenting test results, and preparing deployment packages to support production releases Developing \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.5,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 562.5,
+    "estimated_non_ai_effort": 2.5,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mantech/jobs/senior-data-platform-engineer",
+    "id": "opp_47cbad25ea04",
+    "is_demo": false,
+    "match_score": 80.8,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T12:49:28+00:00",
+    "profit_score": 70.0,
+    "risk_flags": [],
+    "score": 77.0,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (7.5h AI / 2.5h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.9,
+          "evidence": "Estimated net $562 on $562 (100% margin). $128 per effective hour vs $85 target (4.4 effective h = 2.5h human + 7.5h AI discounted). Leverage: $225 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 29.8,
+          "evidence": "Matched 5 profile skills: automation, data pipeline, etl, python, sql. Covers 50% of the 8 skills this listing names (missing: analytics, api, aws, azure)."
+        }
+      },
+      "final_score": 77.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 77.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "etl",
+      "api",
+      "aws",
+      "azure",
+      "automation",
+      "analytics",
+      "data-platform-engineer",
+      "data-engineer",
+      "etl-engineer",
+      "cloud-data-engineer"
+    ],
+    "source": "himalayas",
+    "status": "PROPOSAL_DRAFTED",
+    "title": "Senior Data Platform Engineer",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/mantech/jobs/senior-data-platform-engineer?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "41%",
+          "to": "31%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
     }
   },
   "opp_480ad7239031": {
@@ -200157,6 +200838,128 @@
       "probability_low": 26.0
     }
   },
+  "opp_6cb7bcb54da0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "NVIDIA",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIA\u00e2\u0080\u0099s CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt! As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide. What you\u00e2\u0080\u0099ll be doing: Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels. Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements. Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability. Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations. Advance ecosystem adoption through upstream \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139507",
+    "id": "opp_6cb7bcb54da0",
+    "is_demo": false,
+    "match_score": 82.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-24T06:20:22+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 57.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 19.9,
+          "evidence": "Matched 3 profile skills: dashboard, excel, python. Covers 100% of the 3 skills this listing names."
+        }
+      },
+      "final_score": 57.4,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 57.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "excel",
+      "dashboard",
+      "product"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "CUDA Python Technical Product Manager",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_6cb9a9f65cbd": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -202933,6 +203736,137 @@
       ],
       "probability_high": 40.0,
       "probability_low": 20.0
+    }
+  },
+  "opp_6e0ce5a64cb1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-06T18:20:26+00:00",
+    "description": "Role Title: Inpatient Coder (ICD-10 / CCS / CIC) Role Type: Contractor Location: Remote micro1 is engaging Inpatient Coders (ICD-10 / CCS / CIC certified) to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. Scope of Work Annotate and review inpatient medical records, including admission notes, progress notes, operative reports, consults, lab and imaging results, and discharge summaries, ensuring precise ICD-10-CM and ICD-10-PCS code assignment based on documentation. Identify principal and secondary diagnoses, sequence codes according to guidelines, assign Present on Admission (POA) indicators, and validate MS-DRG assignment, including the identification of CCs and MCCs, to verify and enrich data sets. Apply inpatient-specific coding conventions, such as UHDDS definitions, ICD-10-CM/PCS Official Guidelines for Coding and Reporting, and AHA Coding Clinic guidance, while identifying hospital-acquired conditions (HACs) and patient safety indicators. Collaborate with project stakeholders using both written and verbal communication to clarify requirements, resolve documentation ambiguities, and ensure data integrity. Deliver high-quality feedback on coding guidelines and complex cases to support \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/inpatient-coder-ccs-cic",
+    "id": "opp_6e0ce5a64cb1",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T13:00:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: reporting."
+        }
+      },
+      "final_score": 52.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "inpatient-coder",
+      "inpatient-clinical-coder",
+      "inpatient-medical-coder",
+      "inpatient-coding-specialist",
+      "hospital-inpatient-coder",
+      "facility-inpatient-coder"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Inpatient Coder (CCS / CIC)",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/inpatient-coder-ccs-cic?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_6e1915a43469": {
@@ -286107,6 +287041,138 @@
       "probability_low": 15.0
     }
   },
+  "opp_99aac88272db": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Crowdstrike",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:51:44+00:00",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u2019t changed \u2014 we\u2019re here to stop breaches, and we\u2019ve redefined modern security with the world\u2019s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u2019re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike\u2019s Strategic Advisory Services team assists our customers with a wide array of proactive engagements to help enhance security programs, educate employees, and develop tailored cyber \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/crowdstrike/jobs/strategic-advisory-services-senior-consultant-remote-sgp",
+    "id": "opp_99aac88272db",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T12:51:45+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 38.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 38.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 38.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "security-consultant",
+      "cybersecurity-consultant",
+      "it-security-consultant",
+      "risk-management-consultant",
+      "advisory-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Strategic Advisory Services Senior Consultant (Remote, SGP)",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/crowdstrike/jobs/strategic-advisory-services-senior-consultant-remote-sgp?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_99b3e1401107": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -312357,6 +313423,134 @@
         }
       ],
       "probability_high": 24.0,
+      "probability_low": 0.0
+    }
+  },
+  "opp_a73e069c453d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Maven Clinic",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) CNBC Disruptor 50 List \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-associate-network-operations",
+    "id": "opp_a73e069c453d",
+    "is_demo": false,
+    "match_score": 46.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Fri, 27 Nov 2026 06:01:41 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 54.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 17.5,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: api, google sheets)."
+        }
+      },
+      "final_score": 54.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 54.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "google sheets",
+      "api"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Maven Clinic: Senior Associate, Network Operations",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-associate-network-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-18%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 28 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 18.0,
       "probability_low": 0.0
     }
   },
@@ -340867,6 +342061,148 @@
       "probability_low": 26.0
     }
   },
+  "opp_b67c80408843": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 80,
+    "budget_min": 40,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-15T04:20:34+00:00",
+    "description": "Role Title: Primary Care Physician Role Type: Contractor with flexible hours Location: Remote (US) micro1 is engaging Primary Care Physicians to take part in a project for a healthcare technology customer. You'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated data about general and family medicine and give expert feedback, making sure outputs reflect clinical accuracy, sound diagnostic reasoning and current best practices across outpatient, preventive and triage care. Scope of Work Review AI-generated patient cases, assessments and treatment plans across common primary care presentations and assess their clinical validity. Evaluate the AI's history-taking, triage decisions and differential diagnoses for undifferentiated complaints, both acute and chronic. Give detailed feedback on diagnostic workup, medication choice, dosing, preventive screening and alignment with current guidelines (e.g., USPSTF, ADA, ACC/AHA). Review AI-generated clinical documentation such as SOAP notes, visit summaries and chart reviews for accuracy, completeness and coding-relevant detail. Find gaps, inconsistencies or unsafe recommendations in AI outputs, and flag when a case calls for urgent escalation, specialist referral or an ED visit. Suggest improvements that make outputs more clinically accurate, safer for patients and closer to guidelines. Document findings in a clear, structured format, and work asynchronously with project stakeholders, with \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 300.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/primary-care-physician",
+    "id": "opp_b67c80408843",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T13:00:07+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 25.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $300 on $300 (100% margin). $64 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $80 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 25.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 37.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "primary-care-physician",
+      "primary-care-provider",
+      "primary-care",
+      "primary-care-specialist",
+      "family-medicine-physician",
+      "general-practitioner",
+      "physician",
+      "telemedicine-physician"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Primary Care Physician",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/primary-care-physician?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_b67f888b31cc": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -346115,6 +347451,128 @@
       "probability_low": 15.0
     }
   },
+  "opp_b94393ad66e1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Reddit",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . Who We Are: The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure that powers recommendations, content discovery, user and content quantification, while directly impacting other teams such as Growth, Ads, Feeds, and Core Machine Learning teams. This centralized role hires across several high-impact teams: ML Data Platform ML Indexing Platform Candidates are considered across these teams and matched based on experience, interests, and team needs. What You\u2019ll Do: As an ML Infrastructure Engineer, you will help build and scale the infrastructure that powers machine learning at Reddit. Design, build, and maintain reliable, scalable platform features and components for machine learning products. ML Data Platform: Develop training data, prediction logging, signal governance, and batch and streaming data capabilities. ML Indexing: Build data ingestion, indexing, and low-latency retrieval systems for ML applications. Collaborate with ML engineers and product \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+    "id": "opp_b94393ad66e1",
+    "is_demo": false,
+    "match_score": 41.2,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Fri, 25 Dec 2026 10:40:21 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 45.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.0,
+          "evidence": "Matched 1 profile skills: python. Covers 25% of the 4 skills this listing names (missing: kubernetes, machine learning, rest)."
+        }
+      },
+      "final_score": 45.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 45.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "rest",
+      "kubernetes",
+      "machine learning"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Reddit: Machine Learning Platform Engineer",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_b97fb6b33cb8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -350306,6 +351764,141 @@
           "from": "20%",
           "to": "26%",
           "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_bb739081a9c7": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 70,
+    "budget_min": 50,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-13T05:20:52+00:00",
+    "description": "Role Title: CDI Specialist Role Type: Contractor with flexible hours Location: Remote (US) micro1 is engaging CDI Specialists to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your CDI expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your domain knowledge is what matters. Scope of Work Review and annotate inpatient documentation (H&Ps, progress notes, consult notes, lab results, and discharge summaries) to identify incomplete, vague, or conflicting physician documentation. Write and evaluate compliant, non-leading physician queries in line with ACDIS/AHIMA guidelines. Assess AI-generated documentation reviews, queries, and coding suggestions for clinical accuracy, specificity, and impact on ICD-10-CM codes and MS-DRG/CC/MCC assignment. Apply clinical validation judgment to determine whether documented diagnoses are supported by clinical indicators in the record. Collaborate with project stakeholders via written and verbal communication to clarify requirements and resolve ambiguities. Provide high-quality feedback on guidelines and edge cases to improve project workflows and model understanding. Preferred Qualifications Based in the United States, with an active RN license or an equivalent clinical background (e.g., a foreign-trained physician). Active CCDS (ACDIS) or CDIP (AHIMA) \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 375.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/cdi-specialist",
+    "id": "opp_bb739081a9c7",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T13:00:06+00:00",
+    "profit_score": 48.3,
+    "risk_flags": [],
+    "score": 40.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.9,
+          "evidence": "Estimated net $375 on $375 (100% margin). $80 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $100 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 40.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 40.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "cdi-coder",
+      "inpatient-cdi-specialist",
+      "cdi-specialist",
+      "cdi-consultant",
+      "cdi-manager",
+      "cdi-education-specialist",
+      "cdi-nurse-specialist",
+      "rn-cdi-specialist",
+      "cdi-services",
+      "healthcare-cdi-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "CDI Specialist",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/cdi-specialist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
         }
       ],
       "probability_high": 37.0,
@@ -358724,6 +360317,132 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_c0925027f1a9": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "CrowdStrike",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u2019t changed \u2014 we\u2019re here to stop breaches, and we\u2019ve redefined modern security with the world\u2019s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u2019re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: The Next-Gen SIEM Associate Resident Consultant is an embedded technical advisor who partners closely with strategic customers to maximize the value of their CrowdStrike \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote",
+    "id": "opp_c0925027f1a9",
+    "is_demo": false,
+    "match_score": 88.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Fri, 25 Dec 2026 11:00:22 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 21.5,
+          "evidence": "Matched 5 profile skills: automation, dashboard, excel, python, sql. Covers 62% of the 8 skills this listing names (missing: aws, azure, gcp)."
+        }
+      },
+      "final_score": 56.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "excel",
+      "aws",
+      "gcp",
+      "azure",
+      "automation",
+      "dashboard"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "CrowdStrike: CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_c0c241f28257": {
@@ -373406,6 +375125,147 @@
     "title": "Systems Software Engineer - US Remote",
     "updated_at": "2026-11-06T05:34:13+00:00",
     "url": "https://himalayas.app/companies/motorola-solutions/jobs/systems-software-engineer-us-remote?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_c7d96f98bc62": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 100,
+    "budget_min": 70,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-16T20:20:26+00:00",
+    "description": "Role Title: Outpatient Primary Care Physician Role Type: Contractor with flexible hours Location: Remote (US) micro1 is engaging Outpatient Primary Care Physician to take part in a project for a healthcare technology customer. You'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated data about general and family medicine and give expert feedback, making sure outputs reflect clinical accuracy, sound diagnostic reasoning and current best practices across outpatient, preventive and triage care. Scope of Work Review AI-generated patient cases, assessments and treatment plans across common primary care presentations and assess their clinical validity. Evaluate the AI's history-taking, triage decisions and differential diagnoses for undifferentiated complaints, both acute and chronic. Give detailed feedback on diagnostic workup, medication choice, dosing, preventive screening and alignment with current guidelines (e.g., USPSTF, ADA, ACC/AHA). Review AI-generated clinical documentation such as SOAP notes, visit summaries and chart reviews for accuracy, completeness and coding-relevant detail. Find gaps, inconsistencies or unsafe recommendations in AI outputs, and flag when a case calls for urgent escalation, specialist referral or an ED visit. Suggest improvements that make outputs more clinically accurate, safer for patients and closer to guidelines. Document findings in a clear, structured format, and work asynchronously with project \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 525.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/outpatient-primary-care-physician",
+    "id": "opp_c7d96f98bc62",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T13:00:07+00:00",
+    "profit_score": 69.5,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 29.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.8,
+          "evidence": "Estimated net $525 on $525 (100% margin). $112 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $140 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.8,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 41.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "physician",
+      "telemedicine-physician",
+      "outpatient-physician",
+      "primary-care-physician",
+      "primary-care-provider",
+      "home-based-primary-care-physician",
+      "primary-care-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Outpatient Primary Care Physician",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/outpatient-primary-care-physician?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -409074,6 +410934,132 @@
       "probability_low": 15.0
     }
   },
+  "opp_dd94f4294584": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Stripe",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team GBS's primary goal is to ensure operational excellence across deal cycles, increase revenue through the development of transformative commercial constructs, and drive closure of Stripe's deal portfolio. The team's reach is widespread across Stripe, not exclusive to one sales segment or geographical region; GBS drives change across go-to-market, positively impacting Stripe users and cross-functional teams. GBS's priorities are set through the direction of Stripe leadership and executive vision, partnership with sales and cross-functional organizations, as well as user feedback and market insights. What you\u2019ll do Stripe's Global Business Services (GBS) team is looking for a Deal Strategist to focus on the closure of custom and standard commercial deals. You will be responsible for deal lifecycle management and supporting cross-organizational alignment. This role requires a background in driving custom deals to closure, a \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/stripe-deal-strategist",
+    "id": "opp_dd94f4294584",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Fri, 27 Nov 2026 06:01:29 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 1 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Stripe: Deal Strategist",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-deal-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-18%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "45%",
+          "to": "35%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 28 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 18.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_dda4d67e43af": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -434486,6 +436472,138 @@
       "probability_low": 15.0
     }
   },
+  "opp_eb56a1f4da44": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Lucid Group",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-23T12:58:15+00:00",
+    "description": "ABOUT LUCID GROUP We are a global healthcare communications agency with deep therapeutic expertise that traverses the asset lifecycle, delivering transformative outcomes for healthcare brands for over 20 years. Our more than 500 highly trained professionals work with speed and agility to craft and execute breakthrough strategies that maximize performance and unlock a brand's full potential. This position is aligned to one of our three capabilities: Commercial Communications : Accelerating a brand's trajectory with data-driven strategies and creativity that moves markets. Our other capabilities include: Scientific and Medical Communications: Translating scientific insight into impactful strategies and compelling narratives that inspire change. Consulting: Specialised life-sciences consulting - empowering clients to optimise operating models, maximize asset potential and drive sustainable transformation. Job Summary We're looking for a Media Supervisor with a strong background in pharmaceutical advertising who enjoys getting to know an audience, understanding what influences their decisions and figuring out where and how to reach them. You'll support the planning and execution of integrated media campaigns across both HCP and consumer audiences. Working closely with media and account leadership, you'll help translate brand strategy and audience insights into thoughtful channel recommendations, investment decisions and measurable campaign objectives. You'll have day-to-day \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/lucid-group/jobs/media-supervisor",
+    "id": "opp_eb56a1f4da44",
+    "is_demo": false,
+    "match_score": 46.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T12:58:16+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 46.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: analytics, api)."
+        }
+      },
+      "final_score": 46.3,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 46.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "analytics",
+      "media-supervisor",
+      "media-planner",
+      "media-buyer",
+      "digital-media-strategist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Media Supervisor",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/lucid-group/jobs/media-supervisor?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_eb59b23df539": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -445398,6 +447516,147 @@
       "probability_low": 15.0
     }
   },
+  "opp_f0ad5af9f06c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 100,
+    "budget_min": 70,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "micro1",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-25T13:14:51+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-16T15:20:32+00:00",
+    "description": "Role Title: Family Medicine Physician Role Type: Contractor with flexible hours Location: Remote, United States micro1 is engaging with Family Medicine Physicians to take part in a project for a healthcare technology customer. You'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated data related to family medicine and provide expert feedback, ensuring outputs reflect clinical accuracy, sound diagnostic reasoning, and current best practices across outpatient, preventive, and primary care. Scope of Work Review AI-generated patient cases, assessments and treatment plans across common primary care presentations and assess their clinical validity. Evaluate the AI's history-taking, triage decisions, and differential diagnoses for undifferentiated complaints, both acute and chronic. Provide detailed feedback on diagnostic workups, medication selection, dosing, preventive screening, and alignment with current clinical guidelines (e.g., USPSTF, ADA, ACC/AHA). Review AI-generated clinical documentation, including SOAP notes, visit summaries, and chart reviews, for accuracy, completeness, and coding-relevant detail. Identify gaps, inconsistencies, or potentially unsafe recommendations in AI outputs, and flag cases requiring urgent escalation, specialist referral, or an ED visit. Suggest improvements that make AI outputs more clinically accurate, safer for patients, and consistent with established clinical guidelines. Document findings in a \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 525.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician-1721960325",
+    "id": "opp_f0ad5af9f06c",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-25T13:00:07+00:00",
+    "profit_score": 69.5,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 29.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.8,
+          "evidence": "Estimated net $525 on $525 (100% margin). $112 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $140 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 29.8,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 41.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "rest",
+      "family-medicine-physician",
+      "family-medicine-provider",
+      "family-medicine",
+      "primary-care-physician",
+      "telemedicine-family-medicine-physician",
+      "physician",
+      "telemedicine-physician"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Family Medicine Physician",
+    "updated_at": "2026-12-25T13:14:51+00:00",
+    "url": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician-1721960325?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_f0af8081b510": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -450517,6 +452776,135 @@
     "title": "Senior Sales Account Executive",
     "updated_at": "2026-12-04T07:35:16+00:00",
     "url": "https://himalayas.app/companies/inevent/jobs/senior-sales-account-executive?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_f37a4acc8fff": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Reddit",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-25T13:14:52+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . Who We Are: The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure that powers recommendations, content discovery, user and content quantification, while directly impacting other teams such as Growth, Ads, Feeds, and Core Machine Learning teams. This centralized role hires across several high-impact teams: ML Data Platform ML Indexing Platform Candidates are considered across these teams and matched based on experience, interests, and team needs. What You\u2019ll Do: As a Senior ML Infrastructure Engineer, you will lead development of a platform for large scale ML models at Reddit. Build reliable, scalable platform systems for machine learning products. ML Data Platform: Develop feature engineering, training data, prediction logging, signal governance, and batch and streaming data capabilities. ML Indexing: Build data ingestion, indexing, and low-latency SOTA retrieval systems for ML applications. Partner with ML engineers and product teams to understand \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261225T131450Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+    "id": "opp_f37a4acc8fff",
+    "is_demo": false,
+    "match_score": 41.2,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Fri, 25 Dec 2026 10:20:21 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 45.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.0,
+          "evidence": "Matched 1 profile skills: python. Covers 25% of the 4 skills this listing names (missing: kubernetes, machine learning, rest)."
+        }
+      },
+      "final_score": 45.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 45.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "rest",
+      "kubernetes",
+      "machine learning"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Reddit: Senior Machine Learning Platform Engineer",
+    "updated_at": "2026-12-25T13:14:52+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
