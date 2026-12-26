@@ -10585,6 +10585,130 @@
       "probability_low": 21.0
     }
   },
+  "opp_058a4c9bba02": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Digital Career Institute",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "EUR",
+    "deadline": "2027-02-24T20:57:06+00:00",
+    "description": "join the digital career institute & social impact school Das DCI und die Impact School geh\u00f6ren zusammen. Als gemeinsamer Player sind wir am Bildungsmarkt aktiv, um tausenden von Menschen in einen beruflichen Neustart zu verhelfen. Die Impact School ist ein innovativer Bildungstr\u00e4ger mit einer klaren Mission: Wir er\u00f6ffnen Menschen neue berufliche Perspektiven \u2013 besonders dort, wo klassische Bildungswege nicht greifen. Unser Fokus liegt auf Qualifizierung, Durchl\u00e4ssigkeit und echter Teilhabe am Arbeitsmarkt. Wir entwickeln praxisnahe Weiterbildungsangebote, begleiten Menschen individuell und arbeiten eng mit Wirtschaft, Politik und Arbeitsmarktakteuren zusammen. Was uns antreibt? Der feste Glaube daran, dass Bildung Leben ver\u00e4ndern kann \u2013 wenn sie zug\u00e4nglich, hochwertig und menschlich ist. Bei der Impact School arbeitest du nicht nur in einem Job, sondern an einer Mission mit gesellschaftlicher Wirkung. Wir feiern Erfolge gemeinsam, lernen voneinander und gestalten Bildung neu. Hast du Lust, mit uns echten Impact zu schaffen? deine aufgaben Durchf\u00fchrung von Online-Unterricht in Lern- und Entwicklungshilfe Vermittlung praxisnaher Inhalte f\u00fcr den Einsatz in Kita, Schule und p\u00e4dagogischen Einrichtungen Gestaltung von abwechslungsreichen, interaktiven digitalen Lernformaten, auch \u00fcber l\u00e4ngere Unterrichtsphasen hinweg Unterst\u00fctzung der Teilnehmenden bei ihrer fachlichen und pers\u00f6nlichen Entwicklung Einbringung eigener Praxiserfahrungen aus dem p\u00e4dagogischen Alltag deine skills \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/digital-career-institute/jobs/sis-dozent-m-w-d-im-bereich-kita-und-schule-voll-remote",
+    "id": "opp_058a4c9bba02",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-26T20:57:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "dozent",
+      "docente-online",
+      "lehrkraft",
+      "weiterbildung-dozent",
+      "early-childhood-education-instructor",
+      "education-instructor"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "SIS: Dozent (m/w/d) im Bereich Kita und Schule - voll remote",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/digital-career-institute/jobs/sis-dozent-m-w-d-im-bereich-kita-und-schule-voll-remote?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_059202de4f85": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -73455,6 +73579,138 @@
       "probability_low": 15.0
     }
   },
+  "opp_293183b560ce": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 65,
+    "budget_min": 38,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Wintermeyer Ventures",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:56:10+00:00",
+    "description": "About the Role Help evaluate and improve AI coding agents by turning real engineering problems into realistic tasks and reviewing agent-generated code. Your technical judgment and clear written reasoning will help identify bugs, edge cases, and other weaknesses. What You'll Do Turn problems from your engineering work into well-scoped tasks with clear briefs and necessary files. Review AI-generated solutions as you would a teammate's pull request, identifying failures and edge cases. Compare solutions to the same task and explain which performs better and why. Write tests and grading rubrics that define what a correct solution looks like. Document specific mistakes in agent output with concrete evidence. Review and refine tasks created by other engineers. What We're Looking For At least one year of professional, full-time software engineering experience shipping and maintaining production software on a team, with recent or current hands-on individual contributor work. Proficiency in a mainstream language such as Python, TypeScript, Java, or Go, and its tooling. Comfort using the terminal, Git, tests, and debuggers, and navigating unfamiliar codebases. Full professional written English, at C1 level or higher, with the ability to explain technical failures clearly. Experience turning engineering problems into clear tasks, reviewing code, writing tests and grading rubrics, and documenting mistakes with evidence. Hands-on AI coding-agent experience for some candidate profiles. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 285.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer",
+    "id": "opp_293183b560ce",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:56:11+00:00",
+    "profit_score": 46.7,
+    "risk_flags": [],
+    "score": 56.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.6,
+          "evidence": "Estimated net $285 on $285 (100% margin). $61 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $76 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: python. Covers 33% of the 3 skills this listing names (missing: docker, typescript)."
+        }
+      },
+      "final_score": 56.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 56.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "docker",
+      "typescript",
+      "software-engineer",
+      "ai-coding-agent-trainer",
+      "code-reviewer",
+      "software-test-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Coding Expert, AI Trainer",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_293a9a92919b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -94068,6 +94324,135 @@
     "title": "Professional Domain Explainers (Paid Data Task, Remote, Contract)",
     "updated_at": "2026-10-28T12:18:21+00:00",
     "url": "https://himalayas.app/companies/kled-ai/jobs/professional-domain-explainers-paid-data-task-remote-contract-3865996382?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_3324cc4a0235": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T21:03:05+00:00",
+    "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record. Pay: $5 per accepted hour of video Location: Fully remote, subject to regional availability Schedule: Flexible, with no daily recording limit Languages: English or Spanish Experience: No previous filming experience required About the project Mindrift connects people around the world with opportunities to help train AI. Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go. Choose from available activity categories, record at your own pace and submit your videos directly through the Mindrift app. What can you record? Cooking, baking and cleaning Home repairs and DIY projects Sewing, knitting and other crafts Gardening, drawing and photography Technology and computing Personal care Specialized and professional activities Each video should feature a different task or item. Available categories may change as recording targets are reached. What you need Fluent English or Spanish and the ability to describe your actions in full sentences. All accents are welcome. A smartphone that supports Full HD (1080p or higher) recording at 30 fps or higher. A hands-free phone mount: a head strap, cap mount, neck holder or chest mount designed for first-person recording and angled toward your hands. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3615872894",
+    "id": "opp_3324cc4a0235",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T21:03:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "ugc-creator",
+      "video-content-creator",
+      "social-media-content-creator",
+      "freelance-video-producer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Record POV Videos with Your Phone",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3615872894?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -123070,6 +123455,144 @@
       ],
       "probability_high": 32.0,
       "probability_low": 8.0
+    }
+  },
+  "opp_439d1c9edc1c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 88.94,
+    "budget_min": 72.12,
+    "budget_type": "HOURLY",
+    "category": "web_research",
+    "client": "American Institutes for Research",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:49:27+00:00",
+    "description": "Join AIR as a Principal Economist and use your experience and expertise to help us deliver on our mission: to generate and use rigorous evidence that contributes to a better, more equitable world for all. As a senior thought leader, the Principal Economist will drive high-impact research agendas, cultivate strategic partnerships, and influence policy through rigorous economic analysis. This position will serve as a trusted advisor to clients and stakeholders, guiding AIR\u2019s contributions to equitable and data-driven decision-making across sectors. This position has the flexibility to work remotely within the United States (U.S.) or from one of AIR\u2019s U.S. office locations. This does not include U.S. territories. About AIR: Founded in 1946 and headquartered in Arlington, Virginia, the American Institutes for Research (AIR) is a nonpartisan, not-for-profit organization that conducts behavioral and social science research and delivers technical assistance to address some of the most pressing challenges in the United States and globally. We generate evidence and apply data-driven solutions that expand opportunities and improve lives for all. Responsibilities: Lead business development activities for CMS and CMMI, including capture planning, client engagement, opportunity shaping, proposal development, and strategic growth initiatives. Serve as Project Director or senior evaluation leader for complex evaluations of Medicare payment and service delivery models, overseeing all \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.6,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.8,
+    "estimated_net_revenue": 346.18,
+    "estimated_non_ai_effort": 1.2,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/american-institutes-for-research/jobs/principal-economist-healthcare-systems-value-policy",
+    "id": "opp_439d1c9edc1c",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:49:27+00:00",
+    "profit_score": 65.7,
+    "risk_flags": [],
+    "score": 45.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (3.6h AI / 1.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.1,
+          "evidence": "Estimated net $346 on $346 (100% margin). $165 per effective hour vs $85 target (2.1 effective h = 1.2h human + 3.6h AI discounted). Leverage: $288 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 45.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 45.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "economist",
+      "health-economist",
+      "health-services-researcher",
+      "economic-researcher",
+      "evaluation-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Principal Economist, Healthcare Systems, Value, & Policy",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/american-institutes-for-research/jobs/principal-economist-healthcare-systems-value-policy?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_439ef4697d1e": {
@@ -174612,6 +175135,149 @@
       "probability_low": 34.0
     }
   },
+  "opp_5e6dbc7e8014": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 60.1,
+    "budget_min": 52.88,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Aretum",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:51:57+00:00",
+    "description": "Public Trust Eligibility Required This is a contingent position, meaning employment is dependent upon the successful award of the associated contract to Aretum and completion of any required background investigation or security clearance verification. About Aretum Aretum is a mission-driven organization committed to delivering innovative, technology-enabled solutions to our customers across defense, civilian, and homeland security sectors. Our teams work at the intersection of strategy, technology, and transformation, helping agencies solve their most critical challenges. We believe in investing in our people and creating a culture where collaboration, inclusion, and professional growth are at the forefront. Job Summary Aretum is seeking Senior Software QA Testers to develop and execute automated and manual testing solutions for web, mobile, and integrated applications supporting our client. Due to the nature of our work as a federal consulting organization, employees may be expected to handle Controlled Unclassified Information (CUI) and must adhere to applicable safeguarding and compliance requirements. Responsibilities Design, develop, and execute automated and manual test cases Perform functional, regression, integration, accessibility, and performance testing Develop automated testing scripts and maintain regression test suites Identify, document, and troubleshoot software defects Collaborate with Agile development teams and mentor junior testers Requirements Bachelor\u2019s \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 528.8,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/aretum/jobs/senior-software-qa-tester-contingent",
+    "id": "opp_5e6dbc7e8014",
+    "is_demo": false,
+    "match_score": 64.3,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:51:57+00:00",
+    "profit_score": 69.5,
+    "risk_flags": [],
+    "score": 70.4,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 11 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.8,
+          "evidence": "Estimated net $529 on $529 (100% margin). $111 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $176 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.7,
+          "evidence": "Matched 3 profile skills: automation, excel, python. Covers 43% of the 7 skills this listing names (missing: api, aws, playwright, rest)."
+        }
+      },
+      "final_score": 70.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 70.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "excel",
+      "api",
+      "rest",
+      "playwright",
+      "aws",
+      "automation",
+      "software-qa-tester",
+      "qa-engineer",
+      "test-engineer",
+      "software-quality-engineer"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Senior Software QA Tester - Contingent",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/aretum/jobs/senior-software-qa-tester-contingent?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_5e700846d86f": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -204555,6 +205221,135 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_6d222122b3f5": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Celonis",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-26T21:29:37+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote, US, Virginia Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Senior Value Engineer The Team: Value Engineering is responsible for our largest Fortune 500 customers and owns their transformation journey by working on the very frontier of what\u2019s possible with data and AI on the Celons Platform. Partnering closely with the Sales team, Value Engineering is responsible for ensuring that the Celonis Platform is deployed to tackle the most strategic business challenges, fits into the right place in our customers\u2019 technology stack and most importantly generates strong ROI through deep and broad deployments. The Role: As a Senior Value Engineer, you will spearhead AI and data-driven business transformation within the public sector by contributing to your customer\u2019s end-to-end \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector",
+    "id": "opp_6d222122b3f5",
+    "is_demo": false,
+    "match_score": 41.2,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sat, 28 Nov 2026 06:01:15 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 10.0,
+          "evidence": "Matched 1 profile skills: automation. Covers 25% of the 4 skills this listing names (missing: analytics, api, rest)."
+        }
+      },
+      "final_score": 48.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "automation",
+      "analytics"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Celonis: Senior Value Engineer - Public Sector",
+    "updated_at": "2026-12-26T21:29:37+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-18%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 29 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 18.0,
+      "probability_low": 0.0
     }
   },
   "opp_6d37e706f1c3": {
@@ -260447,6 +261242,135 @@
       "probability_low": 15.0
     }
   },
+  "opp_8a7c65923916": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:58:29+00:00",
+    "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record. Pay: $5 per accepted hour of video Location: Fully remote, subject to regional availability Schedule: Flexible, with no daily recording limit Languages: English or Spanish Experience: No previous filming experience required About the project Mindrift connects people around the world with opportunities to help train AI. Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go. Choose from available activity categories, record at your own pace and submit your videos directly through the Mindrift app. What can you record? Cooking, baking and cleaning Home repairs and DIY projects Sewing, knitting and other crafts Gardening, drawing and photography Technology and computing Personal care Specialized and professional activities Each video should feature a different task or item. Available categories may change as recording targets are reached. What you need Fluent English or Spanish and the ability to describe your actions in full sentences. All accents are welcome. A smartphone that supports Full HD (1080p or higher) recording at 30 fps or higher. A hands-free phone mount: a head strap, cap mount, neck holder or chest mount designed for first-person recording and angled toward your hands. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-8885891960",
+    "id": "opp_8a7c65923916",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:58:30+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "video-content-creator",
+      "microtask-contributor",
+      "data-collector",
+      "ai-data-annotator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Record First-Person Videos of Everyday Tasks",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-8885891960?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_8aa899777827": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -272036,6 +272960,129 @@
           "from": "30%",
           "to": "36%",
           "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
+  "opp_900155ed291d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Syneos Health",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-26T21:29:37+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "CDA II Syneos Health\u00c2\u00ae is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. \u00c2 Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. \u00c2 Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you\u00e2\u0080\u0099ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver \u00e2\u0080\u0093 for one another, our customers, and, most importantly, for those in need. \u00c2 Discover what your 25,000 future colleagues already know: \u00c2 Why Syneos Health \u00e2\u0080\u00a2 We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. \u00e2\u0080\u00a2 We are committed to building an inclusive culture \u00e2\u0080\u0093 where you can authentically be yourself. Central to this is our purpose \u00e2\u0080\u0093 Driven to Deliver \u00e2\u0080\u0093 which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone\u00e2\u0080\u0099s life.\u00c2 \u00e2\u0080\u00a2 We are continuously building the company we \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139528",
+    "id": "opp_900155ed291d",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T14:40:21+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 2 profile skills: data cleaning, statistics. Covers 50% of the 4 skills this listing names (missing: data entry, rest)."
+        }
+      },
+      "final_score": 50.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "statistics",
+      "data entry",
+      "data cleaning",
+      "customer support"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "CDA II",
+    "updated_at": "2026-12-26T21:29:37+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
         }
       ],
       "probability_high": 46.0,
@@ -303750,6 +304797,129 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_a08bf17d1b74": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Digital Career Institute",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:47:07+00:00",
+    "description": "join the digital career institute & social impact school Das DCI und die Impact School geh\u00f6ren zusammen. Als gemeinsamer Player sind wir am Bildungsmarkt aktiv, um tausenden von Menschen in einen beruflichen Neustart zu verhelfen. Werde Teil des Digital Career Institute (DCI) - wir sind einer der f\u00fchrenden Anbieter f\u00fcr digitale Weiterbildungen in Deutschland. Wir helfen Menschen, neue berufliche Wege zu gehen \u2013 und vernetzen Bildung, Arbeitsmarkt und Unternehmen. Daf\u00fcr suchen wir eine erfahrene Fachkraft in Festanstellung (20-25 Wochenstunden), die uns bei der Umsetzung eines Curriculums im Bereich MS Cloud unterst\u00fctzt. deine aufgaben Durchf\u00fchrung von praxisorientiertem Online-Unterricht in Windows Server und Microsoft Azure Entwicklung und Pflege von Unterrichtsmaterialien, \u00dcbungen, Labs und Assessments Vorbereitung und Betreuung praxisnaher Windows-Server- und Azure-Lernumgebungen Bewertung von Lernfortschritten und individuelles fachliches Feedback Fachliche Abstimmung mit anderen Subject Matter Experts sowie Unterst\u00fctzung bei komplexen technischen Fragestellungen deine skills Fundierte Praxiserfahrung in der Administration von Windows Server und Microsoft Azure Sichere Kenntnisse in Active Directory, Gruppenrichtlinien, DNS, DHCP und Berechtigungsmanagement Erfahrung mit Azure VMs, Storage, Netzwerken, Entra ID und RBAC Kenntnisse in PowerShell, Azure CLI sowie Hybrid-Cloud-Infrastrukturen Didaktische Kompetenz und Freude an der verst\u00e4ndlichen Vermittlung komplexer \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-ms-cloud-engineering-m-w-d-100-remote",
+    "id": "opp_a08bf17d1b74",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-26T20:47:07+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "azure",
+      "cloud-computing-instructor",
+      "cloud-engineer",
+      "technical-trainer",
+      "instructor"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Teacher/Lehrer MS Cloud Engineering (m/w/d) - 100 % remote",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-ms-cloud-engineering-m-w-d-100-remote?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_a0b4a751de65": {
@@ -336436,6 +337606,136 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_b198049a7881": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:51:16+00:00",
+    "description": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el tel\u00e9fono y actividades para grabar. Pago: $5 por hora de video aceptada Ubicaci\u00f3n: 100% remoto, sujeto a disponibilidad regional Horario: flexible, sin l\u00edmite diario de grabaci\u00f3n Idiomas: Ingl\u00e9s o espa\u00f1ol Experiencia: no se requiere experiencia previa en grabaci\u00f3n Sobre el proyecto Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial. A trav\u00e9s de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la rob\u00f3tica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo. Elige entre las categor\u00edas de actividades disponibles, graba a tu propio ritmo y env\u00eda tus videos directamente desde la app de Mindrift . \u00bfQu\u00e9 puedes grabar? Cocinar, hornear y limpiar Reparaciones del hogar y proyectos de bricolaje o \u00abhazlo t\u00fa mismo\u00bb (DIY) Costura, tejido y otras manualidades Jardiner\u00eda, dibujo y fotograf\u00eda Tecnolog\u00eda e inform\u00e1tica Cuidado personal Actividades especializadas y profesionales Cada video debe mostrar una tarea o un objeto diferente. Las categor\u00edas disponibles pueden cambiar a medida que se alcanzan los objetivos de grabaci\u00f3n. Lo que necesitas Dominio del ingl\u00e9s o del espa\u00f1ol y capacidad para describir tus acciones con oraciones completas. Todos los acentos son bienvenidos. Un smartphone que grabe en Full HD \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-9997317921",
+    "id": "opp_b198049a7881",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:51:17+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "video-creator",
+      "freelance-video-creator",
+      "pov-content-creator",
+      "ugc-creator",
+      "video-contributor"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Graba videos POV desde casa - Freelance remoto",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-9997317921?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_b19b7bd76c09": {
@@ -372936,6 +374236,140 @@
       "probability_low": 0.0
     }
   },
+  "opp_c5173607950a": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Red Hat",
+    "competition_score": 45.3,
+    "confidence": 60.0,
+    "created_at": "2026-12-26T21:29:37+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: Remote US NC About the job: The Red Hat Sales team is looking for a Commercial Account Executive to join us in North Carolina. You will be responsible for new account development & expanding existing accounts within an established territory. The individual will be responsible for both renewal business and net new growth within the territory, and will represent Red Hat's entire portfolio. What you will do: Sell the complete Red Hat\u2019s portfolio of solutions within assigned accounts Promote the Red Hat\u2019s value proposition to prospective customers within a highly competitive market Manage complex sales cycles from prospecting to closing Maintain and develop new relationships within your assigned accounts Excel within a fast-paced organization 3-5 years of full cycle sales experience What you will bring: Experience selling in both direct and partner models through VAR\u2019s You will need to have experience selling technology in the general commercial sector Knowledge of and passion for open source technology Ability to call widely into your accounts in the areas of application development, architecture, operations, leadership (C-suite), and lines of business Demonstrated market knowledge and competitive knowledge opportunities Proven history of exceptional quota attainment Solid understanding of middleware, AI and cloud technology The salary range for this position is $150,910.00 - $241,440.00 (inclusive of base pay + target incentive compensation). Actual offer will be \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2",
+    "id": "opp_c5173607950a",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Sat, 26 Dec 2026 14:20:22 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 17.5,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 56.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "kubernetes"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Red Hat: Sales Account Manager 2",
+    "updated_at": "2026-12-26T21:29:37+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_c524f0843dd7": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -380263,6 +381697,135 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_c8bf907846ac": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 5,
+    "budget_min": 5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Mindrift",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:58:29+00:00",
+    "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record. Pay: $5 per accepted hour of video Location: Fully remote, subject to regional availability Schedule: Flexible, with no daily recording limit Languages: English or Spanish Experience: No previous filming experience required About the project Mindrift connects people around the world with opportunities to help train AI. Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go. Choose from available activity categories, record at your own pace and submit your videos directly through the Mindrift app. What can you record? Cooking, baking and cleaning Home repairs and DIY projects Sewing, knitting and other crafts Gardening, drawing and photography Technology and computing Personal care Specialized and professional activities Each video should feature a different task or item. Available categories may change as recording targets are reached. What you need Fluent English or Spanish and the ability to describe your actions in full sentences. All accents are welcome. A smartphone that supports Full HD (1080p or higher) recording at 30 fps or higher. A hands-free phone mount: a head strap, cap mount, neck holder or chest mount designed for first-person recording and angled toward your hands. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 37.5,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4370421833",
+    "id": "opp_c8bf907846ac",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:58:30+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $38 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "video-data-collection",
+      "ai-data-collection-specialist",
+      "video-content-creator",
+      "data-annotator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Record POV Videos with Your Phone",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4370421833?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_c8c77bd10985": {
@@ -429395,6 +430958,150 @@
       "probability_low": 15.0
     }
   },
+  "opp_e5b84fe4b2b7": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Samsara",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-26T21:29:36+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-24T20:47:08+00:00",
+    "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara , we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara is seeking a Senior Product Marketing Manager for Mexico to own the go-to-market strategy and customer narrative for the Mexican market, working across Samsara \u2019s full product portfolio. This is an audience - and market-led Product Marketing role, not a single-product PMM position. You will focus on shaping how Samsara brings its platform - spanning hardware, software, and AI-powered capabilities - to market for customers in Mexico. \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/samsara/jobs/sr-product-marketing-manager",
+    "id": "opp_e5b84fe4b2b7",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-26T20:47:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 52.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 52.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "product-marketing-manager",
+      "b2b-marketing-manager",
+      "go-to-market-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Sr. Product Marketing Manager",
+    "updated_at": "2026-12-26T21:29:36+00:00",
+    "url": "https://himalayas.app/companies/samsara/jobs/sr-product-marketing-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
+    }
+  },
   "opp_e5c79d288b7b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -476703,6 +478410,133 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_fd4a91a82d73": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "spreadsheet",
+    "client": "Thomson Reuters",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-26T21:29:37+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experience and drive business growth. Key Responsibilities: Program leadership: Owning a roadmap of the customer data and audience strategy products end to end - intake, ranking against business criteria, owner assignment and status reporting to senior leaders\u00c2 Facilitation and decision capture: Leading cross-functional collaboration (data engineering, audience strategy, analytics, vendors), facilitating decision making, defining owners, risks, roles and responsibilities.\u00c2 Planning cycles: Managing the annual planning process, including intake templates, consolidation, prioritization criteria, capacity-aware planning and goal alignment.\u00c2 Delivery tooling: Maintaining roadmap and delivery tracking in Azure DevOps (epics, features, owners, dashboards) and Excel, and coordinating work through SharePoint, Teams and Outlook.\u00c2 Data and CDP fluency: Challenging timelines and dependencies across CDP work, including identity resolution, segmentation and audience activation. You do not build the pipelines.\u00c2 Privacy and governance: Managing submissions through data privacy review processes (DIAs, GDPR/CCPA-type consent and processing records), writing clear submissions and planning around approval queues.\u00c2 Executive communication: Producing concise recaps and status updates, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261226T212935Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.53,
+    "estimated_cost": 0.0,
+    "estimated_hours": 2.81,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 0.28,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139529",
+    "id": "opp_fd4a91a82d73",
+    "is_demo": false,
+    "match_score": 67.2,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-25T15:00:22+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 59.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 17.5,
+          "evidence": "90% of estimated effort is AI-carryable (2.5h AI / 0.3h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 16.3,
+          "evidence": "Matched 4 profile skills: automation, dashboard, excel, reporting. Covers 38% of the 8 skills this listing names (missing: analytics, aws, azure, pdf)."
+        }
+      },
+      "final_score": 59.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 59.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws",
+      "azure",
+      "automation",
+      "dashboard",
+      "analytics",
+      "pdf",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Program Manager, Customer Data & AI Enablement",
+    "updated_at": "2026-12-26T21:29:37+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
     }
   },
   "opp_fd4fb02f8c11": {
