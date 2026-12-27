@@ -5733,6 +5733,156 @@
       "probability_low": 12.0
     }
   },
+  "opp_029fbfe6d49c": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "ECPI University",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T02:56:18+00:00",
+    "description": "This is a remote position. Transform your Career at ECPI University Since 1966, the dedicated employees at ECPI University have helped students achieve their goals via practical training and career-focused education with over 50 Associates, Bachelor\u2019s and Master\u2019s Programs. Our culture is to prioritize our students\u2019 success through the support of our dynamic team and industry focused curriculum. Visit to learn more about how you can help people improve their lives through education. We are looking for Psychology professionals to join our faculty team. No prior teaching experience is needed; we provide training, mentoring, and ongoing faculty support. As a faculty member, you'll provide practical hands-on instruction through the Canvas LMS in an engaging learning environment, incorporating innovative teaching methodologies in order to enhance the learning experience of our students and achieve learning outcomes. Candidates must be available evenings and weekends to support students. Education: Master\u2019s degree in Psychology or a Master\u2019s degree with 18 graduate semester hours in the discipline from a regionally accredited educational institution. Experience: 3-5 years industry experience required 10-15 years career industry experience preferred. Industry experience must be within the last 5 years. 2 years online teaching/curriculum experience, and strong online webinar presentation skills a plus. Canvas LMS experience preferred. Required Skills: Strong active-learning skills \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ecpi-university/jobs/online-psychology-adjunct-faculty",
+    "id": "opp_029fbfe6d49c",
+    "is_demo": false,
+    "match_score": 21.4,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-27T19:31:22+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 36.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 7.9,
+          "evidence": "Matched 1 profile skills: etl."
+        }
+      },
+      "final_score": 36.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "The listing names 3 hard requirement(s) with nothing in the operator profile behind them: \"industry experience required 10-15 years career industry experience pr\"; \"online teaching/curriculum experience\"; \"strong online webinar presentation skills a plus\".",
+          "name": "Unmet stated requirements",
+          "points": 15.5
+        }
+      ],
+      "raw_total": 36.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "etl",
+      "adjunct-faculty",
+      "online-teaching",
+      "psychology-education",
+      "higher-education",
+      "e-learning",
+      "adjunct-psychology-faculty",
+      "online-adjunct-faculty",
+      "online-adjunct-professor",
+      "online-psychology-instructor",
+      "online-education-faculty",
+      "psychology-faculty"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Online Psychology Adjunct Faculty",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/ecpi-university/jobs/online-psychology-adjunct-faculty?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_02a3cfa6d6a8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -39992,6 +40142,155 @@
           "from": "20%",
           "to": "25%",
           "why": "Being US-based is an advantage here, not a barrier."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
+    }
+  },
+  "opp_1593b1a30c78": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 103.37,
+    "budget_min": 76.92,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "RTI International",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T05:19:25+00:00",
+    "description": "Why RTI RTI International is an independent, scientific research institute dedicated to improving the human condition. Our vision is to address the world's most critical problems with technical and science-based solutions in pursuit of a better future. Clients rely on us to answer questions that demand an objective and multidisciplinary approach\u2014one that integrates expertise across social, statistical, data, and laboratory sciences, engineering, and other technical disciplines to solve the world\u2019s most challenging problems. We believe in the promise of science and technical solutions, and we push ourselves every day to deliver on that promise for the good of people, communities, and businesses in the US and around the world. If you are looking for the opportunity to make a real difference, RTI is the place for you. About the Hiring Group RTI International is seeking a Senior Program Manager with deep experience in therapeutic, medical device, or diagnostic product development to join our Global Health Technologies Group and support the NIH translational program. Catalyze helps advance promising medical technologies addressing heart, lung, blood, and sleep diseases and disorders through scientific expertise, product development support, and coordinated execution. This position will assume key program and portfolio management responsibilities as part of a planned leadership transition. You will bring scientific understanding, sound judgment, and disciplined program management \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 576.9,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/rti-international/jobs/senior-program-manager-medical-product-development",
+    "id": "opp_1593b1a30c78",
+    "is_demo": false,
+    "match_score": 46.7,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-27T19:31:23+00:00",
+    "profit_score": 70.0,
+    "risk_flags": [],
+    "score": 60.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.9,
+          "evidence": "Estimated net $577 on $577 (100% margin). $123 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $154 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 17.2,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: aws, rest)."
+        }
+      },
+      "final_score": 60.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 60.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws",
+      "program-manager",
+      "medical-product-development-program-manager",
+      "product-program-manager",
+      "medical-device-development-manager",
+      "medical-device-project-manager",
+      "healthcare-program-manager",
+      "product-development-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Program Manager, Medical Product Development",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/rti-international/jobs/senior-program-manager-medical-product-development?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
         },
         {
           "effect": "+6%",
@@ -90055,6 +90354,141 @@
       "probability_low": 15.0
     }
   },
+  "opp_3046e054594e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Tamatem",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T05:30:58+00:00",
+    "description": "Freelance Marketing Artist | Video Ad Producer, Motion Graphic Designer Job Description: The Marketing Artist is responsible for ideating and producing engaging video ads that effectively promote our games to our target audience across various ad networks. Your expertise in motion design, animation, graphic design, and AI-generated art will be instrumental in driving our marketing campaigns and enhancing our brand presence. The ideal candidate should be a creative storyteller with a strong understanding of visual aesthetics, trends, and experience working with various multimedia software and tools. What You Will Do: Develop high-quality motion graphics and video editing for user acquisition campaigns, app store assets, social media content, and other marketing materials. Produce compelling video ads that creatively integrate animated gameplay and graphic elements. Lead projects from conception to completion, ensuring timely delivery of assets that meet quality standards and campaign goals. Assist in scriptwriting, storyboarding, and conceptualizing creative ideas for marketing campaigns. Collaborate with the marketing and creative team to conceptualize and execute innovative visual content that aligns with our brand and marketing objectives. Analyze ad performance metrics and apply insights to enhance engagement and user acquisition. Monitor and analyze competitors' advertising creative strategies, and messaging to gain insights and stay ahead of the competition. Utilize \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
+    "id": "opp_3046e054594e",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-27T19:31:23+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 10 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 50.4,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "video-ad-designer",
+      "motion-graphics-designer",
+      "marketing-artist",
+      "video-producer",
+      "marketing-video-artist",
+      "video-marketing-designer",
+      "marketing-motion-designer",
+      "freelance-video-producer",
+      "video-marketing-artist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_306872a47f81": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -109612,6 +110046,147 @@
       "probability_low": 4.0
     }
   },
+  "opp_3aff2c93119d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Spyrosoft Ltd",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T05:35:14+00:00",
+    "description": "Project Description In line with Spyrosoft\u2019s strategic growth and commitment to leveraging cutting-edge technology for business transformation, we are looking to strengthen our Unit with a Senior AI Consultant role. This position is ideal for someone who combines strong AI/ML technical understanding with business consulting skills and can translate client needs into practical AI solutions. The Senior AI Consultant will support discovery and pre-sales activities, help shape AI project scopes, validate solution feasibility, and contribute to delivering measurable business outcomes. The role requires the ability to bridge business and technical teams, communicate complex AI concepts clearly, and support clients in identifying realistic, valuable, and responsible AI use cases. Main Responsibilities Support and lead selected parts of client discovery and pre-sales engagements, including business needs analysis, AI opportunity identification, feasibility assessment, and solution scoping. Translate business objectives into practical data and AI initiatives, ensuring proposed solutions are aligned with measurable business value. Contribute to proposals, discovery workshops, solution outlines, and statements of work. Advise clients and internal teams on AI/ML technology choices, taking into account feasibility, cost, risk, compliance, and expected outcomes. Collaborate closely with technical teams, architects, engineers, and business stakeholders to ensure shared understanding of \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/spyrosoft-ltd/jobs/ai-consultant-senior-ro",
+    "id": "opp_3aff2c93119d",
+    "is_demo": false,
+    "match_score": 38.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-27T19:31:23+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 46.8,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 16 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 9.3,
+          "evidence": "Matched 1 profile skills: python. Covers 20% of the 5 skills this listing names (missing: analytics, aws, azure, gcp)."
+        }
+      },
+      "final_score": 46.8,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 46.8,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "aws",
+      "gcp",
+      "azure",
+      "analytics",
+      "ai-consultant",
+      "ai-ml-consulting",
+      "data-consultant",
+      "technology-consultant",
+      "ai-engineer-senior-consultant",
+      "senior-data-and-ai-consultant",
+      "data-and-ai-senior-consultant",
+      "senior-ai-ml-professional",
+      "ai-technical-consultant",
+      "ai-specialist",
+      "ai-architect"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "AI Consultant (Senior) - RO",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/ai-consultant-senior-ro?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_3aff396cc4e8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -126865,6 +127440,144 @@
           "from": "36%",
           "to": "26%",
           "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_449797b5db8f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Gateway Ventures, Inc.",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T03:01:48+00:00",
+    "description": "GVI Inc. , a subsidiary of Three Saints Bay, LLC, and a Federal Government Contractor industry leader, is seeking a Senior Quality Engineer with a Secret Clearance. Responsibilities: Review technical data packages for adherence to engineering standards Review engineering and technical referrals in accordance with established processes Assist with the design and implementation of quality control / assurance systems Review, validate and develop technical data, technical manuals and provisioning packages Review performance data and developed Readiness Based Sparing (RBS) models Performs a variety of complicated engineering related tasks May lead and direct the work of more junior contractor employees A wide degree of creativity and latitude is desired Relies on experience and judgment to plan and accomplish goals Requirements: Required Experience: 2+ years of modeling experience using OPUS Suite software Desired Experience: 7+ years in a related position Desired Education: Baccalaureate degree in Mechanical or Electrical Engineering Security Clearance Required: Secret This is a remote position. Apply at: VEVRAA Federal Contractor Three Saints Bay, LLC and its subsidiaries offer a team-oriented working environment and the opportunity to work with exceptional, dedicated industry professionals. We offer our employees a comprehensive benefits package and the opportunity to take part in exciting projects with government and commercial clients, both domestic and international. We are \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/gateway-ventures-inc/jobs/senior-engineer-5541",
+    "id": "opp_449797b5db8f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-27T19:31:22+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 13 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "quality-assurance",
+      "quality-engineering",
+      "logistics-engineer",
+      "engineering",
+      "project-engineer",
+      "technical-engineer",
+      "quality-engineer",
+      "engineer",
+      "staff-engineer",
+      "lead-engineer",
+      "lead-engineering",
+      "principal-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Engineer (5541)",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/gateway-ventures-inc/jobs/senior-engineer-5541?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
         }
       ],
       "probability_high": 37.0,
@@ -251169,6 +251882,150 @@
       "probability_low": 32.0
     }
   },
+  "opp_84493cca3790": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Aptive",
+    "competition_score": 55.1,
+    "confidence": 60.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T08:10:56+00:00",
+    "description": "Job Summary ServiceNow Technical Project Manager Employment: Full-time | Location: Remote; Eastern Time business hours The ServiceNow Technical Project Manager at Aptive Resources LLC supports the Department of Veterans Affairs (VA) Electronic Health Record Modernization (EHRM) program and the CPMO Data Analytics and Insights team. This role leads ServiceNow enhancements, sustainment, integrations, and reporting supporting the Tiered Hub Process and enterprise issue resolution. The role combines technical project management, senior business analysis, and Agile leadership with practical ServiceNow solution design and configuration expertise. Working with government leads, developers, architects, QA, analytics teams, and field stakeholders, the Technical PM translates business and policy requirements into functional solutions and manages delivery from requirements through deployment, adoption, and operational support. Primary Responsibilities Technical and Agile delivery leadership. Maintain roadmaps, project plans, capacity forecasts, milestones, and risk, issue, and dependency logs. Partner with technical leads and the Scrum Master on PI planning, Agile coaching, sprint commitments, and multi-sprint release sequencing; resolve impediments and communicate delivery tradeoffs. Business analysis and backlog management. Facilitate stakeholder workshops and translate business, operational, and policy needs into process maps, functional designs, Jira epics, stories, and acceptance \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/aptive/jobs/servicenow-technical-project-manager",
+    "id": "opp_84493cca3790",
+    "is_demo": false,
+    "match_score": 55.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-27T19:31:24+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 20.5,
+          "evidence": "Matched 3 profile skills: automation, dashboard, reporting. Covers 29% of the 7 skills this listing names (missing: analytics, api, azure, power bi)."
+        }
+      },
+      "final_score": 52.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 52.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "azure",
+      "automation",
+      "dashboard",
+      "power bi",
+      "analytics",
+      "technical-project-manager",
+      "servicenow-project-manager",
+      "project-manager",
+      "technical-program-manager",
+      "business-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "ServiceNow Technical Project Manager",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/aptive/jobs/servicenow-technical-project-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_844e50c624a0": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -255737,6 +256594,134 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_86a5da80f78e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "financial_model",
+    "client": "Fortive",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T05:35:05+00:00",
+    "description": "FinOps Analyst \u2013 Infrastructure & Technology Level: P16 Role Summary The FinOps Analyst will support financial management and cost optimization across Infrastructure and Technology. This role will provide visibility into infrastructure spend, identify savings opportunities, manage forecasts and budgets, and coordinate financial activities related to cloud hosting, software and tools, contractor renewals, CAPEX/OPEX and purchase orders. The role will work closely with Infrastructure, CloudOps, Engineering, Finance, and business stakeholders to improve cost visibility, strengthen financial governance, and ensure technology investments are planned and managed effectively. Key Responsibilities Infrastructure & Cloud Cost Management Monitor and analyze infrastructure and cloud hosting costs across environments and platforms. Develop monthly reporting on actual spend, forecast, budget, and cost variances. Identify cost optimization and savings opportunities such as unused or underutilized resources, capacity optimization, storage optimization, and commitment opportunities. Track identified savings initiatives through implementation and validate realized savings. Help establish cost allocation, tagging, and ownership practices to improve infrastructure cost visibility. Support infrastructure teams with cost analysis for architectural and capacity decisions. Budget Planning & Forecasting Coordinate annual and periodic budget planning for infrastructure hosting, software, tools, and \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 4.88,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 2.62,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/fortive/jobs/technical-project-program-management-finops",
+    "id": "opp_86a5da80f78e",
+    "is_demo": false,
+    "match_score": 75.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-27T19:31:23+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 56.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 12.6,
+          "evidence": "65% of estimated effort is AI-carryable (4.9h AI / 2.6h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 17 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 18.2,
+          "evidence": "Matched 4 profile skills: dashboard, excel, forecasting, reporting. Covers 50% of the 6 skills this listing names (missing: aws, azure, power bi)."
+        }
+      },
+      "final_score": 56.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 56.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "aws",
+      "azure",
+      "dashboard",
+      "power bi",
+      "forecasting",
+      "finops-analyst",
+      "cloud-cost-analyst",
+      "financial-analyst",
+      "cost-control-analyst",
+      "technology-procurement-analyst",
+      "finops-program-management",
+      "technical-project-program-management",
+      "technical-program-management",
+      "cloud-finops-program-manager",
+      "technical-program-manager",
+      "technical-project-management"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Technical Project/Program Management- Finops",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/fortive/jobs/technical-project-program-management-finops?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (43-59%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "45%",
+          "to": "51%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 59.0,
+      "probability_low": 43.0
     }
   },
   "opp_86a8995584ab": {
@@ -407169,6 +408154,136 @@
       "probability_low": 69.0
     }
   },
+  "opp_d60b3d05435d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "HIGHSCALE",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T06:27:11+00:00",
+    "description": "About High Scale We\u2019re High Scale \u2014 a future-focused, data-obsessed agency revolutionizing video advertising on TV and social media. Think Amazon\u2019s obsession with customer experience meets SpaceX\u2019s fearless ambition\u2014that\u2019s the DNA behind everything we do. Our 160-person team of creatives, strategists, and innovators produces thousands of high-impact campaigns weekly for the world\u2019s leading lifestyle, fashion, beauty, and DTC brands. With 50,000 sq. ft. of DTLA studios and a global influencer network, we\u2019re ready to 10x our output in 2026\u2014and we need an Audiovisual Producer (Realizador Audiovisual) who is a master of the entire post-production spectrum, blending storytelling, rhythm, and sound into a cohesive masterpiece. Why This Role Matters Holistic storytelling, sensory impact, and creative autonomy are your playground. In this role, you aren't just an \"editor\"\u2014you are a creator. You will take ownership of the entire audiovisual experience, from the narrative cut to the sound design, color grade, and motion graphics. This role is designed for the \"Preditor\" (Producer/Editor)\u2014the multifaceted talent common in the LATAM market who can take a folder of raw assets and turn it into a broadcast-ready commercial without needing to pass it to three other departments. If you thrive on owning the final product and crafting the full sensory experience, this is your launchpad. What You\u2019ll Do Execute End-to-End Post-Production Take ownership of video projects from ingest to final \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/highscale/jobs/audiovisual-producer-6742003923",
+    "id": "opp_d60b3d05435d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-27T19:31:24+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 12 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "audiovisual-production",
+      "video-editor",
+      "post-production-producer",
+      "motion-graphics-designer",
+      "sound-designer",
+      "video-producer",
+      "multimedia-producer",
+      "audio-video-production",
+      "multimedia-producing",
+      "creative-video-producer",
+      "visual-production",
+      "visual-media-production"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Audiovisual Producer",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/highscale/jobs/audiovisual-producer-6742003923?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_d637535d0ecf": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -455129,6 +456244,136 @@
       "probability_low": 21.0
     }
   },
+  "opp_efc83fbb49bd": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 2.88,
+    "budget_min": 0.96,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "The Door Talent",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "EUR",
+    "deadline": "2027-02-25T20:10:55+00:00",
+    "description": "T\u00e9cnico/a de Selecci\u00f3n (Recruiter 360) \u2013 100% Remoto | R\u00e9gimen aut\u00f3nomo En The Door Talent , una nueva agencia de selecci\u00f3n de personal especializada por sectores (Healthcare, Ingenier\u00eda, Energ\u00eda, IT, etc.), estamos en pleno lanzamiento y crecimiento, y buscamos incorporar un/a Recruiter 360 que quiera formar parte de un proyecto con alto potencial de desarrollo desde sus inicios. Si te apasiona el recruitment, tienes mentalidad comercial y quieres construir tu propio desk dentro de una agencia en expansi\u00f3n, esta oportunidad es para ti. \u00bfCu\u00e1l ser\u00e1 tu misi\u00f3n? Gestionar procesos de selecci\u00f3n end-to-end, combinando captaci\u00f3n de clientes (BD) y gesti\u00f3n de candidatos , con autonom\u00eda real sobre tu trabajo. Funciones Gesti\u00f3n completa de procesos de selecci\u00f3n (briefing, b\u00fasqueda, entrevistas y seguimiento) Publicaci\u00f3n y gesti\u00f3n de ofertas en diferentes plataformas B\u00fasqueda activa de candidatos (LinkedIn, bases de datos, headhunting) Criba curricular y entrevistas por competencias Presentaci\u00f3n de candidatos a cliente Seguimiento de procesos hasta la incorporaci\u00f3n Desarrollo de negocio: prospecci\u00f3n y captaci\u00f3n de nuevos clientes \u00bfQu\u00e9 buscamos? Experiencia m\u00ednima de 1\u20132 a\u00f1os en selecci\u00f3n de personal Valorable experiencia en headhunting y/o business development Perfil proactivo, aut\u00f3nomo y orientado a resultados Buenas habilidades de comunicaci\u00f3n Capacidad para gestionar m\u00faltiples procesos simult\u00e1neamente Nivel medio de ingl\u00e9s (valorable) Condiciones Modelo freelance (aut\u00f3nomo \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 7.2,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/the-door-talent/jobs/tecnico-a-de-seleccion-regimen-autonomo-100-remoto",
+    "id": "opp_efc83fbb49bd",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-27T20:10:56+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $7 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "recruiter",
+      "talent-acquisition-specialist",
+      "headhunter",
+      "recruitment-consultant",
+      "business-development-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "T\u00e9cnico/a de Selecci\u00f3n (r\u00e9gimen aut\u00f3nomo) \u2013 100% Remoto",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/the-door-talent/jobs/tecnico-a-de-seleccion-regimen-autonomo-100-remoto?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_efdc3ad12ce0": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -464757,6 +466002,144 @@
     "title": "Executive Partner, Chief Human Resources Officer - Advisory and Counsel",
     "updated_at": "2026-10-07T12:50:22+00:00",
     "url": "https://himalayas.app/companies/gartner/jobs/executive-partner-chief-human-resources-officer-advisory-and-counsel-6237447216",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_f4543d6231c1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 52.88,
+    "budget_min": 43.27,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "TopDog Law LLC",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-27T21:56:35+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-26T07:23:05+00:00",
+    "description": "Our Story TopDog Law is a nationally scaling personal injury firm that owns the client experience end to end, from marketing and intake through litigation. We've grown 2-3x year over year for three years running, and we're now building the operations, systems, and teams to scale without sacrificing quality or culture. We're fully remote, and we value ownership, open communication, and speed. If you want to help build something exceptional, you'll feel at home here. The Opportunity TopDog Law is seeking a detail-oriented and highly organized Accountant to join our growing Accounting & Finance team. This individual will be responsible for managing and maintaining the accuracy, integrity, and compliance of the firm's accounting activities, ensuring all client funds are properly recorded, reconciled, safeguarded, and disbursed in accordance with applicable legal and regulatory requirements. The ideal candidate possesses a strong understanding of accounting principles and thrives in a fast-paced, high-growth organization. This position requires exceptional attention to detail, strong analytical capabilities, and the ability to collaborate across Accounting, Legal, Settlement, and Operations teams. What You Will Own Accounting & Financial Management Manage daily accounting activities, including recording deposits, disbursements, transfers, and other transactions. Maintain accurate and complete ledgers, ensuring proper allocation and tracking of funds. Perform monthly \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261227T215634Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 324.53,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/topdog-law-llc/jobs/accountant",
+    "id": "opp_f4543d6231c1",
+    "is_demo": false,
+    "match_score": 73.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-27T19:31:24+00:00",
+    "profit_score": 47.2,
+    "risk_flags": [],
+    "score": 67.7,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 13 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.7,
+          "evidence": "Estimated net $325 on $325 (100% margin). $69 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $87 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.9,
+          "evidence": "Matched 2 profile skills: automation, excel. Covers 67% of the 3 skills this listing names (missing: api)."
+        }
+      },
+      "final_score": 67.7,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 67.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "automation",
+      "accountant",
+      "financial-accountant",
+      "trust-accountant",
+      "accounting",
+      "tax-accountant",
+      "cpa-accountant",
+      "audit-accountant",
+      "corporate-accountant",
+      "public-accountant",
+      "finance"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Accountant",
+    "updated_at": "2026-12-27T21:56:35+00:00",
+    "url": "https://himalayas.app/companies/topdog-law-llc/jobs/accountant?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
