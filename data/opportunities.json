@@ -10724,6 +10724,146 @@
       "probability_low": 15.0
     }
   },
+  "opp_05355a0c2182": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 100.0,
+    "budget_min": 50.0,
+    "budget_type": "FIXED",
+    "category": "generic",
+    "client": "Freelancer.com client (15 bids so far)",
+    "competition_score": 29.9,
+    "confidence": 75.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "US Insta360 X5 or X6 owners wanted for paid 10-minute POV recordings Three Rivers AI Nexus is recruiting individual camera owners for an AI and robotics data collection pilot. Our top priority is a normal shopping trip in a hardware or home goods store. We also have limited assignments for caf\u00e9 work and a break, or an elevator/escalator and drinking fountain routine. Proposed pay is US$5 per accepted 10-minute clip, before platform fees. Setup, travel and upload time are separate from recording time and unpaid. Assignment volume depends on availability and approval. US locations only, excluding CO, IL, TX and WA. You need an Insta360 X5 or X6, a compatible horizontal forehead mount, and the ability to upload original, unedited files. Obtain venue permission and follow the provided privacy rules. Contributor consent and exclusive footage rights are required. No reused footage. We will share acceptance criteria and agree on milestones before recording. Please do not film anything to apply. Please reply with your city and state, exact camera model, mount, which activity you can access with permission, and earliest availability. No agencies, please.",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 2.25,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.49,
+    "estimated_net_revenue": 67.5,
+    "estimated_non_ai_effort": 2.24,
+    "estimated_platform_fee": 7.5,
+    "external_id": "40886263",
+    "id": "opp_05355a0c2182",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "MID",
+    "posted_time": "2026-12-28T03:17:53+00:00",
+    "profit_score": 15.8,
+    "risk_flags": [],
+    "score": 37.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 21.6,
+          "awarded": 10.8,
+          "evidence": "50% of estimated effort is AI-carryable (2.2h AI / 2.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 9.8,
+          "awarded": 9.8,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.6,
+          "awarded": 3.1,
+          "evidence": "Estimated net $68 on $75 (90% margin). $24 per effective hour vs $85 target (2.8 effective h = 2.2h human + 2.2h AI discounted). Leverage: $30 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 14.7,
+          "awarded": 4.4,
+          "evidence": "Bidding marketplace with heavy competition - 200+ bids observed on popular projects and an hourly long tail at $2-8. Listings are pre-filtered to under 25 existing bids, but a new account with no platform history still starts behind. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.8,
+          "awarded": 9.8,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.5,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.9,
+      "opportunity_class": "B - Mid-size project ($100-500)",
+      "penalties": [],
+      "raw_total": 37.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 21.57,
+        "clarity_of_requirements": 9.8,
+        "expected_profitability": 19.61,
+        "likelihood_of_winning": 14.71,
+        "risk": 9.8,
+        "skill_fit": 24.51
+      }
+    },
+    "skills": [
+      "photography",
+      "video services",
+      "video upload",
+      "video production",
+      "360-degree video",
+      "video processing",
+      "content creation",
+      "data collection"
+    ],
+    "source": "freelancer_com",
+    "status": "SKIP",
+    "title": "US Insta360 X5 or X6 Owners for Paid POV Recording",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://www.freelancer.com/projects/data-collection/Insta-Owners-for-Paid-POV",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-21%)",
+      "factors": [
+        {
+          "effect": "20%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "20%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-8%",
+          "factor": "15 existing bids",
+          "from": "20%",
+          "to": "12%",
+          "why": "Late to a contested project."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "12%",
+          "to": "2%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "2%",
+          "to": "8%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "0%",
+          "factor": "Applying costs credits",
+          "from": "8%",
+          "to": "8%",
+          "why": "Does not change the odds, but it does change whether the odds are worth paying for."
+        }
+      ],
+      "probability_high": 21.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_053df0ddbb1b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -100170,6 +100310,128 @@
       "probability_low": 26.0
     }
   },
+  "opp_351f53ffe390": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "#VEMPRAIT4US",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:07:26+00:00",
+    "description": "A It4us Cyber Security est\u00e1 em busca de um(a) Administrador(a) de Sistemas Linux para atuar na administra\u00e7\u00e3o e sustenta\u00e7\u00e3o de ambientes de infraestrutura. Buscamos algu\u00e9m com conhecimentos em Linux, perfil anal\u00edtico e facilidade para solucionar problemas. O profissional tamb\u00e9m ter\u00e1 a oportunidade de aprender e se especializar em tecnologias de ciberseguran\u00e7a, especialmente IBM QRadar. Atividades Administrar e manter servidores Linux. Realizar configura\u00e7\u00f5es, atualiza\u00e7\u00f5es e manuten\u00e7\u00f5es. Monitorar o desempenho e a disponibilidade dos servidores. Identificar e solucionar problemas de infraestrutura. Analisar logs e investigar falhas. Apoiar atividades de monitoramento e sustenta\u00e7\u00e3o. Participar de treinamentos e capacita\u00e7\u00f5es em IBM QRadar. Requisitos Experi\u00eancia com administra\u00e7\u00e3o de sistemas Linux. Experi\u00eancia com servidores e infraestrutura. Diferencial Experi\u00eancia com IBM QRadar. Experi\u00eancia com Seguran\u00e7a da Informa\u00e7\u00e3o. Benef\u00edcios Plano de carreira estruturado, com revis\u00f5es semestrais e/ou anuais; Incentivo a cursos e certifica\u00e7\u00f5es t\u00e9cnicas; Assist\u00eancia m\u00e9dica 100% online, incluindo especialistas, nutri\u00e7\u00e3o e psicologia; WellHub; Seguro de vida; Suporte cont\u00e1bil para MEI; Day off no m\u00eas do anivers\u00e1rio; Descanso remunerado ap\u00f3s um ano. Originally posted on Himalayas",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/vemprait4us/jobs/administrador-de-sistemas-linux",
+    "id": "opp_351f53ffe390",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:07:26+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "linux-systems-administrator",
+      "linux-system-engineer",
+      "systems-administrator",
+      "infrastructure-administrator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Administrador de Sistemas Linux",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/vemprait4us/jobs/administrador-de-sistemas-linux?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_353112e92b02": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -118406,6 +118668,153 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_3f73152935bd": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 10000.0,
+    "budget_min": 5000.0,
+    "budget_type": "FIXED",
+    "category": "generic",
+    "client": "Freelancer.com client (19 bids so far)",
+    "competition_score": 19.9,
+    "confidence": 75.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "We are hiring B2B software sales / business development specialists to bring in qualified software development orders for our 100+ member engineering team. Project Term: 30 days Target: Bring in at least 1 qualified software development order/inquiry per day. Software Types: Web, Mobile App, SaaS, AI, Game Development, Custom Software. Scope of Work: - Find and contact potential clients or agencies that need software development services. - Qualify leads and schedule intro calls or submit project requirements. - Coordinate initial communication between the client and our technical team. - Work under NDA; all client projects are delivered confidentially/white-label. Requirements: - Proven experience in B2B IT/software sales, lead generation, or agency business development. - Strong outreach channels (LinkedIn, email, calls, referrals, existing client network). - Ability to communicate clearly in English and close deals. Budget: $5,000 USD (Fixed Price for 30 days) Timeline: 30 days Please apply with your sales background, outreach method, and how you plan to generate 1 software order per day.",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 38.64,
+    "estimated_cost": 0.0,
+    "estimated_hours": 77.28,
+    "estimated_net_revenue": 6750.0,
+    "estimated_non_ai_effort": 38.64,
+    "estimated_platform_fee": 750.0,
+    "external_id": "40886065",
+    "id": "opp_3f73152935bd",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "HIGH_VALUE",
+    "posted_time": "2026-12-27T22:07:03+00:00",
+    "profit_score": 91.0,
+    "risk_flags": [],
+    "score": 45.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 14.2,
+          "awarded": 7.1,
+          "evidence": "50% of estimated effort is AI-carryable (38.6h AI / 38.6h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 8.0,
+          "awarded": 8.0,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 17.7,
+          "awarded": 16.1,
+          "evidence": "Estimated net $6,750 on $7,500 (90% margin). $140 per effective hour vs $85 target (48.3 effective h = 38.6h human + 38.6h AI discounted). Leverage: $175 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.6,
+          "awarded": 3.7,
+          "evidence": "Bidding marketplace with heavy competition - 200+ bids observed on popular projects and an hourly long tail at $2-8. Listings are pre-filtered to under 25 existing bids, but a new account with no platform history still starts behind. Detailed technical brief favours a specialist applicant (+10%). Budget >= $2,000 attracts stronger competition (-10%)."
+        },
+        "Risk": {
+          "available": 10.6,
+          "awarded": 10.6,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 31.0,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 45.5,
+      "opportunity_class": "C - High-value build ($500+)",
+      "penalties": [],
+      "raw_total": 45.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 14.16,
+        "clarity_of_requirements": 7.96,
+        "expected_profitability": 17.7,
+        "likelihood_of_winning": 18.58,
+        "risk": 10.62,
+        "skill_fit": 30.97
+      }
+    },
+    "skills": [
+      "php",
+      "sales",
+      "software architecture",
+      "leads",
+      "software sales",
+      "lead generation",
+      "b2b marketing",
+      "business development"
+    ],
+    "source": "freelancer_com",
+    "status": "SKIP",
+    "title": "B2B Software Sales Lead Generation",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://www.freelancer.com/projects/b2b-marketing/Software-Sales-Lead-Generation",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-21%)",
+      "factors": [
+        {
+          "effect": "20%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "20%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "20%",
+          "to": "10%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-8%",
+          "factor": "19 existing bids",
+          "from": "10%",
+          "to": "2%",
+          "why": "Late to a contested project."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "2%",
+          "to": "2%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "2%",
+          "to": "8%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "0%",
+          "factor": "Applying costs credits",
+          "from": "8%",
+          "to": "8%",
+          "why": "Does not change the odds, but it does change whether the odds are worth paying for."
+        }
+      ],
+      "probability_high": 21.0,
+      "probability_low": 0.0
     }
   },
   "opp_3f75410d49fe": {
@@ -145740,6 +146149,127 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_4e38542fca7d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Bundesamt f\u00fcr Bauten und Logistik BBL",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-13T00:00:00+00:00",
+    "description": "Arbeitsort Mobil und Homeoffice Diesen Beitrag k\u00f6nnen Sie leisten Referate erarbeiten und an den Entscheiden des Bundesgerichts flexibel mitwirken Das macht Sie einzigartig Fundierte juristische Ausbildung und umfassende Rechtskenntnisse, idealerweise mit vertieften Kenntnissen im Strafrecht Mehrj\u00e4hrige Erfahrung im Justizbereich, vorzugsweise an einem Gericht oder in einer Advokatur Hohe zeitliche Flexibilit\u00e4t Hauptsprache Franz\u00f6sisch sowie gute Kenntnisse einer zweiten, ev. einer dritten Amtssprache Schweizerische Staatsangeh\u00f6rigkeit Verst\u00e4rker Die Vereinigte Bundesversammlung w\u00e4hlt die Richterinnen und Richter ans Bundesgericht als Gesamtorganisation. Die gerichtsinterne Zuteilung an die einzelnen Abteilungen liegt in der alleinigen Zust\u00e4ndigkeit des Bundesgerichts. Die Gerichtskommission ist zust\u00e4ndig f\u00fcr die Vorbereitung der Wahlen. Zus\u00e4tzliche Informationen Die Gerichtskommission misst einer ausgewogenen Vertretung der verschiedenen politischen Kr\u00e4fte an den eidgen\u00f6ssischen Gerichten Bedeutung bei; In Anbetracht der zu besetzenden Stellen sind unter den nebenamtlichen Richterinnen und Richtern am Bundesgericht momentan die SVP und in geringerem Masse die Mitte untervertreten. Bewerbungsfrist: 5. Januar 2027 Eintrittsdatum: 1. April 2027 Entl\u00f6hnung: gem\u00e4ss der Verordnung der Bundesversammlung \u00fcber die Taggelder und \u00fcber die Verg\u00fctungen f\u00fcr Dienstreisen der Bundesrichter und Bundesrichterinnen (SR 172.121.2) Die n\u00e4chsten Schritte Bewerbung mit komplettem \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/bundesamt-fur-bauten-und-logistik-bbl/jobs/zwei-nebenamtliche-richter-innen-mit-hauptsprache-deutsch-mobil-und-homeoffice",
+    "id": "opp_4e38542fca7d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:47:04+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "judge",
+      "federal-supreme-court-judge",
+      "legal-professional"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/bundesamt-fur-bauten-und-logistik-bbl/jobs/zwei-nebenamtliche-richter-innen-mit-hauptsprache-deutsch-mobil-und-homeoffice?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_4e441e4e77ae": {
@@ -235498,6 +236028,144 @@
       "probability_low": 65.0
     }
   },
+  "opp_7a58f35af439": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "High 5 Games",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:07:18+00:00",
+    "description": "High 5 Casino and Lucky Bits Vegas are our own social and sweepstakes casinos, full of slots from our own studio, including Da Vinci Diamonds. Behind them runs a platform of microservices that handles purchases, wallets, game results and promotions in real time, around the clock. We're hiring several principal engineers to design the next generation of that platform and build it with AI: you design the services, AI coding agents generate much of the code in Java and, where it fits, TypeScript, and you own the result in production. AI is a big part of this job It's the core of the role. You'll use AI coding agents every day to generate services, tests and infrastructure from your designs, review what they write with a principal's eye, and build the templates, prompts and checks that let the rest of the team do the same safely. Every line in production is still yours. Why you'll like it Real ownership: you design a service end to end and run it in production. No committees, no hand-offs. AI-first for real, not as a slogan: you'll shape how the whole engineering team builds with AI. A small, senior team: principal engineers who design and build, on their own or leading a small team, project by project. Hard, interesting problems: real-time money flows where correctness matters, at high volume. Work people can see: our games are played in 150 countries, and our casinos run on web, iOS and Android. Remote, on European hours. What you'll do Design microservices end to end: \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/high-5-games/jobs/principal-platform-engineer-java-typescript-microservices-ai-built",
+    "id": "opp_7a58f35af439",
+    "is_demo": false,
+    "match_score": 33.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:07:18+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 47.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 13 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 8.2,
+          "evidence": "Matched 1 profile skills: ci/cd. Covers 12% of the 8 skills this listing names (missing: api, aws, bigquery, kubernetes)."
+        }
+      },
+      "final_score": 47.1,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 47.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "bigquery",
+      "api",
+      "rest",
+      "aws",
+      "kubernetes",
+      "ci/cd",
+      "typescript",
+      "node",
+      "platform-engineer",
+      "software-engineer",
+      "distributed-systems-engineer",
+      "cloud-engineer",
+      "backend-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Principal Platform Engineer (Java / TypeScript Microservices, AI-Built)",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/high-5-games/jobs/principal-platform-engineer-java-typescript-microservices-ai-built?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_7a600bd2c4d0": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -250547,6 +251215,130 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_83be40127f33": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Bechtle UK",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-13T00:00:00+00:00",
+    "description": "In deiner Mission bl\u00fchst du auf, denn: Wann immer es um den 2nd- und 3rd-Level-Support im Bereich Windows Server und Virtualisierung geht, k\u00f6nnen sich unsere Kunden darauf verlassen, dass du den reibungslosen Betrieb ihrer IT sicherstellst. Die Administration, Pflege, Planung und Weiterentwicklung der Windows-Systeminfrastruktur sowie hochverf\u00fcgbarer Virtualisierungsl\u00f6sungen mit VMware vSphere und Microsoft Hyper-V liegen in deiner Hand. Auch die Betreuung und Administration von Datensicherungs- und Cloud-L\u00f6sungen, insbesondere Veeam Backup & Replication, Veeam for Microsoft 365 und Microsoft Azure, geh\u00f6ren zu deinem Verantwortungsbereich. Du analysierst komplexe St\u00f6rungen in den IT-Infrastrukturen unserer Kunden eigenst\u00e4ndig und sorgst f\u00fcr eine nachhaltige Behebung der Ursachen sowie eine Optimierung und Weiterentwicklung der bestehenden IT-Systeme. Dank deiner fundierten technischen Kenntnisse unterst\u00fctzt du dein Teamkollegium zudem bei der Durchf\u00fchrung technischer Projekte im IT-Umfeld Deine Skills? Mehr als interessant: Abgeschlossenes Studium der Informatik oder Ausbildung zum/zur Fachinformatiker:in f\u00fcr Systemintegration Mehrj\u00e4hrige Berufserfahrung im Bereich Microsoft Windows-Server, VMware vSphere und / oder Veeam Backup & Replication (Entsprechende Herstellerzertifizierungen von Vorteil) Gute Systemkenntnisse und Erfahrung in der Administration von Infrastruktursystemen Erfahrung in den Produkten Exchange Online, Microsoft Azure oder Microsoft M365 w\u00fcnschenswert \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/bechtle-uk/jobs/it-system-engineer-w-m-d-remote-operations-center-datacenter-cloud-essen",
+    "id": "opp_83be40127f33",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:17:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "azure",
+      "it-systems-engineer",
+      "systems-engineer",
+      "systems-administrator",
+      "cloud-infrastructure-engineer",
+      "technical-support-engineer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "IT System Engineer (w/m/d) Remote Operations Center - Datacenter & Cloud (Essen,",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/bechtle-uk/jobs/it-system-engineer-w-m-d-remote-operations-center-datacenter-cloud-essen?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_83c4ac9cdedb": {
@@ -274696,6 +275488,144 @@
       "probability_low": 4.0
     }
   },
+  "opp_8f5ec12ee99b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "#VEMPRAIT4US",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:09:45+00:00",
+    "description": "Buscamos uma pessoa para atuar com Seguran\u00e7a Ofensiva na It4us, ajudando a identificar vulnerabilidades em sistemas, aplica\u00e7\u00f5es e redes. \u00c9 importante ter conhecimentos em pentest e experi\u00eancia pr\u00e1tica com Intelig\u00eancia Artificial (IA). Atividades Realizar testes de intrus\u00e3o em aplica\u00e7\u00f5es, APIs, redes e sistemas; Identificar e analisar vulnerabilidades; Utilizar ferramentas de pentest e recursos de IA para apoiar testes e automa\u00e7\u00f5es; Apoiar testes de seguran\u00e7a em aplica\u00e7\u00f5es que utilizam IA; Elaborar relat\u00f3rios com as vulnerabilidades encontradas e sugest\u00f5es de corre\u00e7\u00e3o. Requisitos Conhecimentos b\u00e1sicos em pentest e seguran\u00e7a ofensiva; No\u00e7\u00f5es de redes, Linux, aplica\u00e7\u00f5es web e APIs; Familiaridade com ferramentas como Burp Suite, Nmap ou Metasploit; Experi\u00eancia pr\u00e1tica com ferramentas, modelos ou aplica\u00e7\u00f5es de Intelig\u00eancia Artificial; Interesse em Seguran\u00e7a Cibern\u00e9tica e Red Team. Diferencial Conhecimentos em seguran\u00e7a de aplica\u00e7\u00f5es com IA e LLMs; Conhecimentos em Python, Bash ou PowerShell; Participa\u00e7\u00e3o em CTFs e laborat\u00f3rios de seguran\u00e7a; Certifica\u00e7\u00f5es na \u00e1rea de seguran\u00e7a ofensiva. Benef\u00edcios Plano de carreira estruturado, com revis\u00f5es semestrais e/ou anuais; Incentivo a cursos e certifica\u00e7\u00f5es t\u00e9cnicas; Assist\u00eancia m\u00e9dica 100% online, incluindo especialistas, nutri\u00e7\u00e3o e psicologia; WellHub; Seguro de vida; Suporte cont\u00e1bil para MEI; Day off no m\u00eas do anivers\u00e1rio; Descanso remunerado ap\u00f3s um ano. Originally posted on Himalayas",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/vemprait4us/jobs/analista-red-team",
+    "id": "opp_8f5ec12ee99b",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:09:46+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "SECURITY_SENSITIVE"
+    ],
+    "score": 39.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): SECURITY_SENSITIVE."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: python."
+        }
+      },
+      "final_score": 39.3,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Touches production systems or regulated data.",
+          "name": "SECURITY_SENSITIVE",
+          "points": 12.0
+        },
+        {
+          "evidence": "Security-sensitive work always goes to manual review.",
+          "name": "MANUAL_REVIEW_REQUIRED",
+          "points": 0.0
+        }
+      ],
+      "raw_total": 51.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "api",
+      "security-analyst",
+      "red-team-specialist",
+      "penetration-tester",
+      "offensive-security-engineer",
+      "cybersecurity-analyst"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Analista Red Team",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-red-team?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_8f6410f0ee1b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -274826,6 +275756,129 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_8f6e4d28fd8d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "#VEMPRAIT4US",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:10:07+00:00",
+    "description": "Estamos em busca de um(a) Analista de Seguran\u00e7a da Informa\u00e7\u00e3o para atuar no monitoramento, an\u00e1lise e tratativa de alertas de seguran\u00e7a, utilizando a plataforma Trend Micro Vision One. Atividades Monitorar e analisar alertas de seguran\u00e7a no Trend Micro Vision One. Investigar amea\u00e7as e poss\u00edveis incidentes de seguran\u00e7a. Identificar falsos positivos e realizar a tratativa dos alertas. Analisar eventos, logs e evid\u00eancias de seguran\u00e7a. Realizar a\u00e7\u00f5es de conten\u00e7\u00e3o e resposta a incidentes. Registrar an\u00e1lises e acompanhar as ocorr\u00eancias. Requisitos Experi\u00eancia profissional em opera\u00e7\u00f5es de SOC. Experi\u00eancia profissional com Trend Micro Vision One. Experi\u00eancia em an\u00e1lise de alertas, logs e incidentes de seguran\u00e7a. Experi\u00eancia com solu\u00e7\u00f5es EDR/XDR. Experi\u00eancia em investiga\u00e7\u00e3o e resposta a amea\u00e7as. Diferencial Certifica\u00e7\u00f5es em Trend Micro ou Seguran\u00e7a da Informa\u00e7\u00e3o. Benef\u00edcios Plano de carreira estruturado, com revis\u00f5es semestrais e/ou anuais; Incentivo a cursos e certifica\u00e7\u00f5es t\u00e9cnicas; Assist\u00eancia m\u00e9dica 100% online, incluindo especialistas, nutri\u00e7\u00e3o e psicologia; WellHub; Seguro de vida; Suporte cont\u00e1bil para MEI; Day off no m\u00eas do anivers\u00e1rio; Descanso remunerado ap\u00f3s um ano. Originally posted on Himalayas",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/vemprait4us/jobs/analista-de-seguranca-da-informacao-trend-micro",
+    "id": "opp_8f6e4d28fd8d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:10:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "information-security-analyst",
+      "soc-analyst",
+      "security-operations-center-analyst",
+      "cybersecurity-analyst",
+      "incident-response-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Analista de Seguran\u00e7a da Informa\u00e7\u00e3o \u2013 Trend Micro",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-de-seguranca-da-informacao-trend-micro?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_8f6fc7f867fb": {
@@ -284069,6 +285122,129 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_94d09b62232e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "#VEMPRAIT4US",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:11:47+00:00",
+    "description": "Estamos em busca de uma pessoa para atuar em nosso Blue Team, apoiando o monitoramento, a an\u00e1lise e a tratativa de alertas e incidentes de seguran\u00e7a. O profissional ter\u00e1 contato com o IBM QRadar, realizando a investiga\u00e7\u00e3o de Offenses, acompanhamento de chamados e comunica\u00e7\u00e3o com clientes durante as tratativas. Atividades Monitorar e analisar alertas e Offenses no IBM QRadar. Investigar ocorr\u00eancias e identificar poss\u00edveis incidentes de seguran\u00e7a. Identificar falsos positivos e realizar a tratativa dos alertas. Abrir, atualizar e acompanhar chamados relacionados \u00e0s ocorr\u00eancias. Registrar an\u00e1lises e evid\u00eancias das tratativas realizadas. Manter contato com clientes para atualiza\u00e7\u00e3o sobre ocorr\u00eancias, solicita\u00e7\u00e3o de informa\u00e7\u00f5es e acompanhamento dos incidentes. Requisitos Experi\u00eancia profissional em opera\u00e7\u00f5es de SOC. Experi\u00eancia com IBM QRadar SIEM. No\u00e7\u00f5es de an\u00e1lise de alertas, logs e incidentes de seguran\u00e7a. Viv\u00eancia com abertura e acompanhamento de chamados. Diferencial Experi\u00eancia com investiga\u00e7\u00e3o e tratativa de Offenses no QRadar. Experi\u00eancia no atendimento e relacionamento com clientes. Conhecimento em ferramentas EDR/XDR e frameworks de seguran\u00e7a. Experi\u00eancia pr\u00e1tica na cria\u00e7\u00e3o de regras de correla\u00e7\u00e3o e detec\u00e7\u00e3o no QRadar. Benef\u00edcios Plano de carreira estruturado, com revis\u00f5es semestrais e/ou anuais; Incentivo a cursos e certifica\u00e7\u00f5es t\u00e9cnicas; Assist\u00eancia m\u00e9dica 100% online, incluindo especialistas, nutri\u00e7\u00e3o e psicologia; WellHub; Seguro de vida; Suporte cont\u00e1bil para MEI; \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/vemprait4us/jobs/analista-blue-team",
+    "id": "opp_94d09b62232e",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:11:48+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "security-operations-analyst",
+      "blue-team-analyst",
+      "soc-analyst",
+      "cybersecurity-analyst",
+      "incident-response-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Analista Blue Team",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-blue-team?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_94e0b6aadefe": {
@@ -328473,6 +329649,157 @@
       "probability_low": 15.0
     }
   },
+  "opp_aa79926fa16e": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 72.12,
+    "budget_min": 57.69,
+    "budget_type": "HOURLY",
+    "category": "api_integration",
+    "client": "Consilio LLC",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-26T04:47:28+00:00",
+    "description": "About the Company Consilio stands as the global leader in eDiscovery, document review, flexible legal talent, and legal advisory & transformation consulting services. With its Consilio Complete suite of capabilities, the company empowers multinational law firms and corporations using innovative software, cost-effective managed services, and deep legal and regulatory industry expertise. Consilio is seeking a Senior Software Engineer to join our team building our market-leading, AI-enabled legal automation platforms, which manage the end-to-end lifecycle of legal operations processes. This is a hands-on individual contributor role for an engineer with strong full-stack skills and solid software architecture experience. You will work in an agentic software development lifecycle. You will partner directly with product managers, legal operations subject-matter experts, and other stakeholders to define requirements, then use AI coding tools and agents to design, build, test, and ship secure, scalable software. You remain fully accountable for the quality of everything you ship. Key Responsibilities Design and build Design, develop, and maintain full-stack features across the user interface, back-end services, APIs, and data layers of the platform. Make and document sound architecture decisions, weighing scalability, security, maintainability, and cost. Build secure, auditable, multi-tenant functionality, including data isolation and role-based access controls. Develop AI-enabled \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 576.9,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/consilio-llc/jobs/senior-software-engineer-full-stack",
+    "id": "opp_aa79926fa16e",
+    "is_demo": false,
+    "match_score": 71.9,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-28T04:47:29+00:00",
+    "profit_score": 70.0,
+    "risk_flags": [],
+    "score": 73.3,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 19 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.9,
+          "evidence": "Estimated net $577 on $577 (100% margin). $121 per effective hour vs $85 target (4.8 effective h = 3.0h human + 7.0h AI discounted). Leverage: $192 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.5,
+          "evidence": "Matched 5 profile skills: automation, ci/cd, excel, python, sql. Covers 36% of the 14 skills this listing names (missing: api, aws, azure, gcp)."
+        }
+      },
+      "final_score": 73.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 73.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "postgres",
+      "postgresql",
+      "excel",
+      "api",
+      "rest",
+      "aws",
+      "gcp",
+      "azure",
+      "ci/cd",
+      "automation",
+      "react",
+      "node",
+      "software-engineer",
+      "full-stack-engineer",
+      "backend-engineer",
+      "frontend-engineer",
+      "software-architect"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Senior Software Engineer (Full Stack)",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/consilio-llc/jobs/senior-software-engineer-full-stack?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_aa832dbfaba4": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -356840,6 +358167,136 @@
           "from": "36%",
           "to": "26%",
           "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_b9dd3f6a4b55": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Bechtle UK",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-28T05:11:25+00:00",
+    "currency": "USD",
+    "deadline": "2027-01-14T00:00:00+00:00",
+    "description": "In deiner Mission bl\u00fchst du auf, denn: Du analysierst technische Kundenanforderungen, entwickelst gemeinsam mit unserem Vertrieb passende L\u00f6sungen rund um das KubeOps-Portfolio und begleitest den gesamten Prozess von der ersten Beratung bis zur Angebotserstellung. Pr\u00e4sentation technischer L\u00f6sungen, Moderation von Kundenworkshops und Produktdemonstrationen sowie verst\u00e4ndliche Vermittlung komplexer technischer Zusammenh\u00e4nge. Du arbeitest eng mit unseren Consulting- und Delivery-Teams im Rahmen der Bewertung der technischen Machbarkeit zusammen und stellst eine strukturierte \u00dcbergabe in die Umsetzung sicher. Repr\u00e4sentation von KubeOps auf Messen, Fachveranstaltungen und Kundenevents sowie Aufbau neuer Kontakte und Begeisterung potenzieller Kunden f\u00fcr unsere L\u00f6sungen. Deine Skills? Mehr als interessant: Eine technische Ausbildung oder ein Studium im IT-Umfeld ist von Vorteil \u2013 entscheidend ist deine praktische Erfahrung im technischen Consulting, Presales oder Solution Engineering mit Schwerpunkt IT-Infrastruktur. Gutes technisches Verst\u00e4ndnis moderner IT-Infrastrukturen sowie die F\u00e4higkeit, technische Anforderungen in passende L\u00f6sungen zu \u00fcbersetzen. Kommunikationsst\u00e4rke und sicheres Auftreten in Kundengespr\u00e4chen, Workshops und Pr\u00e4sentationen. Die Position erfordert eine Reisebereitschaft von ca. 20 %. Sehr gute Deutschkenntnisse (sichere Kommunikation im Kundenumfeld) sowie gute Englischkenntnisse in Wort und Schrift. Du verdienst echten Mehrwert. Freu dich deshalb auf: \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261228T051123Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/bechtle-uk/jobs/it-presales-consultant-w-m-d-balingen-de-72336",
+    "id": "opp_b9dd3f6a4b55",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T04:17:05+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "kubernetes",
+      "it-presales-consultant",
+      "pre-sales-engineer",
+      "solutions-engineer",
+      "technical-consultant"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "IT Presales Consultant (w/m/d) (Balingen, DE, 72336)",
+    "updated_at": "2026-12-28T05:11:25+00:00",
+    "url": "https://himalayas.app/companies/bechtle-uk/jobs/it-presales-consultant-w-m-d-balingen-de-72336?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "45%",
+          "to": "35%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
         }
       ],
       "probability_high": 37.0,
