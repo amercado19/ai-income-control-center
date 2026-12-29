@@ -13179,6 +13179,136 @@
       "probability_low": 4.0
     }
   },
+  "opp_06c0a8562cc7": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Maven Clinic",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:19+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) CNBC Disruptor 50 List \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+    "id": "opp_06c0a8562cc7",
+    "is_demo": false,
+    "match_score": 56.4,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Tue, 01 Dec 2026 06:02:12 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.7,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 13.7,
+          "evidence": "Matched 2 profile skills: excel, sql. Covers 40% of the 5 skills this listing names (missing: api, aws, azure)."
+        }
+      },
+      "final_score": 48.7,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 48.7,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "sql",
+      "excel",
+      "api",
+      "aws",
+      "azure"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Maven Clinic: Staff Software Engineer, Identity Platform",
+    "updated_at": "2026-12-29T23:12:19+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-18%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 29 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 18.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_06d4bcab11fd": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -19407,6 +19537,137 @@
       ],
       "probability_high": 50.0,
       "probability_low": 32.0
+    }
+  },
+  "opp_08e97ea2f5f6": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Red Hat",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:19+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs tailored enablement strategies, and collaborates with Account Solution Architects (ASAs) and Customer Success Executives (CSEs) to define success plans. The Specialist Adoption Architect may coordinate activities of other team members (team lead), mentor junior staff, and influence adoption best practices across the organization. Key stakeholders include account teams, product leaders, and customers. What you will do: Provide adoption expertise to Account Solution Architects (ASAs) and Customer Success Executives (CSEs) by reviewing account plans, facilitating workshops, and defining success plan initiatives. Execute technical engagements that drive product adoption, resolve blockers, and align with customer success metrics (e.g., ARR growth, consumption). Review solution architectures to ensure alignment with product best practices and optimize customer environments for adoption. Identify systemic adoption blockers across customers, transforming insights into scalable best practices and sales play resources. Collaborate with Account Executives (AEs), Account Solution Architects (ASAs), and Customer Success Executives (CSEs) to overcome technical adoption challenges and ensure customer success. Engage with product teams to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139560",
+    "id": "opp_08e97ea2f5f6",
+    "is_demo": false,
+    "match_score": 75.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-28T19:40:15+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 53.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 18.2,
+          "evidence": "Matched 3 profile skills: ci/cd, github actions, python. Covers 60% of the 5 skills this listing names (missing: css, kubernetes)."
+        }
+      },
+      "final_score": 53.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 53.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "kubernetes",
+      "github actions",
+      "ci/cd",
+      "css",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Specialist Adoption Architect",
+    "updated_at": "2026-12-29T23:12:19+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_08f04c362952": {
@@ -36315,6 +36576,143 @@
       "probability_low": 32.0
     }
   },
+  "opp_138bf797ab0b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "AsiaLocalize",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:18+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-27T21:43:06+00:00",
+    "description": "Company Description We are a global language service provider specializing in translation, localization, and linguistic collaboration across multiple markets. Our network of professional native linguists, reviewers, and editors enables us to deliver high-quality language solutions tailored to diverse industries and language pairs worldwide. We are currently expanding our database of freelance linguists to support ongoing and future projects across European, Asian, and Arabic language combinations. Languages We Are Recruiting For: English Mongolian / Chinese (Taiwan) / Vietnamese / Portuguese (BR & PT) Italian Chinese / Japanese / Indonesian / Korean Spanish / Japanese / Indonesian / Chinese Portuguese Indonesian Vietnamese, Indonesian, Chinese, Korean, Thai, Malay, Arabic English Burmese / Khmer / Lao / Cebuano / Hiligaynon / Hmong / Karen Qualifications: Fluency in source and target languages (native or near-native level) Proven experience in translation, revision, or MTPE Strong understanding of linguistic accuracy and cultural adaptation Familiarity with CAT tools is a plus Ability to meet deadlines and handle project requirements professionally Attention to detail and quality assurance mindset Areas of Specialization: Medical \u2013 Legal \u2013 Technical \u2013 IT/Localization \u2013 Marketing \u2013 Business \u2013 Academic \u2013 Gaming \u2013 Subtitling \u2013 E-commerce \u2013 General Content To Apply: Please complete the application form below to join our linguist database: Shortlisted candidates will be contacted \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/asialocalize/jobs/collaboration-opportunity-linguists-language-specialists-78265123",
+    "id": "opp_138bf797ab0b",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-29T21:43:06+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 30.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 30.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 30.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "linguist",
+      "language-specialist",
+      "translator",
+      "localization-specialist",
+      "proofreader"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Collaboration Opportunity \u2013 Linguists & Language Specialists",
+    "updated_at": "2026-12-29T23:12:18+00:00",
+    "url": "https://himalayas.app/companies/asialocalize/jobs/collaboration-opportunity-linguists-language-specialists-78265123?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+5%",
+          "factor": "US timezone requested",
+          "from": "30%",
+          "to": "35%",
+          "why": "Being US-based is an advantage here, not a barrier."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "41%",
+          "to": "31%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
+    }
+  },
   "opp_13a9cf2fc7bd": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -40134,6 +40532,128 @@
     "title": "Red Hat: Strategic Accounts Manager - UK Defence Primes",
     "updated_at": "2026-12-17T21:52:12+00:00",
     "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
+  "opp_1527bc7ba72d": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Aprende Institute",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:18+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-27T21:43:15+00:00",
+    "description": "\u00a1Buscamos Experto apasionado por el Marketing Digital ! Responsabilidades: \ufeff Creaci\u00f3n de contenido m\u00f3vil: Capacitar en fotograf\u00eda de producto b\u00e1sica con smartphone (manejo de luz, composici\u00f3n y \u00e1ngulos) y producci\u00f3n de video corto en tendencia. Herramientas de dise\u00f1o y edici\u00f3n: Ense\u00f1ar el uso fluido y pr\u00e1ctico de CapCut y Bigvu (edici\u00f3n de video din\u00e1mico y teleprompter), as\u00ed como Canva (dise\u00f1o de identidad visual, paletas de color y logotipos). \ufeff Copywriting e Inteligencia Artificial: Instruir en el uso de ChatGPT para la generaci\u00f3n de guiones persuasivos bajo la f\u00f3rmula AIDA, redacci\u00f3n de copys comerciales y planeaci\u00f3n de calendarios mensuales de contenido. \ufeff Conversi\u00f3n y anal\u00edtica: Estructurar embudos de ventas ( funnels ), estrategias de captaci\u00f3n de clientes potenciales ( leads ), aplicaci\u00f3n de la regla 80/20 de contenido y lectura anal\u00edtica de m\u00e9tricas en Meta Business Suite . \ufeff Estrategia y presencia digital: Guiar la definici\u00f3n de propuestas de valor, enfoques de omnicanalidad y configuraci\u00f3n profesional de cuentas comerciales en Meta (Facebook e Instagram), WhatsApp Business, TikTok y YouTube. \ufeff Enfoque pedag\u00f3gico interactivo: Desglosar conceptos complejos en pasos sencillos para principiantes y brindar retroalimentaci\u00f3n constructiva en vivo a los proyectos de los participantes. \ufeff \ufeff\ufeff \ufeff\ufeff\ufeff\ufeff\ufeff\ufeff Requisitos: Formaci\u00f3n: Profesional graduado exclusivamente en Marketing, Mercadeo o Marketing Digital. Experiencia: M\u00ednimo dos (2) a\u00f1os como Docente, Tallerista o Facilitador en \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/aprende-institute/jobs/experto-en-marketing-digital-remoto",
+    "id": "opp_1527bc7ba72d",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-29T21:43:15+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "digital-marketing-instructor",
+      "social-media-training",
+      "digital-marketing-consultant",
+      "marketing-educator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Experto en Marketing Digital Remoto",
+    "updated_at": "2026-12-29T23:12:18+00:00",
+    "url": "https://himalayas.app/companies/aprende-institute/jobs/experto-en-marketing-digital-remoto?utm_source=api",
     "win_estimate": {
       "band": "Medium",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -89659,6 +90179,142 @@
       ],
       "probability_high": 19.0,
       "probability_low": 0.0
+    }
+  },
+  "opp_2f8e6b077a67": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Zscaler",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:19+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u00e2\u0080\u0099s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u00e2\u0080\u0099s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a Principal Specialist Sales Engineer to join our South/East Majors team. This is a remote role, reporting to the Director of Specialists Solutions Architects in the Zero Trust Branch department. The Speciality Sales team is a global group of professionals who are passionate about delighting our customers, nurturing trusted partnerships, and sharing their expertise to drive a secure, cloud-enabled digital \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139548",
+    "id": "opp_2f8e6b077a67",
+    "is_demo": false,
+    "match_score": 52.6,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-28T15:30:56+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 48.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 19.4,
+          "evidence": "Matched 2 profile skills: automation, reporting. Covers 33% of the 3 skills this listing names (missing: aws, pdf)."
+        }
+      },
+      "final_score": 48.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 48.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "aws",
+      "automation",
+      "pdf",
+      "customer support"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+    "updated_at": "2026-12-29T23:12:19+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_2f9b5fd50ded": {
@@ -140071,6 +140727,158 @@
       "probability_low": 15.0
     }
   },
+  "opp_4ade91ee8d68": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 76.92,
+    "budget_min": 62.5,
+    "budget_type": "HOURLY",
+    "category": "dashboard",
+    "client": "Blue Orange Digital",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-29T23:12:18+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-27T21:43:12+00:00",
+    "description": "About Blue Orange Digital Blue Orange Digital is a data engineering and AI consultancy that builds production-grade data platforms, ML systems, and analytics solutions for companies that take their data seriously. We are not a staff augmentation shop or a slide-deck consultancy. We are builders. Our teams embed directly into client engineering and operations organizations, shipping work alongside their teams to accelerate delivery and build lasting capability. Our clients include Fortune 500 enterprises and high-growth companies across commercial real estate, financial services, healthcare technology, and other data-intensive industries. We partner with Snowflake, Databricks, AWS, GCP, and Azure to deliver solutions that drive measurable ROI. Note: Please submit your resume in English, as all application materials must be in English for review and consideration. Location: Remote (United States) Level: Senior Service Line: Analytics & BI / Data Strategy / Embedded Delivery Employment: Full-time About the Role We are hiring a Senior Business Data Analyst who acts as the connective tissue between our clients' business stakeholders and the data they need to run their companies. You will own client engagements end to end: sitting in the room with operators and executives, translating their messiest business questions into clean analytical problems, and delivering data products that change how decisions get made. This is not a ticket-taker role. You will lead engagements. You will \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 9.1,
+    "estimated_cost": 0.0,
+    "estimated_hours": 13.0,
+    "estimated_net_revenue": 812.5,
+    "estimated_non_ai_effort": 3.9,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/blue-orange-digital/jobs/senior-business-data-analyst",
+    "id": "opp_4ade91ee8d68",
+    "is_demo": false,
+    "match_score": 69.2,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-29T21:43:13+00:00",
+    "profit_score": 73.8,
+    "risk_flags": [],
+    "score": 71.5,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (9.1h AI / 3.9h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 20 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.6,
+          "evidence": "Estimated net $812 on $812 (100% margin). $132 per effective hour vs $85 target (6.2 effective h = 3.9h human + 9.1h AI discounted). Leverage: $208 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 25.5,
+          "evidence": "Matched 5 profile skills: dashboard, excel, pandas, python, sql. Covers 31% of the 16 skills this listing names (missing: analytics, api, aws, azure)."
+        }
+      },
+      "final_score": 71.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 71.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "python",
+      "pandas",
+      "sql",
+      "snowflake",
+      "bigquery",
+      "dbt",
+      "excel",
+      "api",
+      "aws",
+      "gcp",
+      "azure",
+      "dashboard",
+      "tableau",
+      "power bi",
+      "looker",
+      "analytics",
+      "data-analyst",
+      "business-data-analyst",
+      "business-intelligence-analyst",
+      "analytics-consultant"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Senior Business Data Analyst",
+    "updated_at": "2026-12-29T23:12:18+00:00",
+    "url": "https://himalayas.app/companies/blue-orange-digital/jobs/senior-business-data-analyst?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_4ae2a3164550": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -161975,6 +162783,140 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_550b74b5f1cc": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Arctic Wolf",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:18+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-27T21:43:13+00:00",
+    "description": "#RunwiththePack At Arctic Wolf , we\u2019re on a mission to end cyber risk . We are a global leader in security operations, helping organizations stay resilient against evolving cyber threats through industry-leading security operations, threat intelligence, and a people-first approach to cybersecurity. More than 3,000 Pack members across the world work together every day to protect our customers and empower security teams with new levels of speed, accuracy, and intelligence at scale. What sets us apart is our relentless focus on our customers, innovation at scale, and a collaborative culture where talented people can do meaningful work that truly makes a difference. We\u2019re constantly looking for talented people to join the Pack and help us take our performance to the next level. About the Position: Senior Incident Response Forensics Analyst (all genders) Remote, UK At Arctic Wolf , we're not just navigating the cybersecurity landscape - we're redefining it. Our global team of dedicated Pack members is driving innovation and setting new industry standards every day. Our impact speaks for itself: we've earned recognition on the Forbes Cloud 100, CNBC Disruptor 50, Fortune Future 50, and Fortune Cyber 60 lists, and we recently took home the 2024 CRN Products of the Year award. We\u2019re proud to be named a Leader in the IDC MarketScape for Worldwide Managed Detection and Response Services and earning a Customers' Choice distinction from Gartner Peer Insights . Our Aurora Platform also \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/arctic-wolf/jobs/senior-incident-response-forensics-analyst-all-genders",
+    "id": "opp_550b74b5f1cc",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-29T21:43:13+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "aws",
+      "gcp",
+      "azure",
+      "incident-response-and-forensics",
+      "digital-forensics-analyst",
+      "dfir-analyst",
+      "incident-response-manager",
+      "cybersecurity-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Incident Response Forensics Analyst (all genders)",
+    "updated_at": "2026-12-29T23:12:18+00:00",
+    "url": "https://himalayas.app/companies/arctic-wolf/jobs/senior-incident-response-forensics-analyst-all-genders?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_5515153b9f3c": {
@@ -347420,6 +348362,144 @@
       ],
       "probability_high": 41.0,
       "probability_low": 21.0
+    }
+  },
+  "opp_b219ec6f5666": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "OutsourcedIn",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-29T23:12:18+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-27T21:43:08+00:00",
+    "description": "Customer Service, Executive Assistant & Contracts Administrator Commercial and Residential Plumbing Location: Remote / Work from Home Employment Type: Full-Time Industry: Commercial and Residential Plumbing Reporting To: Director / Operations Manager About the Role We are seeking an experienced Customer Service, Executive Assistant and Contracts Administrator to provide end-to-end administrative and operational support to a busy commercial and residential plumbing business. This is a hands-on role covering customer enquiries, job coordination, executive assistance, contracts administration, compliance documentation and the lodgement of plumbing certificates. The successful candidate must be highly organised, confident communicating with Australian customers, builders, subcontractors, suppliers, councils and certifiers, and capable of managing multiple jobs and deadlines without constant supervision. Key Responsibilities Customer Service and Job Coordination Answer incoming calls, emails and online enquiries. Provide professional customer service to homeowners, builders, strata managers, developers and commercial clients. Gather job details, site information, plans, photographs and access instructions. Schedule plumbing inspections, service calls and project work. Allocate jobs to plumbers, subcontractors and technicians. Coordinate appointments between clients, site supervisors and field staff. Confirm bookings and provide customers with arrival updates. Monitor jobs from \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261229T231216Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/outsourcedin/jobs/customer-service-contracts-administrator-australian-plumbing-industry",
+    "id": "opp_b219ec6f5666",
+    "is_demo": false,
+    "match_score": 70.8,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-29T21:43:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 55.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.1,
+          "evidence": "Matched 2 profile skills: excel, reporting."
+        }
+      },
+      "final_score": 55.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 55.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "customer-service-administrator",
+      "executive-assistant",
+      "contracts-administrator",
+      "compliance-administrator",
+      "operations-coordinator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Customer Service & Contracts Administrator | Australian Plumbing Industry",
+    "updated_at": "2026-12-29T23:12:18+00:00",
+    "url": "https://himalayas.app/companies/outsourcedin/jobs/customer-service-contracts-administrator-australian-plumbing-industry?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_b21c3612716a": {
