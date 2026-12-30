@@ -74358,6 +74358,144 @@
       "probability_low": 26.0
     }
   },
+  "opp_27daf9d680b8": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 74.38,
+    "budget_min": 42.5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Parsons Corporation",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:29:13+00:00",
+    "description": "In a world of possibilities, pursue one with endless opportunities. Imagine Next! At Parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. Guided by our leadership vision of valuing people, embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. Unleash your talent and redefine what\u2019s possible. Job Description: T5 Program Summary: The Federal Aviation Administration (FAA) awarded the Technical Support Services Contract 5 (T5) to Parsons in April 2023. Parsons is the prime contractor. This $1.8+ billion contract has a 4-year base period with two 3-year options. The statement of work includes a variety of activities that support the FAA\u2019s Capital Investment Plan (CIP) and certain reimbursable programs, the FAA NextGen Program, national security programs and aviation safety. Specifically, work includes site selection and engineering, construction, environmental and fire/life safety, equipment installation and testing, drafting, contract surveillance, and other technical services as required. Work is performed across the nation in each of the FAA\u2019s nine regions as well as the Aeronautical Center in Oklahoma City, Oklahoma, and the Technical Center in Atlantic City, New Jersey and in several U.S. territories. An average staff of 500 with a peak staff over 650 supports this contract, in addition to those subcontractors who perform construction work. Sr. Risk \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 318.75,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/parsons-corporation/jobs/senior-risk-specialist",
+    "id": "opp_27daf9d680b8",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:29:13+00:00",
+    "profit_score": 47.2,
+    "risk_flags": [],
+    "score": 62.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.7,
+          "evidence": "Estimated net $319 on $319 (100% margin). $68 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $85 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 62.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 62.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "risk-specialist",
+      "safety-specialist",
+      "qa-specialist",
+      "health-and-safety-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Risk Specialist",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/parsons-corporation/jobs/senior-risk-specialist?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_2841c8666b9a": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -151189,6 +151327,145 @@
       "probability_low": 12.0
     }
   },
+  "opp_4f3a239f65c0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 148.34,
+    "budget_min": 96.73,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Lenovo",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:28:37+00:00",
+    "description": "Additional Locations : United States of America - Illinois - Chicago United States of America - North Carolina - Morrisville We are Lenovo . We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world\u2019s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo \u2019s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY). This transformation together with Lenovo \u2019s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit , and read about the latest news via our StoryHub. Lenovo is seeking a business-solutions-driven Legal Director for our growing Mobile Business Group (MBG), which is made up of Motorola Mobility LLC, a wholly owned subsidiary of Lenovo . The position will report to Lenovo \u2019s VP and General Counsel, IDG and Group \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 725.48,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/lenovo/jobs/legal-director-mobile-business-group-mbg",
+    "id": "opp_4f3a239f65c0",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:28:37+00:00",
+    "profit_score": 72.7,
+    "risk_flags": [],
+    "score": 67.3,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 13.4,
+          "evidence": "Estimated net $725 on $725 (100% margin). $155 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $193 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 67.3,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 67.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "legal-director",
+      "general-counsel",
+      "corporate-counsel",
+      "commercial-counsel",
+      "chief-legal-officer"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Legal Director, Mobile Business Group (MBG)",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/lenovo/jobs/legal-director-mobile-business-group-mbg?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "45%",
+          "to": "35%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_4f3f6eec4cce": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -157434,6 +157711,131 @@
       ],
       "probability_high": 19.0,
       "probability_low": 0.0
+    }
+  },
+  "opp_534072f194f4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Grupo H&W Publishing",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:27:52+00:00",
+    "description": "SDR | Sales Development Representative Modelo de Trabalho: 100% Remoto Regime de Contrata\u00e7\u00e3o: Prestador de Servi\u00e7o (PJ) Remunera\u00e7\u00e3o: A combinar Sobre a empresa A H&W Publishing \u00e9 uma holding que nasceu no cora\u00e7\u00e3o do Direct Response e hoje constr\u00f3i, lan\u00e7a e escala produtos diversos para o mercado global, com forte atua\u00e7\u00e3o nos segmentos de DTC, nutrac\u00eauticos e affiliate marketing. Somos uma opera\u00e7\u00e3o movida por performance. Aqui, Copy, Media Buying, Tech, Design, Produto, Dados e Opera\u00e7\u00f5es trabalham de forma integrada para transformar ideias em ofertas capazes de alcan\u00e7ar milhares de consumidores ao redor do mundo. Nosso crescimento acompanha o ritmo do mercado em que atuamos: r\u00e1pido, competitivo e orientado por dados. Em nosso primeiro ano de opera\u00e7\u00e3o, alcan\u00e7amos a lideran\u00e7a na Am\u00e9rica Latina e, j\u00e1 no primeiro trimestre de 2025, chegamos \u00e0 lideran\u00e7a global do segmento. Mas o que realmente define a H&W \u00e9 o ambiente que constru\u00edmos por tr\u00e1s dos n\u00fameros. Reunimos profissionais que respiram Direct Response, gostam de testar, aprender, construir e escalar. Valorizamos pessoas com senso de dono, autonomia, velocidade de execu\u00e7\u00e3o e vontade de fazer parte de projetos grandes, daqueles em que uma boa ideia pode rapidamente se transformar em um produto, uma oferta e uma opera\u00e7\u00e3o global. Por aqui, n\u00e3o buscamos apenas acompanhar o mercado. Somos n\u00f3s quem definimos para onde ele vai. Sobre a posi\u00e7\u00e3o Buscamos um(a) SDR para atuar na prospec\u00e7\u00e3o ativa de novos clientes da nossa opera\u00e7\u00e3o \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/grupo-h-w-publishing/jobs/sales-development-representative-sdr",
+    "id": "opp_534072f194f4",
+    "is_demo": false,
+    "match_score": 46.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:27:53+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 11.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 33% of the 3 skills this listing names (missing: api, rest)."
+        }
+      },
+      "final_score": 50.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "rest",
+      "sales-development-representative",
+      "business-development-representative",
+      "lead-generation-specialist",
+      "outbound-sales-representative"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Sales Development Representative (SDR)",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/grupo-h-w-publishing/jobs/sales-development-representative-sdr?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_5375da8ad0df": {
@@ -166763,6 +167165,136 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_578b7a64adc7": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "365 Talent Portal",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:43:29+00:00",
+    "description": "Ad hoc Microsoft Trainer - Dynamics 365 Business Central Location: Fully Remote - USA Engagement: Freelance / Ad hoc Division: Microsoft Training & Learning Solutions We're looking for a USA-based MCT with solid experience delivering Microsoft Official Courses for Dynamics 365 Business Central . You'll support our training division with course delivery and help build custom content for clients across North America. Lead mostly virtual MOC training sessions Develop bespoke, tailored course materials and labs Create high-quality presentations and training assets Manage lab environments (Skillable, GoDeploy, or custom setups for longer deliveries) You Should Have: Active MCT certification Experience delivering D365 F&O and/or BC courses Understanding of USA business practices and training expectations Strong presentation and content creation skills Experience with lab platforms or custom lab builds Originally posted on Himalayas",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/365-talent-portal/jobs/freelance-d365-business-central-trainer-usa",
+    "id": "opp_578b7a64adc7",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:43:30+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "microsoft-trainer",
+      "business-central-trainer",
+      "technical-trainer",
+      "mct-freelance-trainer",
+      "microsoft-certified-trainer"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Freelance D365 Business Central Trainer - USA",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/365-talent-portal/jobs/freelance-d365-business-central-trainer-usa?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_57ac3466b43a": {
@@ -178131,6 +178663,145 @@
       ],
       "probability_high": 32.0,
       "probability_low": 10.0
+    }
+  },
+  "opp_5c741ec0ba82": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Matrix Global",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:33:33+00:00",
+    "description": "Description Senior Model Validation Specialist | AML Transaction Monitoring Matrix IFS Experience: 5\u20138 Years Domain: Financial Crime Compliance | AML | Transaction Monitoring | Model Risk Management Location: Hybrid / Remote (as applicable) About the Role Matrix IFS is seeking an experienced Senior Model Validation Specialist to join our Financial Crime Analytics team, focusing on Anti-Money Laundering (AML) Transaction Monitoring. In this role, you will be responsible for independently validating, assessing, and enhancing AML Transaction Monitoring models to ensure regulatory compliance, detection effectiveness, and alignment with industry best practices. You will work closely with Data Science, Compliance, Technology, and Business teams to evaluate model performance, conduct threshold tuning, identify potential risks, and recommend data-driven improvements. This is an opportunity to apply your expertise in financial crime analytics, statistical modeling, and model risk management to strengthen AML detection capabilities and support effective financial crime prevention. Key Responsibilities AML Model Validation & Risk Assessment Perform independent validation of AML Transaction Monitoring models, scenarios, and detection methodologies. Assess model design, assumptions, data quality, implementation, and performance against regulatory expectations and model risk management standards. Evaluate model effectiveness, identify limitations, and recommend improvements to strengthen \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/matrix-global/jobs/senior-model-validation-specialist-aml-transaction-monitoring",
+    "id": "opp_5c741ec0ba82",
+    "is_demo": false,
+    "match_score": 71.3,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:33:34+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.3,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 14 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 17.3,
+          "evidence": "Matched 4 profile skills: excel, python, sql, statistics. Covers 44% of the 9 skills this listing names (missing: analytics, aws, data science, machine learning)."
+        }
+      },
+      "final_score": 52.3,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.3,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "sql",
+      "excel",
+      "aws",
+      "tableau",
+      "machine learning",
+      "data science",
+      "statistics",
+      "analytics",
+      "model-validation-specialist",
+      "financial-crime-analyst",
+      "aml-analyst",
+      "model-risk-management-specialist",
+      "quantitative-analyst"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Senior Model Validation Specialist | AML Transaction Monitoring",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/matrix-global/jobs/senior-model-validation-specialist-aml-transaction-monitoring?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_5c7dae7959c5": {
@@ -221937,6 +222608,135 @@
       "probability_low": 26.0
     }
   },
+  "opp_7135f399e0e4": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "dashboard",
+    "client": "Keeper Security",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago, Illinois.\u00c2 Keeper\u00e2\u0080\u0099s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a critical role in shaping how marketing performance is measured, optimized and aligned to revenue outcomes. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM\u00c2\u00ae, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 9.1,
+    "estimated_cost": 0.0,
+    "estimated_hours": 13.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.9,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139566",
+    "id": "opp_7135f399e0e4",
+    "is_demo": false,
+    "match_score": 56.4,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-29T04:48:52+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 52.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (9.1h AI / 3.9h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 11 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 13.7,
+          "evidence": "Matched 3 profile skills: automation, dashboard, sql. Covers 30% of the 10 skills this listing names (missing: analytics, api, aws, looker)."
+        }
+      },
+      "final_score": 52.6,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 52.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "sql",
+      "api",
+      "rest",
+      "aws",
+      "automation",
+      "dashboard",
+      "tableau",
+      "power bi",
+      "looker",
+      "analytics",
+      "marketing"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Marketing Analytics Manager",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_714d8771b4df": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -222156,6 +222956,137 @@
     "title": "Loading Supervisor and Cargo Inspector",
     "updated_at": "2026-12-10T13:29:52+00:00",
     "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
+  "opp_71864f8bc76a": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 6.97,
+    "budget_min": 5.77,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Ledgebrook",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "PLN",
+    "deadline": "2027-02-28T03:53:17+00:00",
+    "description": "Description We are seeking an Underwriting Support Analyst to join our growing operations team and play a critical role in providing superior support to the Underwriting and Operations Units. As the Underwriting Support Analyst, you will work closely with Underwriting Assistants and Underwriters on Ledgebrook products. The role will give you an in-depth understanding of multiple insurance products in the US market. This is an exciting opportunity to combine your insurance expertise with strong customer focus. With the team's and company's growth, the role will offer a fantastic opportunity for personal development and broader responsibilities on pre and post-bind sides of insurance contracts. Ledgebrook prides itself on its open and transparent culture which will give you great exposure to everyone in the company. Since Ledgebrook recently entered the Polish market, you will play an integral role in the company's long-term success. About the Role As a future Ledgebrook Underwriting Support Analyst, your experience and qualifications should include: Prior general/technical underwriting support experience across various lines of business and coverages. Experience in submission process management, including review for completeness to handle or facilitate account clearance and set-up. Understanding of basic underwriting data analysis to execute submission triage activities, i.e. review submission information in relation to underwriting appetite and guidelines to assist \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 43.27,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ledgebrook/jobs/underwriting-support-analyst",
+    "id": "opp_71864f8bc76a",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:53:18+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 53.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $43 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 53.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 53.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "underwriting-support",
+      "insurance-operations",
+      "operations-analyst",
+      "insurance-industry",
+      "customer-success"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Underwriting Support Analyst",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/ledgebrook/jobs/underwriting-support-analyst?utm_source=api",
     "win_estimate": {
       "band": "Low",
       "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
@@ -270284,6 +271215,144 @@
       "probability_low": 15.0
     }
   },
+  "opp_8b85d318bc03": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Rubrik Job Board",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Analyst Relations Manager, Identity & Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge. If you have limitless drive and like to win, we want to talk to you. We're looking for an Analyst Relations Manager to lead industry analyst engagement for our Identity security portfolio. You'll build and deepen relationships with the analysts at firms like Gartner, Forrester and IDC who cover identity and access management, identity threat detection and response, and cyber resilience, and with the internal teams and executives who engage them. Reporting to the Director of Analyst Relations, you'll shape how the analyst community understands and talks about Rubrik's identity story. We're a small, collaborative team that leans on each other. Priorities shift, and everyone pitches in where needed. You'll own Identity, but you'll also support colleagues' programs and be glad to have their help on yours. You'll also help us work smarter, using AI and agentic tools to keep a lean program fast and agile, and helping shape what the AR function looks like in the years ahead.\u00c2 Location: This role is open to US remote candidates, though those residing in the SF Bay Area will work on a hybrid schedule from our Palo Alto HQ. Where you can make an impact: Own analyst engagement for the Identity portfolio and earn the trust of the analysts who shape the market, including Magic Quadrant, Forrester Wave, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139565",
+    "id": "opp_8b85d318bc03",
+    "is_demo": false,
+    "match_score": 62.6,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-29T04:48:49+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.2,
+          "evidence": "Matched 3 profile skills: automation, excel, reporting. Covers 40% of the 5 skills this listing names (missing: aws, pdf, rest)."
+        }
+      },
+      "final_score": 50.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "rest",
+      "aws",
+      "automation",
+      "pdf",
+      "marketing"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Analyst Relations Manager",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Portfolio requested in an unrelated area",
+          "from": "35%",
+          "to": "25%",
+          "why": "Asks for prior work we cannot show for this kind of job."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "25%",
+          "to": "10%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "10%",
+          "to": "16%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_8ba831f31dd4": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -276589,6 +277658,127 @@
       "probability_low": 26.0
     }
   },
+  "opp_8e286612ea60": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Fundaci\u00f3n de Beneficencia Hogar de Cristo",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:52:12+00:00",
+    "description": "Fundaci\u00f3n Hogar de Cristo se encuentra en b\u00fasqueda de un/a Psic\u00f3logo/a Freelance para apoyar los procesos de Reclutamiento y Selecci\u00f3n, principalmente en la evaluaci\u00f3n de candidatos para cargos docentes, profesionales y administrativos del \u00e1mbito educacional. Principales funciones: Realizar entrevistas psicolaborales bajo el modelo de evaluaci\u00f3n por competencias. Analizar e integrar los resultados de las evaluaciones psicolaborales. Elaborar informes psicolaborales de acuerdo con los formatos y criterios institucionales. Cumplir con los plazos acordados para la realizaci\u00f3n de entrevistas y entrega de informes. Mantener una comunicaci\u00f3n fluida respecto del avance de las evaluaciones asignadas. Requisitos: T\u00edtulo profesional de Psic\u00f3logo/a. Al menos 2 a\u00f1os de experiencia realizando evaluaciones psicolaborales. Experiencia en entrevistas por competencias y elaboraci\u00f3n de informes psicolaborales. Deseable experiencia en evaluaci\u00f3n de perfiles del \u00e1mbito educacional. Manejo de herramientas de evaluaci\u00f3n y entrevistas online. Disponibilidad inmediata y capacidad para gestionar un alto volumen de evaluaciones. Condiciones: Modalidad de trabajo 100% remota. Servicio temporal, de acuerdo con las necesidades del proyecto. Buscamos profesionales con capacidad de an\u00e1lisis, autonom\u00eda, organizaci\u00f3n, rigurosidad y compromiso con los plazos de entrega. \u00a1Te invitamos a ser parte de una instituci\u00f3n comprometida con la inclusi\u00f3n social y la generaci\u00f3n de oportunidades! Requisitos Estudios \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/fundacion-de-beneficencia-hogar-de-cristo/jobs/psicologo-free-lance-teletrabajo",
+    "id": "opp_8e286612ea60",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:52:12+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "psychologist",
+      "recruitment-specialist",
+      "selection"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Psicologo Free Lance - Teletrabajo",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/fundacion-de-beneficencia-hogar-de-cristo/jobs/psicologo-free-lance-teletrabajo?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_8e37c7a8c1b8": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -278886,6 +280076,137 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_8f3491dd0f96": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 102.84,
+    "budget_min": 65.1,
+    "budget_type": "HOURLY",
+    "category": "automation",
+    "client": "GE Vernova",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:41:38+00:00",
+    "description": "Job Description Summary The North American Growth Leader is a strategic commercial role responsible for driving regional market assessment, segmentation, and long-term product strategy. Serving as the bridge between regional market realities and global product lines, you will define end-to-end solution architecture, craft go-to-market attack plans, and partner with Marketing to drive demand. While you own early-stage prospecting, qualification, and internal solution advocacy, you will collaborate closely with Sales to advance opportunities, ultimately accountable for commercial pipeline growth, target account penetration, and profitable solution margins. Job Description The Market Growth leader is responsible for developing and executing regional market strategy and commercial attack plan for assigned Grid Automation, Sensing and Diagnostic Solutions. This is a customer-facing, market-driven strategy role that owns the foundation for all downstream sales and commercial activity. Essential Responsibilities Own the market assessment and sizing for North America: develop and drive market size analysis including TAM (Total Addressable Market), SAM (Serviceable Addressable Market), and SOM (Serviceable Obtainable Market). Identify market trends, adoption patterns, regulatory drivers, and competitive positioning. Ensure consistent methodology and credible market perspective across the team. Define, implement and maintain market segmentation and target account lists: develop market \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 5.76,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.2,
+    "estimated_net_revenue": 468.72,
+    "estimated_non_ai_effort": 1.44,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ge-vernova/jobs/market-strategy-growth-leader",
+    "id": "opp_8f3491dd0f96",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:41:38+00:00",
+    "profit_score": 68.4,
+    "risk_flags": [],
+    "score": 69.2,
+    "score_band": "REVIEW",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 7.4,
+          "evidence": "80% of estimated effort is AI-carryable (5.8h AI / 1.4h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.6,
+          "evidence": "Estimated net $469 on $469 (100% margin). $163 per effective hour vs $85 target (2.9 effective h = 1.4h human + 5.8h AI discounted). Leverage: $326 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: automation."
+        }
+      },
+      "final_score": 69.2,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 69.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "automation",
+      "market-strategy-manager",
+      "growth-strategy-manager",
+      "market-expansion-manager",
+      "commercial-strategy-manager",
+      "business-development-manager"
+    ],
+    "source": "himalayas",
+    "status": "REVIEW",
+    "title": "Market Strategy & Growth Leader",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/ge-vernova/jobs/market-strategy-growth-leader?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_8f5ec12ee99b": {
@@ -284200,6 +285521,145 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_9185fb0e4971": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "web_research",
+    "client": "G2i Inc.",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:35:14+00:00",
+    "description": "About G2i We are an AI engineering company based in Miami. We started in 2016. We help top AI labs, big companies, and startups find great engineers and build AI. Today, we have a network of more than 8,000 software engineers. We also run two well-known tech events in Miami: React Miami and AI Engineer Miami. About the role Today's AI can answer a quick science question in seconds. What it still can't do is the long, careful work you do: build a model or a simulation, run it, check it against what's actually true in your field, find where it goes wrong, and fix it. A frontier AI lab needs problems like that to train its models, and somebody has to build them. That is the work. Most AI training work is annotation: you pick up a task someone else wrote and grade it. This is one step earlier. You write the task. What you'll do Come up with original, realistic problems from your own field, ones a strong scientist or engineer would need real time to solve. Build what's needed around each problem, including a working solution that proves it can be solved. Define how to check the result, so only truly correct work passes and a shortcut or lucky guess doesn't. Revise your tasks based on feedback from G2i reviewers until they meet the lab's quality bar. Fields we're looking for Quantum computing: algorithms, error correction, circuit simulation, hardware control. Computational chemistry & materials: molecular dynamics, quantum chemistry and DFT, materials discovery. Weather & \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.6,
+    "estimated_cost": 0.0,
+    "estimated_hours": 4.8,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 1.2,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project",
+    "id": "opp_9185fb0e4971",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:35:15+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 40.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 14.6,
+          "evidence": "75% of estimated effort is AI-carryable (3.6h AI / 1.2h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 13 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: python."
+        }
+      },
+      "final_score": 40.2,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 52.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "react",
+      "science-expert",
+      "ai-research-science",
+      "scientific-ai-specialist",
+      "ai-for-scientific-research",
+      "research-ai-scientist",
+      "ai-science",
+      "ai-for-science",
+      "ai-scientist",
+      "ai-research-scientist",
+      "ai-research",
+      "research-scientist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Science Expert - AI Research Project",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_918f4b90ca10": {
@@ -341236,6 +342696,136 @@
       "probability_low": 43.0
     }
   },
+  "opp_aeabd500f024": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Molina Healthcare",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:57:19+00:00",
+    "description": "Hours 8am -4pm PST 9am - 5pm MST 10am - 6pm CST 11am -7pm EST. JOB DESCRIPTION Job Summary Provides support for claims activities including reviewing and resolving member and provider complaints, and communicating resolution to members or authorized representatives in accordance with the standards and requirements established by the Centers for Medicare and Medicaid Services (CMS). Essential Job Duties \u2022 Facilitates comprehensive research and resolution of appeals, disputes, grievances, and/or complaints from Molina members, providers, and related outside agencies to ensure that internal and/or regulatory timelines are met. \u2022 Researches claims appeals and grievances using support systems to determine appropriate appeals and grievance outcomes. \u2022 Requests and reviews medical records, notes, and/or detailed bills as appropriate; formulates conclusions per protocol and other business partners to determine response; assures timeliness and appropriateness of responses per state, federal and Molina guidelines. \u2022 Meets claims production standards set by the department. \u2022 Applies contract language, benefits and review of covered services to claims review process. \u2022 Contacts members/providers as needed via written and verbal communications. \u2022 Prepares appeal summaries and correspondence, and documents findings accordingly (includes information on trends as requested). \u2022 Composes all correspondence, appeals/disputes and/or grievances information concisely, accurately and in accordance \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/molina-healthcare/jobs/specialist-appeals-grievances-members-remote-9427313445",
+    "id": "opp_aeabd500f024",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:57:19+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 37.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 10.1,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 37.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 37.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "rest",
+      "appeals-specialist",
+      "claims-specialist",
+      "grievances-specialist",
+      "member-relations-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Specialist, Appeals & Grievances Members - Remote",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/molina-healthcare/jobs/specialist-appeals-grievances-members-remote-9427313445?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (32-50%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+5%",
+          "factor": "US timezone requested",
+          "from": "30%",
+          "to": "35%",
+          "why": "Being US-based is an advantage here, not a barrier."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "35%",
+          "to": "41%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 50.0,
+      "probability_low": 32.0
+    }
+  },
   "opp_aeb2c4a0556c": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -353089,6 +354679,158 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_b4eb35a53529": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 1.44,
+    "budget_min": 0.96,
+    "budget_type": "HOURLY",
+    "category": "automation",
+    "client": "Hire Hangar",
+    "competition_score": 55.1,
+    "confidence": 100.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:37:21+00:00",
+    "description": "Join Hire Hangar and work with fast-growing global companies while building a long-term career. Job Title CRM Platform Lead Location Remote Time Zone US Time Zones (EST\u2013PST) Role Overview We are looking for a Salesforce Platform Lead to drive the strategy, architecture, and hands-on delivery of our Salesforce environment. This is a senior individual contributor role for someone who has owned complex multi-cloud ecosystems, led enterprise implementations end-to-end, and is equally comfortable in a boardroom conversation as they are in a setup menu. If you need to be told what to do next, this is not the role for you \u2014 we want someone who sees gaps before they become problems. Key Responsibilities Take end-to-end ownership of Salesforce platform architecture, configuration, and ongoing optimisation Design and deliver solutions across multiple clouds including Data Cloud, Marketing Cloud, Agentforce, Service Cloud, and/or Voice Lead large-scale CRM implementations, ensuring delivery is on time, on scope, and built to scale Act as the primary Salesforce point of contact for internal stakeholders and cross-functional teams Drive automation, workflow design, and integration architecture across business units Ensure data integrity, platform security, and compliance with internal IT and MDM policies Champion Salesforce best practices and maintain up-to-date documentation and change management records Proactively identify platform gaps and propose solutions before issues escalate \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 5.76,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.2,
+    "estimated_net_revenue": 6.91,
+    "estimated_non_ai_effort": 1.44,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/hire-hangar/jobs/crm-platform-lead-1878875017",
+    "id": "opp_b4eb35a53529",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:37:22+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.1,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 7.4,
+          "evidence": "80% of estimated effort is AI-carryable (5.8h AI / 1.4h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 7.4,
+          "evidence": "Detailed description (>=800 chars); 13 skills specified; budget stated; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "Estimated value $7 is below the $50 floor."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: automation."
+        }
+      },
+      "final_score": 58.1,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.1,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "automation",
+      "cx-platform-lead",
+      "crm-systems-lead",
+      "crm-lead",
+      "salesforce-platform-lead",
+      "crm-platform-specialist",
+      "crm-technical-lead",
+      "martech-platform-lead",
+      "crm-platform-administrator",
+      "crm-solution-lead",
+      "platform-architect",
+      "platform-engineer",
+      "technical-lead"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "CRM Platform Lead",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/hire-hangar/jobs/crm-platform-lead-1878875017?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+5%",
+          "factor": "US timezone requested",
+          "from": "20%",
+          "to": "25%",
+          "why": "Being US-based is an advantage here, not a barrier."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
     }
   },
   "opp_b5054a7aadd3": {
@@ -407307,6 +409049,128 @@
       "probability_low": 26.0
     }
   },
+  "opp_d2269d0aea5b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Syneos Health India Private Limited",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:44:37+00:00",
+    "description": "Assoc Dir, Central Monitoring Syneos Health\u00ae is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you\u2019ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver \u2013 for one another, our customers, and, most importantly, for those in need. Discover what your 25,000 future colleagues already know: Why Syneos Health \u2022 We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. \u2022 We are committed to building an inclusive culture \u2013 where you can authentically be yourself. Central to this is our purpose \u2013 Driven to Deliver \u2013 which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone\u2019s life. \u2022 We are continuously building the company we all \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/assoc-dir-central-monitoring",
+    "id": "opp_d2269d0aea5b",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T03:44:37+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 35.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 4 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 35.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 35.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "clinical-research-associate-director",
+      "central-monitoring-director",
+      "risk-based-monitoring-specialist",
+      "clinical-risk-management-director"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Assoc Dir, Central Monitoring",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/assoc-dir-central-monitoring?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_d24022146f91": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -411591,6 +413455,152 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_d47787e4f514": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "DuBois Chemicals, Inc.",
+    "competition_score": 55.1,
+    "confidence": 35.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:38:07+00:00",
+    "description": "It's fun to work in a company where people truly BELIEVE in what they are doing! We're committed to bringing passion and customer focus to the business. Innovation Strategy & Commercialization Consultant Three-Month Contract Engagement | Part-Time: Approximately 20-40 Hours per Week ENGAGEMENT SUMMARY DuBois seeks a hands-on consulting leader to develop an automation product strategy, business model strategy, and actionable execution roadmap, with immediate emphasis on SightLine commercialization and monetization. Over an initial three-month engagement, the consultant will lead cross-functional teams to execute SightLine pilot launch, validate customer and financial value, and prepare a practical go-to-market rollout plan. The consultant will also provide innovation portfolio consulting, coaching teams on project management and execution best practices and preparing projects for innovation portfolio reviews with aligned scope, execution plans, return on investment, and go-to-market planning. The consultant will translate strategy into decisions, deliverables, and coordinated execution rather than assume permanent ownership of the automation portfolio. The engagement is part-time (approximately 20-40 hours per week), with potential renewal based on business needs, progress, and mutual agreement. PRIMARY OBJECTIVE Deliver a successful SightLine pilot and a decision-ready commercialization and go-to-market rollout plan that establishes how DuBois can monetize SightLine, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/dubois-chemicals-inc/jobs/product-line-leader",
+    "id": "opp_d47787e4f514",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:38:08+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 53.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; deliverables or scope named."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: automation."
+        }
+      },
+      "final_score": 53.9,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 53.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "automation",
+      "analytics",
+      "product-line-leader",
+      "innovation-strategy",
+      "commercialization-consulting",
+      "product-strategist",
+      "business-model-consulting"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Product Line Leader",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/dubois-chemicals-inc/jobs/product-line-leader?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
     }
   },
   "opp_d47e2c142b8f": {
@@ -496152,6 +498162,144 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_ffffcf9b77d2": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 35.77,
+    "budget_min": 23.85,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "QHR",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-30T05:23:50+00:00",
+    "currency": "USD",
+    "deadline": "2027-02-28T03:48:18+00:00",
+    "description": "About the Job Welcome to Ovation Healthcare! At Ovation Healthcare, we\u2019ve been making local healthcare better for more than 40 years. Our mission is to strengthen independent community healthcare. We provide independent hospitals and health systems with the support, guidance and tech-enabled shared services needed to remain strong and viable. With a strong sense of purpose and commitment to operating excellence, we help rural healthcare providers fulfill their missions. The Ovation Healthcare difference is the extraordinary combination of operations experience and consulting guidance that fulfills our mission of creating a sustainable future for healthcare organizations. Ovation Healthcare\u2019s vision is to be a dynamic, integrated professional services company delivering innovative and executable solutions through experience and thought leadership, while valuing trust, respect, and customer focused behavior. We\u2019re looking for talented, motivated professionals with a desire to help independent hospitals thrive. Working with Ovation Healthcare, you will have the opportunity to collaborate with highly skilled subject matter specialists and operations executives, in a collegial atmosphere of professionalism and teamwork. Ovation Healthcare\u2019s corporate headquarters is located in Brentwood, TN. For more information, visit . Summary: The Medicare Specialist is responsible for managing the billing and collection processes for Medicare patients, ensuring compliance with Medicare \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261230T052348Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 178.88,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ovationhc/jobs/specialist-medicare",
+    "id": "opp_ffffcf9b77d2",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-30T03:48:18+00:00",
+    "profit_score": 19.5,
+    "risk_flags": [],
+    "score": 57.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.6,
+          "evidence": "Estimated net $179 on $179 (100% margin). $38 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $48 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 57.5,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 57.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "medicare-specialist",
+      "medical-billing-specialist",
+      "revenue-cycle-specialist",
+      "healthcare-claims-specialist",
+      "accounts-receivable-specialist"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Specialist, Medicare",
+    "updated_at": "2026-12-30T05:23:50+00:00",
+    "url": "https://himalayas.app/companies/ovationhc/jobs/specialist-medicare?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   }
 }
