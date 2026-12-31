@@ -94165,6 +94165,135 @@
       "probability_low": 15.0
     }
   },
+  "opp_30d5b8915538": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Motorola Solutions",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We\u00e2\u0080\u0099re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that\u00e2\u0080\u0099s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview The IT Product Enablement team serves as the engineering force multiplier for our global R&D organization, empowering over 8,000 multidisciplinary software and hardware engineers to innovate rapidly and ship with confidence. We eliminate friction from the developer experience by modernizing toolchains, streamlining agile workflows, and engineering scalable platform solutions across a complex global ecosystem. A core pillar of our mission is leading technical integration and pipeline optimization for strategic Mergers & Acquisitions (M&A). Rather than acting as traditional support or passive ticket-takers, we operate as trusted technical advisors and thought partners. We challenge assumptions, elevate our partners' ideas, and engineer creative solutions that directly accelerate business outcomes. If you are intellectually curious, thrive in dynamic environments, and want to turn complex engineering transitions into competitive advantages, this is where \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139601",
+    "id": "opp_30d5b8915538",
+    "is_demo": false,
+    "match_score": 80.8,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T17:00:04+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 58.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 11 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 19.6,
+          "evidence": "Matched 5 profile skills: automation, ci/cd, excel, github actions, python. Covers 50% of the 10 skills this listing names (missing: api, aws, azure, gcp)."
+        }
+      },
+      "final_score": 58.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 58.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "python",
+      "excel",
+      "api",
+      "rest",
+      "aws",
+      "gcp",
+      "azure",
+      "github actions",
+      "ci/cd",
+      "automation",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "DevOps Engineer (US Remote)",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
+    }
+  },
   "opp_30d638d0019f": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -144393,6 +144522,152 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_4bb13323843f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "Corilus",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-01T22:55:19+00:00",
+    "description": "About Corilus Corilus is the leading provider of digital solutions for healthcare professionals in Belgium, with over 30 years of experience building software for doctors, pharmacists, nurses, and care coordinators. Today, we serve more than 70,000 healthcare professionals. We are now at an inflection point. Following the acquisition of Sofia D\u00e9velopement in France and backed by PSG and Rivean Capital, we are consolidating our portfolio into a unified, AI-native platform that will redefine clinical software across Belgium and France. We are looking for builders \u2014 people who see the gap between what healthcare software is today and what it could be, and who want to close it. About the Role We are moving from a fragmented, multi-brand model to one unified Corilus brand and AI-native platform. As Product Marketing Manager, you will turn complex product capability into clear positioning, packaging and launches that practitioners understand and buy. Challenge Own product positioning and messaging for the unified Corilus portfolio, grounded in a clear customer problem and value statements. Follow the force management framework for customer value drivers and match the product solutions to it. Drive AI adoption through clear persona-based profiling and messaging. Show great understanding of how our customers buy and use AI and build the value props around it to drive uptake. Shape packaging and tiering across product suites working with Sales, Finance and Product on what each tier \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/corilus/jobs/product-marketing-manager",
+    "id": "opp_4bb13323843f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-31T22:55:19+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 20.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 6.7,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 20.0,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 32.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "product-marketing-manager",
+      "product-marketing-lead",
+      "b2b-marketing-manager",
+      "saas-product-marketing-manager",
+      "healthcare-marketing-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Product Marketing Manager",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://himalayas.app/companies/corilus/jobs/product-marketing-manager?utm_source=api",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (21-41%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 41.0,
+      "probability_low": 21.0
     }
   },
   "opp_4bb9535554bc": {
@@ -335197,6 +335472,137 @@
       "probability_low": 23.0
     }
   },
+  "opp_a84b491134ad": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "BlueCross BlueShield of Tennessee",
+    "competition_score": 54.9,
+    "confidence": 35.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-01T22:55:37+00:00",
+    "description": "Our BlueCare team has an exciting opportunity for a Provider Quality Consultant to support TennCare's innovative Health Starts initiative. In this role, you will serve as the primary liaison between participating provider groups, driving collaboration across providers, MCO partners, and TennCare stakeholders. You will lead program implementation, support workflow design and improvement, manage contract development activities, facilitate governance meetings, and monitor program performance to ensure successful outcomes. This position plays a key role in advancing integrated healthcare and social care models that improve health outcomes for vulnerable populations. To be successful in this role, you'll bring experience building strong provider relationships, leading quality improvement initiatives, managing complex programs or projects, and collaborating across multiple stakeholders. Candidates with experience supporting vulnerable populations and familiarity with provider-facing technologies such as EHRs and Clinical Data Exchange platforms will be especially successful. An advanced degree in healthcare management, public health, business, or a related field is preferred. Notes: A commitment to leveraging AI-enabled tools and technology to improve efficiency, streamline processes, and support continuous operational improvement. Job Responsibilities Interfaces with provider quality programs, as well as with other cross-functional programs across the Enterprise functioning as \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/bluecross-blueshield-of-tennessee/jobs/provider-quality-consultant",
+    "id": "opp_a84b491134ad",
+    "is_demo": false,
+    "match_score": 63.5,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-31T22:55:38+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 50.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 6 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 15.4,
+          "evidence": "Matched 1 profile skills: excel."
+        }
+      },
+      "final_score": 50.4,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 50.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "excel",
+      "provider-quality-consultant",
+      "healthcare-quality-consultant",
+      "quality-improvement-consultant",
+      "provider-relations-consultant",
+      "healthcare-administrator"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Provider Quality Consultant",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://himalayas.app/companies/bluecross-blueshield-of-tennessee/jobs/provider-quality-consultant?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_a8643a304372": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -407881,6 +408287,140 @@
       "probability_low": 15.0
     }
   },
+  "opp_ce32d5bdbec0": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "data_pipeline",
+    "client": "Z1 Tech",
+    "competition_score": 45.1,
+    "confidence": 60.0,
+    "created_at": "2026-12-31T23:14:21+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: United States Mobile Performance (App-Install) Full-time Remote VDO.AI is expanding its mobile performance advertising division to help mobile app marketers acquire, engage, and retain high-value users at scale. Building on our established global ad-tech footprint, our proprietary performance technology connects mobile advertisers with premium in-app supply to drive measurable user acquisition and ROAS. We are looking for a Director/VP level to spearhead our mobile user acquisition sales efforts and build strategic partnerships with top app advertisers and mobile growth agencies. This senior role with significant leadership and growth potential. Key Responsibilities: Full-Cycle Midmarket/Enterprise Sales: Own the end-to-end sales pipeline for mobile performance advertising, closing direct app-install and user acquisition (UA) campaign budgets. Strategic Prospecting: Leverage existing industry relationships alongside targeted outbound outreach (LinkedIn, email, industry events) to engage mobile app marketers, UA managers, and mobile-first agencies. Consultative Pitching & Qualification: Assess prospective advertisers' CPI, CPA, and ROAS goals to structure high-performing campaign solutions. Account Growth & Retention: Partner closely with internal account management and ad-ops teams to troubleshoot campaign performance, optimize delivery, and scale recurring budgets. Pipeline & Revenue Forecasting: Track, analyze, and report on key sales metrics, deal velocity, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.5,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 2.5,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/z1-tech-director-vice-president-app-install-campaigns",
+    "id": "opp_ce32d5bdbec0",
+    "is_demo": false,
+    "match_score": 70.8,
+    "opportunity_class": "ONGOING",
+    "posted_time": "Wed, 02 Dec 2026 18:40:24 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 55.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.9,
+          "evidence": "75% of estimated effort is AI-carryable (7.5h AI / 2.5h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 8.1,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 26.1,
+          "evidence": "Matched 2 profile skills: automation, forecasting."
+        }
+      },
+      "final_score": 55.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 55.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "automation",
+      "forecasting"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Z1 Tech: Director/Vice President, App-Install Campaigns",
+    "updated_at": "2026-12-31T23:14:21+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/z1-tech-director-vice-president-app-install-campaigns?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-16%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 29 days old; likely filled or abandoned."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "5%",
+          "to": "2%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 16.0,
+      "probability_low": 0.0
+    }
+  },
   "opp_ce51a1350a6b": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -479523,6 +480063,152 @@
       "probability_low": 26.0
     }
   },
+  "opp_f3a5904b7b3b": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 162.5,
+    "budget_min": 62.5,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Walmart - Internal",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-01T23:03:54+00:00",
+    "description": "Position Summary... What you'll do... Role summary: As a Distinguished Product Manager at Walmart, this senior individual contributor role leads the development and execution of product strategies that align with business objectives and customer needs. This role drives data-informed decisions, manages complex product roadmaps, and fosters strong stakeholder relationships to ensure successful product delivery and adoption. By leveraging deep technical knowledge and innovative approaches, optimizes platform capabilities, promotes continuous improvement, and supports talent development. This position demands strategic vision, operational excellence, and effective communication to advance business goals while maintaining high standards of integrity and customer focus. About the team: Operational Datastores domain is responsible for a product portfolio that spans Azure, Google, and Walmart clouds and edge locations. Datastores in RDBMS, Distributed System-of-Record, Cache, Search domains are a critical dependency for omnichannel commerce, edge and enterprise workloads. A large datastore fleet presents opportunities to optimize for Walmart while delighting tens of thousands of developers worldwide and the business they serve. What you'll do: Fearless advocate for users during investment reviews. Drive clarity and alignment with a strong bias to action . Manage multiple projects concurrently. Excellent written and verbal communication targeting stakeholders at multiple levels \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 468.75,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/walmart-com/jobs/usa-distinguished-product-manager-4809088623",
+    "id": "opp_f3a5904b7b3b",
+    "is_demo": false,
+    "match_score": 41.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-31T23:03:55+00:00",
+    "profit_score": 68.4,
+    "risk_flags": [],
+    "score": 58.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 7 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.6,
+          "evidence": "Estimated net $469 on $469 (100% margin). $100 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $125 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 15.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 25% of the 4 skills this listing names (missing: api, aws, azure)."
+        }
+      },
+      "final_score": 58.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 58.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "aws",
+      "azure",
+      "product-manager",
+      "technical-product-manager",
+      "platform-product-manager"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "(USA) Distinguished, Product Manager",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://himalayas.app/companies/walmart-com/jobs/usa-distinguished-product-manager-4809088623?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (10-32%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "+5%",
+          "factor": "Portfolio requested, and ours is relevant",
+          "from": "35%",
+          "to": "40%",
+          "why": "Asks for prior work in an area private internal projects genuinely demonstrate."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "40%",
+          "to": "25%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "25%",
+          "to": "31%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "31%",
+          "to": "21%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 32.0,
+      "probability_low": 10.0
+    }
+  },
   "opp_f3a98f79c9fa": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -481166,6 +481852,133 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_f461726e99c3": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "BrowserStack",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Who are we and what do we do? BrowserStack is the world\u00e2\u0080\u0099s leading cloud-based software testing platform, empowering over 50,000 customers\u00e2\u0080\u0094including Amazon, Microsoft, Meta, and Google\u00e2\u0080\u0094to deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of products spans manual and automated testing, visual regression, accessibility, and test management\u00e2\u0080\u0094all designed to simplify the testing process for modern development teams. Behind the scenes, BrowserStack continues to push the boundaries with AI capabilities like smart test case generation and design, flakiness detection, auto-healing and more \u00e2\u0080\u0094helping teams reduce maintenance overhead, debug faster, and catch issues earlier in the development lifecycle. Recognized for its innovation and growth, BrowserStack has been named to the Forbes Cloud 100 list for four consecutive years. With backing from investors like Accel, Bond, and Insight Partners, the company continues to expand its product offerings and global footprint. Joining BrowserStack means being part of a mission-driven team dedicated to shaping the future of software testing. Location: This is a fully remote position, open to \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139593",
+    "id": "opp_f461726e99c3",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-30T15:00:05+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Account Executive - Inbound Sales",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_f471ca6b4105": {
@@ -486358,6 +487171,140 @@
       ],
       "probability_high": 46.0,
       "probability_low": 26.0
+    }
+  },
+  "opp_f79af9ead96f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Accora",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2026-12-31T23:14:21+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Headquarters: United States URL: https://accorafederal.com Description Senior DevSecOps Engineer At Accora, we foster and embrace a distinct set of values that we live by and instill in all aspects of our organization: dedication, commitment, partnership, trust, and recognition. We have incorporated these values into successful delivery for our customers since 1988. B&A believes in ensuring its employees feel deeply connected to Accora, recognizing successes and hard work, and providing continuous opportunities to learn and grow. Our people are entrepreneurial thinkers who combine mindset, vision, and experience to drive value \u2013 not only to us as an organization, but to the clients we support. We promote a collaborative culture with our clients, and with each other, as one team working towards a common vision. We\u2019d love for you to join our team! Job Summary Accora is seeking a Senior DevSecOps Engineer to support the Defense Logistics Agency (DLA) Development Security Operations (DevSecOps) Support program. If interested and you meet the qualifications, we encourage you to apply for this opportunity. \u00b7 Anticipated Award: February/March 2027 \u00b7 Anticipated Start: April 28, 2027 \u00b7 Period of Performance: 1 Base Year + 2 Option Year \u00b7 Estimated Salary Range: $125,000 \u2013 $205,000 annually Actual compensation will be based on experience, qualifications, required security eligibility, geographic location, and contract funding. This position is contingent upon contract award. Location \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://weworkremotely.com/remote-jobs/accora-senior-devsecops-engineer-dla-devsecops",
+    "id": "opp_f79af9ead96f",
+    "is_demo": false,
+    "match_score": 33.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "Wed, 02 Dec 2026 13:43:44 +0000",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 46.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 8.0,
+          "evidence": "Matched 1 profile skills: ci/cd. Covers 11% of the 9 skills this listing names (missing: analytics, api, aws, azure)."
+        }
+      },
+      "final_score": 46.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 46.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "aws",
+      "azure",
+      "kubernetes",
+      "ci/cd",
+      "data science",
+      "analytics",
+      "pdf"
+    ],
+    "source": "weworkremotely",
+    "status": "SKIP",
+    "title": "Accora: Senior DevSecOps Engineer - DLA DeVSecOps",
+    "updated_at": "2026-12-31T23:14:21+00:00",
+    "url": "https://weworkremotely.com/remote-jobs/accora-senior-devsecops-engineer-dla-devsecops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (0-18%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Stale listing",
+          "from": "20%",
+          "to": "5%",
+          "why": "About 29 days old; likely filled or abandoned."
+        }
+      ],
+      "probability_high": 18.0,
+      "probability_low": 0.0
     }
   },
   "opp_f7a9630cbd0d": {
@@ -500349,6 +501296,140 @@
       ],
       "probability_high": 21.0,
       "probability_low": 0.0
+    }
+  },
+  "opp_fde74cd08ccd": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 40.87,
+    "budget_min": 33.65,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Ntiva",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2026-12-31T23:14:20+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-01T22:57:09+00:00",
+    "description": "Are you looking for limitless career opportunities with a company that values growth, innovation, and teamwork? At Ntiva , we\u2019re more than a Managed Services Provider, we\u2019re a community dedicated to helping each other, our clients, and their businesses thrive both personally and professionally. Ntiva is a culture of people who are passionate about the work\u2026and each other. Our clients view us as an essential part of their teams, relying on us for strategic guidance, fast solutions to complex challenges, and proactive support. With strategic locations across the U.S. and leadership from our founder, Steven Freidkin, we\u2019re on the front lines of a fast-paced industry, facing cybersecurity threats and rapid technology changes together. If you thrive in a dynamic, supportive environment and enjoy going above and beyond, we\u2019d love to meet you. Come explore one of our many opportunities and grow with us! How you\u2019ll make an Impact Under the direction of the Director of Client Strategy, the IT Advisor provides IT documentation, roadmap, and budget services to all existing Ntiva clients. In this mostly autonomous role, the Advisor acts as a consultant comparing a clients' network/security environment to the technology stack at Ntiva . The by-product of this effort is to develop stronger client relationships and stay proactive about our clients\u2019 IT environments while driving more service and procurement opportunities to the client experience team. Location and Work Expectations This is \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20261231T231418Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 252.38,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/ntiva/jobs/it-advisor",
+    "id": "opp_fde74cd08ccd",
+    "is_demo": false,
+    "match_score": 41.5,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-31T22:57:10+00:00",
+    "profit_score": 45.6,
+    "risk_flags": [],
+    "score": 54.2,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 9 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 8.4,
+          "evidence": "Estimated net $252 on $252 (100% margin). $54 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $67 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 15.3,
+          "evidence": "Matched 1 profile skills: excel. Covers 25% of the 4 skills this listing names (missing: api, aws, azure)."
+        }
+      },
+      "final_score": 54.2,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 54.2,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "excel",
+      "api",
+      "aws",
+      "azure",
+      "it-consultant",
+      "technology-consultant",
+      "solutions-architect",
+      "infrastructure-consultant",
+      "it-advisory"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "IT Advisor",
+    "updated_at": "2026-12-31T23:14:20+00:00",
+    "url": "https://himalayas.app/companies/ntiva/jobs/it-advisor?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_fdf4bb5aebda": {
