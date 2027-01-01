@@ -54602,6 +54602,144 @@
       "probability_low": 15.0
     }
   },
+  "opp_1bf8f2172f0f": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 110.58,
+    "budget_min": 57.69,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "SHI International Corp.",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2027-01-01T05:47:16+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-02T04:34:48+00:00",
+    "description": "About Us Since 1989, SHI International Corp. has helped organizations change the world through technology. We\u2019ve grown every year since, and today we\u2019re proud to be a $16 billion global provider of IT solutions and services. Over 17,000 organizations worldwide rely on SHI\u2019s concierge approach to help them solve what\u2019s next. But the heartbeat of SHI is our employees \u2013 all 7,000 of them. If you join our team, you\u2019ll enjoy: Our commitment to diversity, as the largest minority- and woman-owned enterprise in the U.S. Continuous professional growth and leadership opportunities. Health, wellness, and financial benefits to offer peace of mind to you and your family. World-class facilities and the technology you need to thrive \u2013 in our offices or yours. Job Summary The Presales Solutions Engineer \u2013 Security will be a customer-facing endpoint security expert. They will take a consultative approach to security projects and have a holistic understanding of how security technology enables business. The Solutions Engineer will also develop and deliver new security services offerings to address customer requests/opportunities. This remote position may be required to report to the office in Austin, Texas, as required for business needs and as determined by SHI management. Role Description Collaboration with multiple layers of contacts within client organizations, including but not limited to CIO, CSO, CISO, Security Engineers, and procurement to strengthen our overall customer relationship \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20270101T054715Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 432.67,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-engineer-endpoint-security",
+    "id": "opp_1bf8f2172f0f",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2027-01-01T04:34:49+00:00",
+    "profit_score": 67.8,
+    "risk_flags": [
+      "UNREALISTIC_DEADLINE"
+    ],
+    "score": 28.0,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 12.5,
+          "evidence": "Estimated net $433 on $433 (100% margin). $92 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $115 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 7.1,
+          "evidence": "1 risk flag(s): UNREALISTIC_DEADLINE."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 28.0,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [
+        {
+          "evidence": "Urgency language paired with an estimate over four hours.",
+          "name": "UNREALISTIC_DEADLINE",
+          "points": 12.0
+        }
+      ],
+      "raw_total": 40.0,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "pre-sales-engineer",
+      "solutions-engineering",
+      "endpoint-security",
+      "security-sales",
+      "technical-sales-engineering"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Presales Solutions Engineer - Endpoint Security",
+    "updated_at": "2027-01-01T05:47:16+00:00",
+    "url": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-engineer-endpoint-security?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "36%",
+          "to": "26%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
+    }
+  },
   "opp_1c10da79392d": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -64948,6 +65086,127 @@
       ],
       "probability_high": 28.0,
       "probability_low": 4.0
+    }
+  },
+  "opp_2190c7f2af12": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "api_integration",
+    "client": "Yubico Inc.",
+    "competition_score": 54.9,
+    "confidence": 60.0,
+    "created_at": "2027-01-01T05:47:16+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? At Yubico, we are guided by a shared belief that your work matters. We operate under a cultural philosophy of Speed with Integrity , pushing the boundaries of technology to secure the AI frontier\u00e2\u0080\u0094protecting both human and agentic AI interactions\u00e2\u0080\u0094and leading the transition to post-quantum cryptography. In everything we do, we live by our core values: Battle Friction: We constantly look for new ways to simplify our products, our work, and the user experience. Inspire Higher: We think big, champion the open internet, and strive to do the right thing even when it is difficult. One Team: We are open, responsive, and collaborative, overcoming challenges and celebrating our successes together. Aligned with our commitment to open standards, we foster a thriving builder ecosystem through the Yubico Developer Program , offering free open-source repositories , libraries, and SDKs to help developers rapidly integrate strong hardware authentication into any application. Through close collaborations with technical partners like Google, Microsoft, and Amazon, as well as newer frontiers like OpenAI, we continue to shape a safer digital world while donating security keys to protect vulnerable \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20270101T054715Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 7.0,
+    "estimated_cost": 0.0,
+    "estimated_hours": 10.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.0,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139611",
+    "id": "opp_2190c7f2af12",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-31T00:30:02+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 38.9,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 13.6,
+          "evidence": "70% of estimated effort is AI-carryable (7.0h AI / 3.0h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 3 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 8.0,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 38.9,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 38.9,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "rest",
+      "devops"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Enterprise Account Director, Department of Defense",
+    "updated_at": "2027-01-01T05:47:16+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+    "win_estimate": {
+      "band": "Medium",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Medium (26-46%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "45%",
+          "to": "30%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "30%",
+          "to": "36%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 46.0,
+      "probability_low": 26.0
     }
   },
   "opp_2197c7118d8c": {
@@ -101470,6 +101729,146 @@
       "probability_low": 26.0
     }
   },
+  "opp_346d08bdc703": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "dashboard",
+    "client": "Samsara",
+    "competition_score": 55.1,
+    "confidence": 60.0,
+    "created_at": "2027-01-01T05:47:16+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u00e2\u0084\u00a2 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u00e2\u0080\u0094 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u00e2\u0080\u0099ll help define the future of physical operations and be on a team that\u00e2\u0080\u0099s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u00e2\u0080\u0099ll have the autonomy and support to make an impact as we build for the long term. About the role: The Sr. Manager, Core Operations owns contact center performance for Samsara\u00e2\u0080\u0099s Global Support organization: capacity, operational execution, and performance optimization. You will lead the teams that keep Support staffed, efficient, and improving, and you will be accountable for meeting our service levels and customer experience goals within budget. This role leads two connected functions. Workforce Management forecasts demand, \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20270101T054715Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 9.1,
+    "estimated_cost": 0.0,
+    "estimated_hours": 13.0,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.9,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139615",
+    "id": "opp_346d08bdc703",
+    "is_demo": false,
+    "match_score": 64.3,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2026-12-31T05:32:09+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 54.6,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 6.5,
+          "evidence": "70% of estimated effort is AI-carryable (9.1h AI / 3.9h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 4.4,
+          "evidence": "Detailed description (>=800 chars); 8 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 23.7,
+          "evidence": "Matched 3 profile skills: automation, forecasting, sql. Covers 43% of the 7 skills this listing names (missing: analytics, api, looker, tableau)."
+        }
+      },
+      "final_score": 54.6,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 54.6,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "sql",
+      "api",
+      "automation",
+      "tableau",
+      "looker",
+      "forecasting",
+      "analytics",
+      "exec"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Sr. Manager, Core Operations",
+    "updated_at": "2027-01-01T05:47:16+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
+    }
+  },
   "opp_3477e01d9d2d": {
     "ai_allowed": null,
     "automation_policy": "FULL_AUTO",
@@ -137056,6 +137455,133 @@
       ],
       "probability_high": 50.0,
       "probability_low": 32.0
+    }
+  },
+  "opp_4790f11343c1": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": null,
+    "budget_min": null,
+    "budget_type": "UNKNOWN",
+    "category": "generic",
+    "client": "6sense",
+    "competition_score": 45.3,
+    "confidence": 35.0,
+    "created_at": "2027-01-01T05:47:16+00:00",
+    "currency": "USD",
+    "deadline": "",
+    "description": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.\u00c2 We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. \u00c2 Every 6sensor plays a part in de\u00ef\u00ac\u0081ning the future of our industry-leading technology.\u00c2 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers.\u00c2 We want 6sense to be the best chapter of your career.\u00c2 About the Role\u00c2 At 6sense, we're building one of the fastest-growing advertising businesses in B2B technology and looking for exceptional enterprise sellers to help fuel the next phase of growth.\u00c2 This is a unique opportunity to join a rapidly expanding team within one of the industry's leading go-to-market platforms and play a direct role in shaping the future of B2B advertising. As a Senior Enterprise Advertising Account Executive, you'll partner with some of the world's largest enterprise organizations, helping them leverage programmatic advertising, predictive intelligence, AI-driven insights, intent data, and audience activation to identify in-market buyers, accelerate pipeline, and drive measurable revenue growth.\u00c2 This is an overlay seller role that partners closely with SaaS \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20270101T054715Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 0.0,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "1139610",
+    "id": "opp_4790f11343c1",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "UNKNOWN",
+    "posted_time": "2026-12-31T00:15:02+00:00",
+    "profit_score": 0.0,
+    "risk_flags": [],
+    "score": 33.5,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 19.4,
+          "awarded": 9.7,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 12.6,
+          "awarded": 7.6,
+          "evidence": "Detailed description (>=800 chars); 2 skills specified."
+        },
+        "Expected Profitability": {
+          "available": 19.4,
+          "awarded": 0.0,
+          "evidence": "No budget stated, so profit cannot be estimated."
+        },
+        "Likelihood of Winning": {
+          "available": 14.6,
+          "awarded": 6.6,
+          "evidence": "Aggregated listing; applicant volume unknown and often high."
+        },
+        "Risk": {
+          "available": 9.7,
+          "awarded": 9.7,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 24.3,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 33.5,
+      "opportunity_class": "Unclassified - no budget stated",
+      "penalties": [],
+      "raw_total": 33.5,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 19.42,
+        "clarity_of_requirements": 12.62,
+        "expected_profitability": 19.42,
+        "likelihood_of_winning": 14.56,
+        "risk": 9.71,
+        "skill_fit": 24.27
+      }
+    },
+    "skills": [
+      "api",
+      "sales"
+    ],
+    "source": "remoteok",
+    "status": "SKIP",
+    "title": "Senior Advertising Account Executive",
+    "updated_at": "2027-01-01T05:47:16+00:00",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (15-37%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 1 day(s) old; still being read."
+        }
+      ],
+      "probability_high": 37.0,
+      "probability_low": 15.0
     }
   },
   "opp_479460c32e72": {
@@ -175600,6 +176126,143 @@
       ],
       "probability_high": 37.0,
       "probability_low": 15.0
+    }
+  },
+  "opp_5a37422d5988": {
+    "ai_allowed": null,
+    "automation_policy": "FULL_AUTO",
+    "budget_max": 72.82,
+    "budget_min": 30.59,
+    "budget_type": "HOURLY",
+    "category": "generic",
+    "client": "Providence",
+    "competition_score": 55.1,
+    "confidence": 75.0,
+    "created_at": "2027-01-01T05:47:16+00:00",
+    "currency": "USD",
+    "deadline": "2027-03-02T04:37:43+00:00",
+    "description": "Providence is calling for Recruiter - Locums Admin - Full time, Remote This role serves as a key member of the team that is driving a 30M+ program for the entire enterprise. This role is responsible for assisting with contract negotiation, driving down overall locums spend, and ensuring we have quality providers and vendors who will be working with our health system. Using extensive knowledge of the highly nuanced locums program, the role consults with hiring managers, vendors and internal executives alike on offering education, guidance and win/win solutions. Identification of solutions to fill temporary gaps in provider coverage is an important part of the job. Providence caregivers are not simply valued \u2013 they\u2019re invaluable. Join our team at Provider Recruitment and thrive in our culture of patient-focused, whole-person care built on understanding, commitment, and mutual respect. Your voice matters here, because we know that to inspire and retain the best people, we must empower them. Required Qualifications: Associate's Degree Or an equivalent combination of education and experience 4 years Locum Tenens industry experience Preferred Qualifications: Bachelor's Degree Salary Range by Location: AK: Anchorage: Min: $40.11, Max: $62.27 AK: Kodiak, Seward, Valdez: Min: $41.81, Max: $64.91 California: Humboldt: Min: $40.98, Max: $64.88 California: All Northern California - Except Humboldt: Min:$46.91, Max: $72.82 California: All Southern California - Except Bakersfield: Min: \u2026 [excerpt - see source link for the full posting]",
+    "discovered_by_run": "20270101T054715Z",
+    "engagement_type": "",
+    "estimated_ai_effort": 3.75,
+    "estimated_cost": 0.0,
+    "estimated_hours": 7.5,
+    "estimated_net_revenue": 229.43,
+    "estimated_non_ai_effort": 3.75,
+    "estimated_platform_fee": 0.0,
+    "external_id": "https://himalayas.app/companies/providence/jobs/recruiter-locum-tenens-administration-remote",
+    "id": "opp_5a37422d5988",
+    "is_demo": false,
+    "match_score": 0.0,
+    "opportunity_class": "ONGOING",
+    "posted_time": "2027-01-01T04:37:44+00:00",
+    "profit_score": 21.2,
+    "risk_flags": [],
+    "score": 34.4,
+    "score_band": "SKIP",
+    "score_breakdown": {
+      "factors": {
+        "Automation Potential": {
+          "available": 9.2,
+          "awarded": 4.6,
+          "evidence": "50% of estimated effort is AI-carryable (3.8h AI / 3.8h human)."
+        },
+        "Clarity of Requirements": {
+          "available": 7.4,
+          "awarded": 5.9,
+          "evidence": "Detailed description (>=800 chars); 5 skills specified; budget stated."
+        },
+        "Expected Profitability": {
+          "available": 18.4,
+          "awarded": 3.9,
+          "evidence": "Estimated net $229 on $229 (100% margin). $49 per effective hour vs $85 target (4.7 effective h = 3.8h human + 3.8h AI discounted). Leverage: $61 per human hour."
+        },
+        "Likelihood of Winning": {
+          "available": 18.0,
+          "awarded": 9.9,
+          "evidence": "Aggregated listing; applicant volume unknown and often high. Detailed technical brief favours a specialist applicant (+10%)."
+        },
+        "Risk": {
+          "available": 10.1,
+          "awarded": 10.1,
+          "evidence": "No risk flags detected."
+        },
+        "Skill Fit": {
+          "available": 36.9,
+          "awarded": 0.0,
+          "evidence": "No skill from the operator profile appears in this listing."
+        }
+      },
+      "final_score": 34.4,
+      "opportunity_class": "D - Ongoing / hourly contract",
+      "penalties": [],
+      "raw_total": 34.4,
+      "rejected": false,
+      "rejection_reason": "",
+      "weights_used": {
+        "automation_potential": 9.22,
+        "clarity_of_requirements": 7.37,
+        "expected_profitability": 18.43,
+        "likelihood_of_winning": 17.97,
+        "risk": 10.14,
+        "skill_fit": 36.87
+      }
+    },
+    "skills": [
+      "recruiter",
+      "talent-acquisition-specialist",
+      "healthcare-recruiter",
+      "locum-tenens-recruiter",
+      "contract-recruiter"
+    ],
+    "source": "himalayas",
+    "status": "SKIP",
+    "title": "Recruiter - Locum Tenens Administration - Remote",
+    "updated_at": "2027-01-01T05:47:16+00:00",
+    "url": "https://himalayas.app/companies/providence/jobs/recruiter-locum-tenens-administration-remote?utm_source=api",
+    "win_estimate": {
+      "band": "Low",
+      "calibration": "INITIAL HEURISTIC - not calibrated against outcomes",
+      "display": "Low (4-28%)",
+      "factors": [
+        {
+          "effect": "45%",
+          "factor": "Source prior",
+          "from": "-",
+          "to": "45%",
+          "why": "Structural competitiveness of this channel."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Senior//long-experience framing",
+          "from": "45%",
+          "to": "35%",
+          "why": "Names a seniority level or a multi-year minimum, which filters on track record."
+        },
+        {
+          "effect": "-15%",
+          "factor": "Weak skill alignment",
+          "from": "35%",
+          "to": "20%",
+          "why": "Almost nothing in this listing matches the profile."
+        },
+        {
+          "effect": "+6%",
+          "factor": "Posted recently",
+          "from": "20%",
+          "to": "26%",
+          "why": "About 0 day(s) old; still being read."
+        },
+        {
+          "effect": "-10%",
+          "factor": "Ongoing engagement",
+          "from": "26%",
+          "to": "16%",
+          "why": "Judged over weeks against candidates with a track record."
+        }
+      ],
+      "probability_high": 28.0,
+      "probability_low": 4.0
     }
   },
   "opp_5a3eff09b8f0": {
